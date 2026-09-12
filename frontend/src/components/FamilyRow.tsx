@@ -9,6 +9,9 @@ interface Props {
   color: string;
 }
 
+// Uniform zoom for the compact preview structures (see StructureImage).
+const PREVIEW_SCALE = 1.25;
+
 // The whole row is a single link to the expanded family view.
 export default function FamilyRow({ family, rbpName, color }: Props) {
   const to = `/rbp/${rbpName}/family/${family.accession}`;
@@ -41,6 +44,7 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
               <StructureImage
                 filename={family.rfam_svg_file}
                 alt={`${family.family_id} Rfam structure`}
+                scale={PREVIEW_SCALE}
               />
             </div>
           </figure>
@@ -56,6 +60,7 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
               <StructureImage
                 filename={family.svg_file}
                 alt={`${rbpName} × ${family.family_id} peak structure`}
+                scale={PREVIEW_SCALE}
               />
             </div>
           </figure>

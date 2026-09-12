@@ -5,6 +5,9 @@ import StructureImage from "../components/StructureImage";
 import PeaksTable from "../components/PeaksTable";
 import { evalue, num, rfamUrl } from "../format";
 
+// Larger uniform zoom for the blown-up expanded structures.
+const EXPANDED_SCALE = 1.9;
+
 export default function FamilyPage() {
   const { rbpName = "", accession = "" } = useParams();
   const { data, loading, error } = useFetch(
@@ -72,6 +75,7 @@ export default function FamilyPage() {
             <StructureImage
               filename={family.rfam_svg_file}
               alt={`${family.family_id} Rfam structure`}
+              scale={EXPANDED_SCALE}
             />
           </div>
         </figure>
@@ -86,6 +90,7 @@ export default function FamilyPage() {
             <StructureImage
               filename={family.svg_file}
               alt={`${rbpName} × ${family.family_id} peak structure`}
+              scale={EXPANDED_SCALE}
             />
           </div>
         </figure>

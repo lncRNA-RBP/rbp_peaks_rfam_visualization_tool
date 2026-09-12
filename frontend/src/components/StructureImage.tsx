@@ -4,12 +4,16 @@ import { structureUrl } from "../api/client";
 interface Props {
   filename: string | null;
   alt: string;
-  className?: string;
+  // Uniform zoom applied to the SVG's natural size. Every R2R diagram shares the
+  // same intrinsic scale (nucleotide font is a fixed unit at a fixed px/mm), so
+  // rendering each at natural-size × the same factor keeps nucleotides the same
+  // size across structures regardless of the molecule's overall shape.
+  scale?: number;
 }
 
-// Renders a structure SVG by filename with loading + missing states.
-export default function StructureImage({ filename, alt, className }: Props) {
+export default function StructureImage({ filename, alt, scale = 1 }: Props) {
   const [failed, setFailed] = useState(false);
+  const [width, setWidth] = useState<number | null>(null);
 
   if (!filename) {
     return <div className="structure-missing">No structure available</div>;
@@ -24,10 +28,15 @@ export default function StructureImage({ filename, alt, className }: Props) {
   }
   return (
     <img
-      className={className ? `structure-img ${className}` : "structure-img"}
+      className="structure-img"
       src={structureUrl(filename)}
       alt={alt}
       loading="lazy"
+      style={width ? { width: `${width}px` } : undefined}
+      onLoad={(e) => {
+        const nat = e.currentTarget.naturalWidth;
+        if (nat > 0) setWidth(Math.round(nat * scale));
+      }}
       onError={() => setFailed(true)}
     />
   );
