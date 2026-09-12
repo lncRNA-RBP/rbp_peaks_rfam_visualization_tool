@@ -9,9 +9,16 @@ interface Props {
   // rendering each at natural-size × the same factor keeps nucleotides the same
   // size across structures regardless of the molecule's overall shape.
   scale?: number;
+  // Reports the SVG's natural dimensions once loaded (for layout decisions).
+  onNatural?: (naturalWidth: number, naturalHeight: number) => void;
 }
 
-export default function StructureImage({ filename, alt, scale = 1 }: Props) {
+export default function StructureImage({
+  filename,
+  alt,
+  scale = 1,
+  onNatural,
+}: Props) {
   const [failed, setFailed] = useState(false);
   const [width, setWidth] = useState<number | null>(null);
 
@@ -35,7 +42,11 @@ export default function StructureImage({ filename, alt, scale = 1 }: Props) {
       style={width ? { width: `${width}px` } : undefined}
       onLoad={(e) => {
         const nat = e.currentTarget.naturalWidth;
-        if (nat > 0) setWidth(Math.round(nat * scale));
+        const natH = e.currentTarget.naturalHeight;
+        if (nat > 0) {
+          setWidth(Math.round(nat * scale));
+          onNatural?.(nat, natH);
+        }
       }}
       onError={() => setFailed(true)}
     />

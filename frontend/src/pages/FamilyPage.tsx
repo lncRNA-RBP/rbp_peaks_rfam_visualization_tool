@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { fetchFamily } from "../api/client";
 import { useFetch } from "../useFetch";
@@ -7,6 +8,9 @@ import { evalue, num, rfamUrl } from "../format";
 
 // Larger uniform zoom for the blown-up expanded structures.
 const EXPANDED_SCALE = 1.9;
+// Aspect ratio (width / height) at or above which a structure is "long" and the
+// two structures stack top/bottom (full width) instead of sitting side by side.
+const LONG_ASPECT = 1.5;
 
 export default function FamilyPage() {
   const { rbpName = "", accession = "" } = useParams();
@@ -14,6 +18,12 @@ export default function FamilyPage() {
     () => fetchFamily(rbpName, accession),
     [rbpName, accession],
   );
+
+  // Aspect ratios of the two structures, measured once their SVGs load.
+  const [ratios, setRatios] = useState<{ rfam?: number; peak?: number }>({});
+  useEffect(() => setRatios({}), [rbpName, accession]);
+  const stacked =
+    (ratios.rfam ?? 0) >= LONG_ASPECT || (ratios.peak ?? 0) >= LONG_ASPECT;
 
   if (loading)
     return <p className="muted page-pad">Loading {accession}…</p>;
@@ -66,7 +76,13 @@ export default function FamilyPage() {
         </dl>
       </header>
 
-      <section className="family-page__structures">
+      <section
+        className={
+          stacked
+            ? "family-page__structures family-page__structures--stacked"
+            : "family-page__structures"
+        }
+      >
         <figure className="structure-cell structure-cell--large">
           <figcaption className="structure-cell__caption">
             {family.family_id} Structure
@@ -76,6 +92,9 @@ export default function FamilyPage() {
               filename={family.rfam_svg_file}
               alt={`${family.family_id} Rfam structure`}
               scale={EXPANDED_SCALE}
+              onNatural={(w, h) =>
+                setRatios((r) => ({ ...r, rfam: h > 0 ? w / h : 0 }))
+              }
             />
           </div>
         </figure>
@@ -91,6 +110,9 @@ export default function FamilyPage() {
               filename={family.svg_file}
               alt={`${rbpName} × ${family.family_id} peak structure`}
               scale={EXPANDED_SCALE}
+              onNatural={(w, h) =>
+                setRatios((r) => ({ ...r, peak: h > 0 ? w / h : 0 }))
+              }
             />
           </div>
         </figure>

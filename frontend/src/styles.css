@@ -518,6 +518,10 @@ a:hover {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+/* Long (wide) structures stack top/bottom so each gets the full page width. */
+.family-page__structures--stacked {
+  grid-template-columns: 1fr;
+}
 .family-page__peaks {
   padding-bottom: 64px;
 }
