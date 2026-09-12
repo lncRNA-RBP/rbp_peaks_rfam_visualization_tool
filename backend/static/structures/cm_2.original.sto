@@ -1,0 +1,25 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ12842_EFTUD2_7_19_chr10_13217285-13217385_+_promoter-TSS_1-90    DE {NR_004394}.2
+#=GS SEQ12482_EFTUD2_5_06_chr3_181231760-181231859_+_promoter-TSS_1-83   DE {NR_004394}.9
+#=GS SEQ12848_EFTUD2_8_63_chr19_893512-893611_+_promoter-TSS_1-78        DE {NM_005481}
+#=GS SEQ12849_EFTUD2_9_39_chr19_893534-893633_+_promoter-TSS_1-56        DE {NM_005481}
+
+SEQ12842_EFTUD2_7_19_chr10_13217285-13217385_+_promoter-TSS_1-90            ~~~~~~~~~~~~~~ACAUAUACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12842_EFTUD2_7_19_chr10_13217285-13217385_+_promoter-TSS_1-90    PP ..............******************************************************************************************
+SEQ12482_EFTUD2_5_06_chr3_181231760-181231859_+_promoter-TSS_1-83           ~~~~~~~~~~~~~~~~~~~~~CUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12482_EFTUD2_5_06_chr3_181231760-181231859_+_promoter-TSS_1-83   PP .....................***********************************************************************************
+SEQ12848_EFTUD2_8_63_chr19_893512-893611_+_promoter-TSS_1-78                ~~~~~~~~~~~~~~~~~~~~~~~~~~AUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12848_EFTUD2_8_63_chr19_893512-893611_+_promoter-TSS_1-78        PP ..........................******************************************************************************
+SEQ12849_EFTUD2_9_39_chr19_893534-893633_+_promoter-TSS_1-56                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12849_EFTUD2_9_39_chr19_893534-893633_+_promoter-TSS_1-56        PP ................................................********************************************************
+SEQ11949_EFTUD2_4_13_chr3_196784966-196785066_-_U6_snRNA_snRNA_1-87         ~~~~~~~~~~~~~~~~~UAUACUAAAAUACGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ11949_EFTUD2_4_13_chr3_196784966-196785066_-_U6_snRNA_snRNA_1-87 PP .................***************************************************************************************
+SEQ12021_EFTUD2_4_25_chr4_88684819-88684918_-_U6_snRNA_snRNA_1-71           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12021_EFTUD2_4_25_chr4_88684819-88684918_-_U6_snRNA_snRNA_1-71   PP .................................***********************************************************************
+SEQ12002_EFTUD2_4_21_chr11_63970509-63970608_+_U6_snRNA_snRNA_1-67          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ12002_EFTUD2_4_21_chr11_63970509-63970608_+_U6_snRNA_snRNA_1-67  PP .....................................*******************************************************************
+#=GC SS_cons                                                                <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                     guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

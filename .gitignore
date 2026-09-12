@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Env / secrets
+.env
+
+# collectstatic output (source lives in backend/static/)
+backend/staticfiles/
+
+# Original flat structures dir — served copies now live in backend/static/structures/
+/structures/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store

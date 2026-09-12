@@ -1,0 +1,23 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ12465_EFTUD2_5_02_chr1_44731065-44731164_-_promoter-TSS_1-99      DE {NR_002755}
+#=GS SEQ11957_EFTUD2_4_14_chr1_11908161-11908261_+_promoter-TSS_1-100     DE {NR_002754}
+#=GS SEQ12004_EFTUD2_4_22_chr1_11908180-11908280_+_promoter-TSS_1-91      DE {NR_002754}
+#=GS SEQ12509_EFTUD2_5_13_chr1_44731033-44731133_-_promoter-TSS_1-79      DE {NR_002755}
+
+SEQ12465_EFTUD2_5_02_chr1_44731065-44731164_-_promoter-TSS_1-99              ~~~~~~UGGUUUCUCUUCAAAUCGUAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACCGUUUUGAGUUUCAAGCAAAUUUUUUGA---AGCCCUAUG~~~~~~~~~~~~~~~
+#=GR SEQ12465_EFTUD2_5_02_chr1_44731065-44731164_-_promoter-TSS_1-99      PP ......8*******************************************************************8********************9...999888877...............
+SEQ11957_EFTUD2_4_14_chr1_11908161-11908261_+_promoter-TSS_1-100             ~~~~~~~~~~UUCUCUUCAAAUCGUAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACGAGUGUGAGUCUGAAACCAAUUUUUUGA---GGCCUUGCGUU---UCU~~~~~~~
+#=GR SEQ11957_EFTUD2_4_14_chr1_11908161-11908261_+_promoter-TSS_1-100     PP ..........**************************************************************************************...88888755444...222.......
+SEQ12004_EFTUD2_4_22_chr1_11908180-11908280_+_promoter-TSS_1-91              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACGAGUGUGAGUCUGAAACCAAUUUUUUGA---GGCCUUGCGUUUCUUAGCAGGGCU
+#=GR SEQ12004_EFTUD2_4_22_chr1_11908180-11908280_+_promoter-TSS_1-91      PP .............................*******************************************************************...*******9988888888*******
+SEQ12509_EFTUD2_5_13_chr1_44731033-44731133_-_promoter-TSS_1-79              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CCUUUUACUAAAGAUUUCCGUGGAGAGAAACCGUUUUGAGUUUCAAGCAAAUUUUUUGA---AGCCCUAUGUU----GGUGGGGUU
+#=GR SEQ12509_EFTUD2_5_13_chr1_44731033-44731133_-_promoter-TSS_1-79      PP .....................................***********************************************************...***********....*********
+SEQ12062_EFTUD2_4_31_chr1_210374157-210374257_-_U5_snRNA_snRNA_1-100         ~~~~~~~~~~~~CUCUUCAGAUCGAAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACAAAUCA--GUUAUAAGCUAAUUUUUUGU---AAGCCUUGCCC------UGGGGAG
+#=GR SEQ12062_EFTUD2_4_31_chr1_210374157-210374257_-_U5_snRNA_snRNA_1-100 PP ............*****************************************************999988866..66777888889999999999...88888888888......999999*
+SEQ12715_EFTUD2_5_81_chr1_11909809-11909908_-_U5_snRNA_snRNA_1-99            ~~~~~~~~~~~~~~~~~~~UAUCGCAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGGAAUAAUUCUGAGUUUUAAACCAAUUUUUUAGAGGUCUUGCAUUUU----U-UAGCAAG
+#=GR SEQ12715_EFTUD2_5_81_chr1_11909809-11909908_-_U5_snRNA_snRNA_1-99    PP ...................99************************************99******************999999999888777776657644444444444....4.5555555
+#=GC SS_cons                                                                 ::<<<<--<<<<<<<<<<<--------<<<<<<<<___________>>>>>>>>--->>>>>>>>>>>------>>>>-----------------<...-<<<<<<____....__>>>>>>>
+#=GC RF                                                                      auccccuGgggccacuacauauCGAAcaagucUcUcGCCUUUUACuAgAgacuuCCGuguaguggcccaauuaagggguuuaaacuAAUUUUUGga...agcccuuuuuu....uuaagggcu
+//
