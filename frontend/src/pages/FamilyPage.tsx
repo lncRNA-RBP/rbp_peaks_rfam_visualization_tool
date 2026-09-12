@@ -68,11 +68,12 @@ export default function FamilyPage() {
           <figcaption className="structure-cell__caption">
             {family.family_id} Structure
           </figcaption>
-          <StructureImage
-            filename={family.rfam_svg_file}
-            alt={`${family.family_id} Rfam structure`}
-            className="structure-img--large"
-          />
+          <div className="structure-cell__canvas structure-cell__canvas--large">
+            <StructureImage
+              filename={family.rfam_svg_file}
+              alt={`${family.family_id} Rfam structure`}
+            />
+          </div>
         </figure>
         <figure className="structure-cell structure-cell--large">
           <figcaption className="structure-cell__caption">
@@ -81,11 +82,12 @@ export default function FamilyPage() {
               {family.hit_count} peaks
             </span>
           </figcaption>
-          <StructureImage
-            filename={family.svg_file}
-            alt={`${rbpName} × ${family.family_id} peak structure`}
-            className="structure-img--large"
-          />
+          <div className="structure-cell__canvas structure-cell__canvas--large">
+            <StructureImage
+              filename={family.svg_file}
+              alt={`${rbpName} × ${family.family_id} peak structure`}
+            />
+          </div>
         </figure>
       </section>
 

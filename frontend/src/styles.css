@@ -350,6 +350,19 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.12s ease, border-color 0.12s ease,
+    transform 0.12s ease;
+}
+.family-row:hover {
+  text-decoration: none;
+  border-color: var(--line-strong);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.09);
+  transform: translateY(-1px);
+}
+.family-row:hover .family-row__expand {
+  opacity: 1;
 }
 .family-row__accent {
   width: 5px;
@@ -381,6 +394,7 @@ a:hover {
 }
 .family-row__metrics {
   display: flex;
+  align-items: center;
   gap: 20px;
   font-size: 13px;
   color: var(--ink-soft);
@@ -389,15 +403,16 @@ a:hover {
   font-variant-numeric: tabular-nums;
   color: var(--ink);
 }
+.family-row__expand {
+  color: var(--accent);
+  font-weight: 600;
+  opacity: 0.55;
+  transition: opacity 0.12s ease;
+}
 .family-row__structures {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 18px;
-}
-.family-row__cta {
-  display: inline-block;
-  margin-top: 14px;
-  font-size: 13px;
 }
 
 /* ---------- Structure cells ---------- */
@@ -425,17 +440,31 @@ a:hover {
   color: var(--ink-faint);
   font-variant-numeric: tabular-nums;
 }
+/* Scale each SVG to the full width of its cell with height auto. The R2R
+   nucleotide font is a fixed fraction of each drawing's width, so scaling to a
+   large width keeps every nucleotide legible regardless of aspect ratio, and
+   SVG stays crisp. Very wide ribbons (e.g. U6) can scroll horizontally. */
+.structure-cell__canvas {
+  background: #fff;
+  padding: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.structure-cell__canvas--large {
+  padding: 18px;
+}
 .structure-img {
   display: block;
   width: 100%;
-  height: 240px;
-  object-fit: contain;
-  padding: 12px;
-  background: #fff;
+  height: auto;
 }
-.structure-img--large {
-  height: 460px;
-  padding: 20px;
+/* Expanded view: never shrink below the drawing's natural size — narrow ones
+   still fill the cell (min-width) while wide ribbons render full-size and the
+   canvas scrolls horizontally, so every nucleotide stays large. */
+.structure-cell__canvas--large .structure-img {
+  width: auto;
+  min-width: 100%;
+  max-width: none;
 }
 .structure-missing {
   display: flex;
@@ -443,7 +472,7 @@ a:hover {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  height: 240px;
+  min-height: 200px;
   color: var(--ink-faint);
   font-size: 13px;
 }
@@ -488,7 +517,7 @@ a:hover {
   font-variant-numeric: tabular-nums;
 }
 .family-page__structures {
-  max-width: 1120px;
+  max-width: 1440px;
   margin: 0 auto 40px;
   padding: 0 32px;
   display: grid;

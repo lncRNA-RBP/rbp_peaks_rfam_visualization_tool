@@ -9,17 +9,16 @@ interface Props {
   color: string;
 }
 
+// The whole row is a single link to the expanded family view.
 export default function FamilyRow({ family, rbpName, color }: Props) {
   const to = `/rbp/${rbpName}/family/${family.accession}`;
   return (
-    <div className="family-row">
+    <Link to={to} className="family-row">
       <div className="family-row__accent" style={{ background: color }} />
       <div className="family-row__body">
         <div className="family-row__head">
           <div>
-            <Link to={to} className="family-row__name">
-              {family.family_id}
-            </Link>
+            <span className="family-row__name">{family.family_id}</span>
             <span className="family-row__acc">{family.accession}</span>
           </div>
           <div className="family-row__metrics">
@@ -29,6 +28,7 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
             <span>
               best E-value <b>{evalue(family.best_evalue)}</b>
             </span>
+            <span className="family-row__expand">Open expanded view &rarr;</span>
           </div>
         </div>
 
@@ -37,10 +37,12 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
             <figcaption className="structure-cell__caption">
               {family.family_id} Structure
             </figcaption>
-            <StructureImage
-              filename={family.rfam_svg_file}
-              alt={`${family.family_id} Rfam structure`}
-            />
+            <div className="structure-cell__canvas">
+              <StructureImage
+                filename={family.rfam_svg_file}
+                alt={`${family.family_id} Rfam structure`}
+              />
+            </div>
           </figure>
 
           <figure className="structure-cell">
@@ -50,17 +52,15 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
                 {family.hit_count} peaks
               </span>
             </figcaption>
-            <StructureImage
-              filename={family.svg_file}
-              alt={`${rbpName} × ${family.family_id} peak structure`}
-            />
+            <div className="structure-cell__canvas">
+              <StructureImage
+                filename={family.svg_file}
+                alt={`${rbpName} × ${family.family_id} peak structure`}
+              />
+            </div>
           </figure>
         </div>
-
-        <Link to={to} className="family-row__cta">
-          View all peaks &amp; enlarged structures &rarr;
-        </Link>
       </div>
-    </div>
+    </Link>
   );
 }

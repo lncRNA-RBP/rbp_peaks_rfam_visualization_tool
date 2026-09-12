@@ -57,7 +57,15 @@ DATABASES = {
         "PASSWORD": os.getenv("DB_PASSWORD", ""),
         "HOST": os.getenv("DB_HOST", "127.0.0.1"),
         "PORT": os.getenv("DB_PORT", "3306"),
-        "OPTIONS": {"charset": "utf8mb4"},
+        "OPTIONS": {
+            "charset": "utf8mb4",
+            # Fail fast (and clearly) if the campus DB is unreachable, instead
+            # of hanging on the default OS connect timeout.
+            "connect_timeout": int(os.getenv("DB_CONNECT_TIMEOUT", "10")),
+        },
+        # Reuse the connection across requests to avoid reconnecting (and
+        # re-timing-out) on every call to a remote DB.
+        "CONN_MAX_AGE": int(os.getenv("DB_CONN_MAX_AGE", "60")),
         # Externally managed; never let Django write or migrate these tables.
         "TEST": {"MIRROR": "default"},
     }
