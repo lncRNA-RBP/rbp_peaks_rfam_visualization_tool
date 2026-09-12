@@ -16,6 +16,7 @@ backend/staticfiles/
 # Node / frontend
 frontend/node_modules/
 frontend/dist/
+frontend/*.tsbuildinfo
 
 # OS
 .DS_Store
