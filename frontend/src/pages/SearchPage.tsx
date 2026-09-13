@@ -8,11 +8,11 @@ export default function SearchPage() {
   return (
     <div className="search-page">
       <div className="search-hero">
-        <h1 className="search-hero__title">RBP × Rfam Explorer</h1>
-        <p className="search-hero__subtitle">
-          Explore ENCORE RNA-binding proteins, the Rfam families their eCLIP
-          peaks hit, and the underlying structures.
-        </p>
+        <h1 className="search-hero__title">
+          RBP Binding Peaks Exploration
+          <br />
+          <span className="search-hero__title-sub">× Rfam Explorer</span>
+        </h1>
 
         {loading && <p className="muted">Loading proteins…</p>}
         {error && (
