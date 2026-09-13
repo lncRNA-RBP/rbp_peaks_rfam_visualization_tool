@@ -214,6 +214,44 @@ a:hover {
   color: var(--ink-soft);
   margin: 0 0 16px;
 }
+.rbp-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+.rbp-card__meta-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.rbp-card__meta-label {
+  flex: none;
+  width: 78px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.rbp-card__species {
+  font-style: italic;
+  color: var(--ink);
+}
+.rbp-card__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip {
+  display: inline-block;
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid #d7e3ef;
+  border-radius: 999px;
+}
 .rbp-card__stats {
   display: flex;
   gap: 32px;

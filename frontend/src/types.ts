@@ -14,6 +14,8 @@ export interface RbpCard {
   rbp_name: string;
   rbp_full_name: string | null;
   rbp_description: string | null;
+  species: string | null;
+  cell_lines: string[];
 }
 
 export interface FamilySummary {

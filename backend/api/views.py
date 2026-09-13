@@ -37,6 +37,23 @@ def rbp_index(request):
     return JsonResponse({"rbps": rows})
 
 
+def _resolve_cell_lines(cell_list):
+    """Map a comma-separated cell_list ("1,2") to display names via
+    encore_cell_lines, preserving the listed order and dropping unknown ids."""
+    if not cell_list:
+        return []
+    ids = []
+    for part in str(cell_list).split(","):
+        part = part.strip()
+        if part.isdigit():
+            ids.append(int(part))
+    if not ids:
+        return []
+    rows = fetch_all("SELECT cell_line_id, cell_line_name FROM encore_cell_lines")
+    names = {r["cell_line_id"]: r["cell_line_name"] for r in rows}
+    return [names[i] for i in ids if i in names]
+
+
 def rbp_detail(request, rbp_name):
     """RBP name card + the families it hits, with structure files.
 
@@ -44,7 +61,8 @@ def rbp_detail(request, rbp_name):
     """
     card = fetch_one(
         """
-        SELECT r.rbp_id, r.rbp_name, m.rbp_full_name, m.rbp_description
+        SELECT r.rbp_id, r.rbp_name, m.rbp_full_name, m.rbp_description,
+               m.species, m.cell_list
         FROM encore_rbps r
         LEFT JOIN rbp_metadata m ON m.rbp_id = r.rbp_id
         WHERE r.rbp_name = %s
@@ -53,6 +71,8 @@ def rbp_detail(request, rbp_name):
     )
     if card is None:
         return JsonResponse({"error": "RBP not found"}, status=404)
+
+    card["cell_lines"] = _resolve_cell_lines(card.pop("cell_list", None))
 
     families = fetch_all(
         """
