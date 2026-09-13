@@ -9,7 +9,7 @@ export default function SearchPage() {
     <div className="search-page">
       <div className="search-hero">
         <h1 className="search-hero__title">
-          RBP Binding Peaks Exploration
+          RBP Binding Peaks
           <br />
           <span className="search-hero__title-sub">× Rfam Explorer</span>
         </h1>
