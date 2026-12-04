@@ -1,0 +1,31 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ11237_DROSHA_4_3_chr13_91350600-91350700_+_promoter-TSS_8-85    DE {NR_029492}
+#=GS SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_9-85   DE {NR_029492}
+#=GS SEQ11490_DROSHA_6_61_chr13_91350745-91350845_+_promoter-TSS_1-82   DE {NR_029492}
+#=GS SEQ11539_DROSHA_7_78_chr13_91350717-91350817_+_promoter-TSS_29-100 DE {NR_029492}
+#=GS SEQ11441_DROSHA_6_07_chr13_91351018-91351118_+_promoter-TSS_44-100 DE {NR_029492}
+#=GS SEQ11406_DROSHA_5_7_chr7_100093732-100093831_-_promoter-TSS_1-64   DE {NR_029510}
+#=GS SEQ11439_DROSHA_6_06_chr7_100093800-100093899_-_promoter-TSS_53-99 DE {NR_029510}
+#=GS SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_85-9   DE {NR_029492}
+
+SEQ11237_DROSHA_4_3_chr13_91350600-91350700_+_promoter-TSS_8-85            AGAAUAAUGUC-AAAGUGCUUACAGUGCAGGUAGUGAUAU----GUGCAUCUA-CUGCAGUGAAGGCACUUGUAGCAUUAUGGU
+#=GR SEQ11237_DROSHA_4_3_chr13_91350600-91350700_+_promoter-TSS_8-85    PP ***********.***************************8....99*******.******************************
+SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_9-85           UCUGUAGCACU-AAAGUGCUUAUAGUGCAGGUAGUGUUU-----AGUUAUCUA-CUGCAUUAUGAGCACUUAAAGUACUGCUAG
+#=GR SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_9-85   PP ***********.**************************9.....6999*****.******************************
+SEQ11490_DROSHA_6_61_chr13_91350745-91350845_+_promoter-TSS_1-82           CUUUUUGUUCU-AAGGUGCAUCUAGUGCAGAUAGUGAAGUAGAUUAGCAUCUA-CUGCCCUAAGUGCUCCUUCUGGCAUAAGAA
+#=GR SEQ11490_DROSHA_6_61_chr13_91350745-91350845_+_promoter-TSS_1-82   PP ***********.*****************************************.******************************
+SEQ11539_DROSHA_7_78_chr13_91350717-91350817_+_promoter-TSS_29-100         CUUUUUGUUCU-AAGGUGCAUCUAGUGCAGAUAGUGAAGUAGAUUAGCAUCUA-CUGCCCUAAGUGCUCCUUCU~~~~~~~~~~
+#=GR SEQ11539_DROSHA_7_78_chr13_91350717-91350817_+_promoter-TSS_29-100 PP ***********.*****************************************.********************..........
+SEQ11441_DROSHA_6_07_chr13_91351018-91351118_+_promoter-TSS_44-100         UCUGUAGCACU-AAAGUGCUUAUAGUGCAGGUAGUGUUU-----AGUUAUCUA-CUGCAUUAUG~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ11441_DROSHA_6_07_chr13_91351018-91351118_+_promoter-TSS_44-100 PP ***********.**************************9.....6999*****.**********....................
+SEQ11406_DROSHA_5_7_chr7_100093732-100093831_-_promoter-TSS_1-64           ~~~~~~~~~~~~~~~~~GCUGUUCGUGCAGGUAGUGUGAU--UACCCAACCUA-CUGCUGAGCUAGCACUUCCCGAGCCCCCGG
+#=GR SEQ11406_DROSHA_5_7_chr7_100093732-100093831_-_promoter-TSS_1-64   PP .................***********************..99*********.******************************
+SEQ11439_DROSHA_6_06_chr7_100093800-100093899_-_promoter-TSS_53-99         CUGGGGGCUCC-AAAGUGCUGUUCGUGCAGGUAGUGUGAU--UACCCAAC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ11439_DROSHA_6_06_chr7_100093800-100093899_-_promoter-TSS_53-99 PP ***********.*********************7777777..44444443..................................
+SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_85-9           CUAGCAGUACUUUAAGUGCUCAUAAUGCAG-UAGAUAACU-----AAACACUACCUGCACUAUAAGCACUU-UAGUGCUACAGA
+#=GR SEQ11492_DROSHA_6_63_chr13_91351053-91351152_+_promoter-TSS_85-9   PP ********9852599**************8.9*9988885.....5555599955**************98.68999*******
+#=GC SS_cons                                                               :::::::::::.:<<<-<<<<-----<<-<-<<_______.._________>>.>->>----->>>>->>>:::::::::::::
+#=GC RF                                                                    cugguaGUgCu.AAAGUGCuuAUAGUGCAGGUAGUGuuau..auuaguAUCUA.CUGCAgUguaaGCACUUccuGcacuaccag
+//

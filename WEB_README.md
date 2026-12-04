@@ -1,7 +1,7 @@
 # RBP × Rfam data — web development reference
 
 Everything a web front end or API needs to read the ENCORE RBP × Rfam hit data
-from MySQL. It covers **only these five tables**:
+from MySQL. It covers **only these six tables**:
 
 | Table | One row per | Owned by |
 |---|---|---|
@@ -10,6 +10,7 @@ from MySQL. It covers **only these five tables**:
 | `rfam_family` | Rfam family | ingest loader |
 | `rbp_peak` | cmsearch hit (peak × family × model offset) | ingest loader |
 | `peak_structures` | RBP × family (structure files) | ingest loader |
+| `encore_cell_lines` | cell line (id → name lookup) | pre-existing, read-only lookup |
 
 The database holds other tables (transcripts, GENCODE, RefSeq JSON, …); they are
 out of scope here. For how the data is parsed and loaded, see [README.md](README.md).
@@ -47,12 +48,17 @@ erDiagram
         int rbp_id PK,FK
         varchar rbp_full_name
         text rbp_description
+        varchar cell_list "1,2"
+        int peak_count "total eCLIP peaks"
+        int hit_count "Rfam hits = rbp_peak rows"
+        varchar species "Homo Sapiens"
+        varchar rbp_domain
     }
     rfam_family {
         int rfam_id PK
         char accession UK "RF00020"
         varchar family_id "U5"
-        varchar rfam_svg_file
+        varchar rfam_svg_file "RF00020.svg"
     }
     peak_structures {
         int rbp_id PK,FK
@@ -121,6 +127,11 @@ The RBP's name card. At most one row per RBP.
 | `rbp_id` | `INT` | no | Primary key and FK → `encore_rbps`. | `36` |
 | `rbp_full_name` | `VARCHAR(255)` | yes | Full protein name. | `Elongation Factor Tu GTP Binding Domain Containing 2` |
 | `rbp_description` | `TEXT` | yes | Paragraph describing function. Can be long, and contains colons and parentheses — render as text, never as HTML. | `The RNA-binding protein EFTUD2 (…) is a highly conserved GTPase that …` |
+| `cell_list` | `VARCHAR(45)` | yes | Comma-separated `encore_cell_lines.cell_line_id` values. Curated by hand. Resolve each id to `cell_line_name` for display. | `1,2` |
+| `peak_count` | `INT UNSIGNED` | yes | **Total eCLIP peaks for this RBP, hit or not** — loaded from the name cards. **Not** derivable from `rbp_peak`, which only holds peaks that matched a family. | `1278` |
+| `hit_count` | `INT UNSIGNED` | yes | **Rfam hits for this RBP = `rbp_peak` row count** (a peak hitting several families counts once per hit). Derived, maintained by the loader — do not edit. | `15` |
+| `species` | `VARCHAR(45)` | yes | Species name, curated by hand. | `Homo Sapiens` |
+| `rbp_domain` | `VARCHAR(255)` | yes | RNA-binding domain(s). From the name cards once they carry it — NULL until then. | `RRM` |
 
 ### `rfam_family`
 
@@ -131,7 +142,7 @@ One row per Rfam family seen in any loaded RBP's hits.
 | `rfam_id` | `INT UNSIGNED` | no | Primary key, auto-increment. Internal — see identifier table. | `1` |
 | `accession` | `CHAR(7)` | no | Rfam accession, **unique**, always `RF` + 5 digits. | `RF00020` |
 | `family_id` | `VARCHAR(64)` | no | Rfam short name, for display. May contain `_` and `-`. **Not unique.** | `U5`, `mir-939`, `sno_ZL8` |
-| `rfam_svg_file` | `VARCHAR(255)` | yes | File name of the family's R2R structure diagram. NULL if no loaded folder supplied one. | `cm_1_RF00020_U5.R2R.sto.svg` |
+| `rfam_svg_file` | `VARCHAR(255)` | yes | File name of the family's structure diagram, now named by accession. Served from `structures/families/`. NULL if none. | `RF00020.svg` |
 
 Link out to Rfam with `https://rfam.org/family/{accession}`.
 
@@ -144,8 +155,8 @@ RBP's peaks — so they live here rather than on `rfam_family`.
 |---|---|---|---|---|
 | `rbp_id` | `INT` | no | Composite PK part 1, FK → `encore_rbps`. | `36` |
 | `rfam_id` | `INT UNSIGNED` | no | Composite PK part 2, FK → `rfam_family`. | `1` |
-| `sto_file` | `VARCHAR(255)` | yes | Stockholm alignment of this RBP's peaks against the family. Plain text. | `cm_1.original.sto` |
-| `svg_file` | `VARCHAR(255)` | yes | R2R structure diagram for this RBP's alignment. | `cm_1.R2R.sto.svg` |
+| `sto_file` | `VARCHAR(255)` | yes | Stockholm alignment of this RBP's peaks against the family. Plain text. Served from `structures/<RBP>/sto/`. | `new_cm_1.original.sto` |
+| `svg_file` | `VARCHAR(255)` | yes | R2R structure diagram for this RBP's alignment. Served from `structures/<RBP>/peak_structures/`. | `new_cm_1.R2R.sto.svg` |
 
 ### `rbp_peak`
 
@@ -227,12 +238,22 @@ rows — against different families, or the same family at different model offse
 
 - `rfam_family.rfam_svg_file`, `peak_structures.sto_file` and
   `peak_structures.svg_file` hold **bare file names only**, not paths or URLs.
-- They live inside the RBP's source folder, e.g. `data/sample_13_EFTUD2/`.
-  **The folder name is not currently stored in the database**, so the web layer
-  has to know how to map an RBP to its folder (today:
-  `sample_<n>_<rbp_name>`). The `<n>` is not derivable from these tables.
-- File names repeat across RBPs: every folder has its own `cm_1.original.sto`.
-  Always resolve a file against that RBP's folder, never globally.
+- Files live in the repo-root `structures/` tree, laid out by **RBP name** and
+  by kind. The folder is now keyed by `rbp_name` (no `sample_<n>_` prefix), so
+  the web layer maps a bare file name to its URL from the RBP/accession alone:
+
+  | DB column | On disk | Served at |
+  |---|---|---|
+  | `rfam_family.rfam_svg_file` | `structures/families/<file>` | `/static/structures/families/<file>` |
+  | `peak_structures.svg_file` | `structures/<RBP>/peak_structures/<file>` | `/static/structures/<RBP>/peak_structures/<file>` |
+  | `peak_structures.sto_file` | `structures/<RBP>/sto/<file>` | `/static/structures/<RBP>/sto/<file>` |
+
+  where `<RBP>` is `encore_rbps.rbp_name` (e.g. `EFTUD2`) and `<file>` is the
+  stored bare file name (e.g. `RF00020.svg`, `new_cm_1.R2R.sto.svg`).
+- Peak file names repeat across RBPs: every RBP has its own `new_cm_1.original.sto`.
+  Always resolve a peak file under that RBP's folder, never globally. The family
+  SVG (`structures/families/`) is global — one diagram per accession, shared
+  across every RBP that hits the family.
 - SVGs can be served as `<img>` or inlined; `.sto` files are plain text and
   should be served as `text/plain` or parsed.
 - `rfam_svg_file` is a single value per family, even when several RBPs hit it.
@@ -248,24 +269,42 @@ requires. Always use parameters — never string-interpolate user input.
 
 ### 1. RBP index — RBPs that have hits
 
+`peak_count` and `hit_count` are stored on `rbp_metadata` (the loader maintains
+them), so read them directly rather than recomputing. The inner join to
+`rbp_peak` still restricts the list to RBPs that actually have hits, and
+`family_count` is the one count not stored.
+
 ```sql
 SELECT r.rbp_id, r.rbp_name, m.rbp_full_name,
-       COUNT(p.peak_id)          AS hit_count,
+       m.peak_count, m.hit_count,
        COUNT(DISTINCT p.rfam_id) AS family_count
 FROM encore_rbps r
 JOIN rbp_peak p          ON p.rbp_id = r.rbp_id
 LEFT JOIN rbp_metadata m ON m.rbp_id = r.rbp_id
-GROUP BY r.rbp_id, r.rbp_name, m.rbp_full_name
+GROUP BY r.rbp_id, r.rbp_name, m.rbp_full_name, m.peak_count, m.hit_count
 ORDER BY r.rbp_name;
 ```
+
+`peak_count` (total eCLIP peaks, hit or not) and `hit_count` (Rfam hits =
+`rbp_peak` rows) are different numbers: `peak_count` is typically far larger,
+since most peaks match no family. For EFTUD2, `peak_count = 1278` but
+`hit_count = 15`.
 
 ### 2. RBP page header — the name card
 
 ```sql
-SELECT r.rbp_id, r.rbp_name, m.rbp_full_name, m.rbp_description
+SELECT r.rbp_id, r.rbp_name, m.rbp_full_name, m.rbp_description,
+       m.species, m.cell_list, m.rbp_domain, m.peak_count, m.hit_count
 FROM encore_rbps r
 LEFT JOIN rbp_metadata m ON m.rbp_id = r.rbp_id
 WHERE r.rbp_name = %s;
+```
+
+`cell_list` is a comma-separated list of `encore_cell_lines.cell_line_id`
+values; resolve each to `cell_line_name` for display:
+
+```sql
+SELECT cell_line_id, cell_line_name FROM encore_cell_lines;
 ```
 
 ### 3. RBP page — families it hits, with structure files

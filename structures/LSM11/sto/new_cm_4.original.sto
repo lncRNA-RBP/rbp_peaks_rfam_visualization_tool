@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ25952_LSM11_4_62_chr6_26123421-26123520_-_promoter-TSS_73-7  DE (NM_003512)
+#=GS SEQ25895_LSM11_3_74_chr6_26123445-26123545_-_promoter-TSS_97-32 DE (NM_003512)
+
+SEQ25952_LSM11_4_62_chr6_26123421-26123520_-_promoter-TSS_73-7          ------------------AGCUCUUUUAGUGGGUA--UCUGGGUGGCUCUUAAAAGAGCCUUUGGGGUUAGGUGUUAAGACGCUUAC---
+#=GR SEQ25952_LSM11_4_62_chr6_26123421-26123520_-_promoter-TSS_73-7  PP ..................67888777634444444..9*********************************************9866...
+SEQ25895_LSM11_3_74_chr6_26123445-26123545_-_promoter-TSS_97-32         -------------------GCUCUUUUAGUGGGU--AUCUGGGUGGCUCUUAAAAGAGCCUUUGGGGUUAGGUGUUAAGACGCUUAC---
+#=GR SEQ25895_LSM11_3_74_chr6_26123445-26123545_-_promoter-TSS_97-32 PP ...................666666653343334..49*********************************************9976...
+#=GC SS_cons                                                            :::::::::::::::::::::::::::.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                 aAAaUGUGUUGGUCUUUUAGCUCUUUU.GUAAUUAAAUCUGGAuGUACCUCAAAAGAaUCUUaAGACUGUGGUGaUAAGAuGCUUUCCUC
+//

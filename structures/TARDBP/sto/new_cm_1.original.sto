@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq40408_TARDBP_4_7_chr10_7869241-7869341_+_intron_7-95                                 DE {NM_031923| intron 2 of 6}
+
+seq40408_TARDBP_4_7_chr10_7869241-7869341_+_intron_7-95                                         UGUGUGUGUGUGUCUGUGUGUGUGUGUCUGUGUGU-------GUGUGGAGUGGAGGCAGGA-GUGUAGAGACGCACACACACA-UACACACACAUAAA
+#=GR seq40408_TARDBP_4_7_chr10_7869241-7869341_+_intron_7-95                                 PP ****************************9999986.......899***************9.677999***************.**************
+seq40038_TARDBP_4_22_chr5_172439644-172439744_-_{CA}n_Simple_repeat_Simple_repeat_13-84         UGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUG-------------------------UGUGCGCGCGCGUGCGCGCACG-CACGCACACACAUA
+#=GR seq40038_TARDBP_4_22_chr5_172439644-172439744_-_{CA}n_Simple_repeat_Simple_repeat_13-84 PP ************999999999999999999999975.........................6899******************.**************
+seq40472_TARDBP_4_77_chr9_91349615-91349714_-_{TG}n_Simple_repeat_Simple_repeat_9-77            UCUGUGUGUGUGUGUGUGUGUGUGUGU----CUGUCUCUC-U-------------------GCCU----UACAUACACACACC-CACACACACAUACA
+#=GR seq40472_TARDBP_4_77_chr9_91349615-91349714_-_{TG}n_Simple_repeat_Simple_repeat_9-77    PP ************************986....345555555.4...................4444....3689**********.**************
+seq40732_TARDBP_5_04_chr7_110928305-110928404_-_{CA}n_Simple_repeat_Simple_repeat_16-91         UGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGU-GUGC-A-------------------GGUACAUAUACACAUAUGUACC-UACACACAUAUAUU
+#=GR seq40732_TARDBP_5_04_chr7_110928305-110928404_-_{CA}n_Simple_repeat_Simple_repeat_16-91 PP *********************************98.4555.4...................599*******************.**************
+seq40472_TARDBP_4_77_chr9_91349615-91349714_-_{TG}n_Simple_repeat_Simple_repeat_87-9            UGUGUGUGUGUGUAUGUGUGUGUGGGUGUGU-----------GUAUGUAA--GGCAGAGAG-----ACAGACACACACACACA-CACACACACACAGA
+#=GR seq40472_TARDBP_4_77_chr9_91349615-91349714_-_{TG}n_Simple_repeat_Simple_repeat_87-9    PP ************9999999999988887777...........45678888..888888775.....78888889999999999.**************
+seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_1-62          UGUGUGUGUGUGUGUGUGUGUGUGUGUAU-------------GU---------------GU-------AUAUAUACACAUACA-CACACACACAUACU
+#=GR seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_1-62  PP ******99999988888888888887776.............46...............64.......678889999999999.9999999*******
+seq40858_TARDBP_5_18_chr15_74579808-74579907_+_{GT}n_Simple_repeat_Simple_repeat_20-98          CGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUGUG-------------------UGUGCGCGCGCGCGCACACGCAAAAAAUACACACGUU
+#=GR seq40858_TARDBP_5_18_chr15_74579808-74579907_+_{GT}n_Simple_repeat_Simple_repeat_20-98  PP *********998667888888888888888888877666667...................899999999999999999999536889**********
+#=GC SS_cons                                                                                    <<<<<<<<<<<<-<-<<<<<<<<<<<<<<<<<--<<____._~~~~~~~~~~~~~~~~~~~>>-->>>>>>>>>>>>>>>>>>.>>>>>>>>>>>>::
+#=GC RF                                                                                         cGcGGGCGuGuGAGUGuGuGuGuguGaGuGuGUGuCGCUC.G~~~~~~~~~~~~~~~~~~~GgUCCaCgCuCaugCaCaCaCC.CaCaCGCCCgCgCu
+//

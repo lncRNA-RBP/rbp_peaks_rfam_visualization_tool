@@ -1,0 +1,30 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_15-90                               DE {NM_001178014| intron 9 of 15}
+#=GS seq39878_TARDBP_3_97_chr1_183477391-183477490_+_intron_36-99                              DE {NM_001174061| intron 1 of 21}
+#=GS seq41789_TARDBP_6_48_chr11_1562624-1562723_-_intron_10-85                                 DE {NM_004420| intron 3 of 6}
+
+seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_15-90                                       UAUG-CAUGUGUAUGUAUGUAUAUGCAUGUGUAUGUAUAU--GCAUGCAUAUGUAUGUAUAUGCAUGCAUGUG-UAUGUA
+#=GR seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_15-90                               PP ****.*******************************9998..666679999**********************.******
+seq39878_TARDBP_3_97_chr1_183477391-183477490_+_intron_36-99                                      -------CAUAUGUGUAUAUAUACAUAUAUACAUGUGUGCAUAUGUGUAUAUAUGCAUAUAUACACGUGUG---------
+#=GR seq39878_TARDBP_3_97_chr1_183477391-183477490_+_intron_36-99                              PP .......****************************************************************.........
+seq41789_TARDBP_6_48_chr11_1562624-1562723_-_intron_10-85                                         GUGU--GCAUGUAUGUGUGUGUGUGCAUGUGCAUGCAUGUAUGUGUGUGCAUGUACAUGUGUGCAUGUAUGG--GCAUAU
+#=GR seq41789_TARDBP_6_48_chr11_1562624-1562723_-_intron_10-85                                 PP ****..789999******************************************************999987..******
+seq40916_TARDBP_5_26_chr8_140300219-140300318_-_{ATGC}n_Simple_repeat_Simple_repeat_20-97         CAUG-CAUAUGUAUGUGUGCAUGCGUGCAUAUGUGCGUGUAUGUGUGUAUGCAUGCGUGCGUGCAUGCAUAUG-UGUGUU
+#=GR seq40916_TARDBP_5_26_chr8_140300219-140300318_-_{ATGC}n_Simple_repeat_Simple_repeat_20-97 PP ****.********************************************************************.******
+seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_1-70            ~~~~~~~~~UGUGUGUGUGUGUGUGUGUGUGUGUGUAUGUGUAUAUAUACACAUACACACACACACAUACUGC-AUGCCU
+#=GR seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_1-70    PP .........****************************************************************.******
+seq40340_TARDBP_4_62_chr10_68758508-68758607_+_{TA}n_Simple_repeat_Simple_repeat_99-48            -------------UAUAUAUAUGUGUGUGUACAUAUAUACAAACGUGUGUACAUAUAUAUAUGUA---------------
+#=GR seq40340_TARDBP_4_62_chr10_68758508-68758607_+_{TA}n_Simple_repeat_Simple_repeat_99-48    PP .............****************************************************...............
+seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_61-12           --------------GUAUGUGUGUGUGUGUAUGUGUAUAUAUACACAUACACACACACACACAC----------------
+#=GR seq41134_TARDBP_5_51_chr3_185820163-185820262_-_{GT}n_Simple_repeat_Simple_repeat_61-12   PP ..............**************************************************................
+seq42350_TARDBP_7_83_chr17_82723604-82723703_+_{GT}n_Simple_repeat_Simple_repeat_7-86             AUGUGUGCAUAUGUGUAUGUGUGCACACGUGUGUGCAUGUGUGUACGCGUGUGCGCGCACAUGUAUGUGUGCAGGCGUGU
+#=GR seq42350_TARDBP_7_83_chr17_82723604-82723703_+_{GT}n_Simple_repeat_Simple_repeat_7-86     PP ****989999****************************9999999999999999**************999998******
+seq40121_TARDBP_4_33_chr6_156812926-156813026_+_{GT}n_Simple_repeat_Simple_repeat_23-100          UGUG-UGUGUGUGUGUGUGUGUGUGUGUGUAUGUAUAUACAUACGUAUGUAUAUACAUAUAUAUACACAUACG-UAUGUA
+#=GR seq40121_TARDBP_4_33_chr6_156812926-156813026_+_{GT}n_Simple_repeat_Simple_repeat_23-100  PP ****.********************************************************************.******
+seq39661_TARDBP_3_31_chr6_4894826-4894925_+_{TA}n_Simple_repeat_Simple_repeat_35-98               ------GUGUAUAUACACACAUGUGUAUGUGUGUGUAUAU--AUACACACG--UACGUGUGUAUAUAUACAC------AU
+#=GR seq39661_TARDBP_3_31_chr6_4894826-4894925_+_{TA}n_Simple_repeat_Simple_repeat_35-98       PP ......5556778888888888888888888888888733..555555555..5778888888888776555......7*
+#=GC SS_cons                                                                                      <<<<.-<<<<<-<<<<<<<<<<<<-<<<<<<<<<<<______>>>>>>>>>>>->>>>>>>>>>>>->>>>>-.>>>>::
+#=GC RF                                                                                           aCCu.CCCaaaUauauauauauauGuaCGuauguguAUAUaAauguauaCGuaGauauauauguauUuuuGGU.gGGuUU
+//

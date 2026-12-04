@@ -1,0 +1,16 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq30415_PTBP1_3_81_chr10_73126083-73126183_-_promoter-TSS_1-98   DE {NR_145776}
+#=GS seq29689_PTBP1_3_04_chr14_91126385-91126485_+_promoter-TSS_40-100 DE {NR_003709}
+#=GS seq29682_PTBP1_3_01_chr14_91126479-91126579_+_TTS_1-74            DE {NR_003709}
+
+seq30415_PTBP1_3_81_chr10_73126083-73126183_-_promoter-TSS_1-98           ~~~~~~~~~~~~~~~~~~~~~~~~UAAAGAAUGGCUCCUCUGUUUAUAACACACCCAACAGGAAUCUGGGGUCAAUGUGAUGAGAGGCACAAAGCUUGUGGCCUCCCUACAAACAAAUGCCU-------
+#=GR seq30415_PTBP1_3_81_chr10_73126083-73126183_-_promoter-TSS_1-98   PP ........................**************************************************************************************************.......
+seq29689_PTBP1_3_04_chr14_91126385-91126485_+_promoter-TSS_40-100         GGGGUGUGCUCAGAGCAGGGGGCCCGAAGAAUGCCUCCUCUGUUUACAACACACCCAAUAG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq29689_PTBP1_3_04_chr14_91126385-91126485_+_promoter-TSS_40-100 PP *************************************************************....................................................................
+seq29682_PTBP1_3_01_chr14_91126479-91126579_+_TTS_1-74                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAAUAGGAAUCUGGGGUCAUUGUGACAAGGGACACAGAGCUUGUGACCUCCCUACAAACAAAUGCCCUACACAU
+#=GR seq29682_PTBP1_3_01_chr14_91126479-91126579_+_TTS_1-74            PP .......................................................**************************************************************************
+#=GC SS_cons                                                              :<<<<<<<----<<<<<<<<<<<<________>>>->>>>>>>>>---->>>>>>>------------<<<<---<<<--<<-<<<-<<<<<___>>>>>->>>----->>->>>--->>>>:::::::
+#=GC RF                                                                   GGGGuGUgCUCAgagCaGgGGgCcugAAGAAUgGcUCCuCuGuuuAcAAcACaCCCAAcAGGAAuCUGgGgucAuuGuGAcgAgGggcacaaAacuuguggcCuuccUAcgAaCaaAUacCcuACAugU
+//

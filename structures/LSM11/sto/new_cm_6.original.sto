@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ25961_LSM11_4_7_chr2_85545049-85545148_+_3__44-99   DE UTR (NM_001142269| exon 14 of 14)
+#=GS SEQ25935_LSM11_4_31_chr2_85545032-85545132_+_3__61-100 DE UTR (NM_001142269| exon 14 of 14)
+
+SEQ25961_LSM11_4_7_chr2_85545049-85545148_+_3__44-99           CAUGGAGAAAGCUGACUUGGCUGGUGUGGUACAGAGAAGCCAGCUUGUUUACAUGC~~~~~~~~~~
+#=GR SEQ25961_LSM11_4_7_chr2_85545049-85545148_+_3__44-99   PP ********************************************************..........
+SEQ25935_LSM11_4_31_chr2_85545032-85545132_+_3__61-100         CAUGGAGAAAGCUGACUUGGCUGGUGUGGUACAGAGAAGC~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ25935_LSM11_4_31_chr2_85545032-85545132_+_3__61-100 PP ****************************************..........................
+#=GC SS_cons                                                   <<<<<<<-<<<<-<<<--<<<<<<<<<___>>------>>>>>>>->>>----->>>>->>>>>>>
+#=GC RF                                                        CaUGGagAaaGCUgACUUgGCuGGuGUGGUACAGAGAAgCCaGCuUGUuUACAUGCuuAcuCCAuG
+//

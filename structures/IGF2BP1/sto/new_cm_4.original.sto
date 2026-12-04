@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq22100_IGF2BP1_3_73_chr7_98881778-98881878_+_TTS_1-100          DE {NR_037403}
+#=GS seq22256_IGF2BP1_4_24_chr7_98881721-98881821_+_promoter-TSS_1-100 DE {NR_132754}
+#=GS seq22235_IGF2BP1_4_16_chr7_98881764-98881863_+_TTS_1-99           DE {NR_037403}
+#=GS seq22173_IGF2BP1_3_95_chr7_98881748-98881847_+_promoter-TSS_1-99  DE {NR_132754}
+
+seq22100_IGF2BP1_3_73_chr7_98881778-98881878_+_TTS_1-100                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GCAUGCACGUGUAUGUCUGGGAGUACAAAUGGGUGCGACUGGUUGUAGGGAACUAGCUAUGUGCCUUCUAUUAGGCCAUGACAGUCAAACUGAUAAGAUC~~~~~~~~~~
+#=GR seq22100_IGF2BP1_3_73_chr7_98881778-98881878_+_TTS_1-100          PP ......................................................................................****************************************************************************************************..........
+seq22256_IGF2BP1_4_24_chr7_98881721-98881821_+_promoter-TSS_1-100         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGGAGCCCCAAAGAGGCACGUGUGUGUGUUUGUGUGUGUGUGUAUAUGCUUGUCAGUGCAUGCACGUGUAUGUCUGGGAGUACAAAUGGGUGCGACUGGU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq22256_IGF2BP1_4_24_chr7_98881721-98881821_+_promoter-TSS_1-100 PP .............................****************************************************************************************************...................................................................
+seq22235_IGF2BP1_4_16_chr7_98881764-98881863_+_TTS_1-99                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUAUGCUUGUCAGUGCAUGCACGUGUAUGUCUGGGAGUACAAAUGGGUGCGACUGGUUGUAGGGAACUAGCUAUGUGCCUUCUAUUAGGCCAUGACAGU~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq22235_IGF2BP1_4_16_chr7_98881764-98881863_+_TTS_1-99           PP ........................................................................9**************************************************************************************************.........................
+seq22173_IGF2BP1_3_95_chr7_98881748-98881847_+_promoter-TSS_1-99          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GUUUGUGUGUGUGUGUAUAUGCUUGUCAGUGCAUGCACGUGUAUGUCUGGGAGUACAAAUGGGUGCGACUGGUUGUAGGGAACUAGCUAUGUGCCUUCU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq22173_IGF2BP1_3_95_chr7_98881748-98881847_+_promoter-TSS_1-99  PP ........................................................***************************************************************************************************.........................................
+#=GC SS_cons                                                              :::(((((((---(((---------((((((,,,,<<<<-<-<-<<<<<<<<<<<<--<<<---<<<<<____>>>>>---->>>->>>>>>>>>>>>->->->>>>,<<<<______>>>>,,<<<<<<______>>>>>>,<<<<-<<<<______>>>>>>>>,))))))----------)))---)))))))
+#=GC RF                                                                   aGAGaaGCaaAGUGauGAGuaaUACuGgCuGGAGCCCCaAaGaGgCacGuGuguGugUcugUgUgcgugUgUacacgcUUGUcagUgCacgCaCguGuguGuCuGGGaguacaAAUGugugcGACugGuuGUAGGGaaCuaGcuauGUGcCuUcUaUUaGgCCaugACaGuCaAACUGAUAAGauCUGAuuGCuuC
+//

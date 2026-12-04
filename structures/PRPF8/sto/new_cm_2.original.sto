@@ -1,0 +1,17 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27861_PRPF8_3_8_chr1_44731059-44731159_-_promoter-TSS_1-100    DE {NR_002755}
+#=GS seq27789_PRPF8_3_71_chr1_44731036-44731135_-_promoter-TSS_1-81    DE {NR_002755}
+
+seq27861_PRPF8_3_8_chr1_44731059-44731159_-_promoter-TSS_1-100            ~~~~~~~~~~~UCUCUUCAAAUCGUAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACCGUUUUGAGUUUCAAGCAAAUUUUUUGA--AGCCCUAUGUU--GGUG~~~~~
+#=GR seq27861_PRPF8_3_8_chr1_44731059-44731159_-_promoter-TSS_1-100    PP ...........*************************************************************************************..99988778888..6666.....
+seq27789_PRPF8_3_71_chr1_44731036-44731135_-_promoter-TSS_1-81            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CGCCUUUUACUAAAGAUUUCCGUGGAGAGAAACCGUUUUGAGUUUCAAGCAAAUUUUUUGA--AGCCCUAUGUU--GGUGGGGUU
+#=GR seq27789_PRPF8_3_71_chr1_44731036-44731135_-_promoter-TSS_1-81    PP ...................................*************************************************************..***********..*********
+seq27967_PRPF8_3_92_chr1_11909816-11909916_-_U5_snRNA_snRNA_1-100         ~~~~~~~~~~~UCUCUUCAUAUCGCAUAAAUCUUUCGCCUUUUACUAAAGAUUUCCGUGGAGAGGAAUAAUUCUGAGUUUUAAACCAAUUUUUUAG--AGGUCUUGCAU-UUUU~~~~~~
+#=GR seq27967_PRPF8_3_92_chr1_11909816-11909916_-_U5_snRNA_snRNA_1-100 PP ...........***************************************************************************8888888888..55555423333.2222......
+seq27983_PRPF8_3_93_chr1_11909794-11909894_-_U5_snRNA_snRNA_1-87          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UUCGCCUUUUACUAAAGAUUUCCGUGGAGAGGAAUAAUUCUGAGUUUUAAACCAAUUUUUUAGAGGUCUUGCAUUUUUUAGCAAGGC
+#=GR seq27983_PRPF8_3_93_chr1_11909794-11909894_-_U5_snRNA_snRNA_1-87  PP .................................*****************************************************999999999989999999999999999999999*
+#=GC SS_cons                                                              ::<<<<--<<<<<<<<<<<--------<<<<<<<<___________>>>>>>>>--->>>>>>>>>>>------>>>>-----------------<..-<<<<<<____..__>>>>>>>
+#=GC RF                                                                   auccccuGgggccacuacauauCGAAcaagucUcUcGCCUUUUACuAgAgacuuCCGuguaguggcccaauuaagggguuuaaacuAAUUUUUGga..agcccuuuuuu..uuaagggcu
+//

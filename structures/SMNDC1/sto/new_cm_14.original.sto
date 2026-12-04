@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq38024_SMNDC1_4_88_chr15_66347173-66347272_-_TTS_1-66 DE {NR_004388}
+#=GS seq38043_SMNDC1_5_8_chr15_66347154-66347254_-_TTS_1-48  DE {NR_004388}
+
+seq38024_SMNDC1_4_88_chr15_66347173-66347272_-_TTS_1-66         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAUGGUUCCUGCCGACAGGGUCUGUAUAGUUAUCAGAUUUUCUGUGCGAUGGCUCCAUACAUG
+#=GR seq38024_SMNDC1_4_88_chr15_66347173-66347272_-_TTS_1-66 PP ......................................................................******************************************************************
+seq38043_SMNDC1_5_8_chr15_66347154-66347254_-_TTS_1-48          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAGGGUCUGUAUAGUUAUCAGAUUUUCUGUGCGAUGGCUCCAUACAUG
+#=GR seq38043_SMNDC1_5_8_chr15_66347154-66347254_-_TTS_1-48  PP ........................................................................................************************************************
+#=GC SS_cons                                                    <<<<-<<<<--<<<<------<<<<<<____________>>>>>>>>>>-->>>>->>>>--------------<<<<--<<---<<<<<<<<<<<<<<____>>->>>>>-->>>>>->>-->>-->>>>:::::
+#=GC RF                                                         GuGacugucccugguauugaUUgCacuugUuAGuuGUacaguGcAaccaUagacaGuCaCAuACAUcAAAAcAaauGGUUCCUGCCGACAGgguCuGuauAGUuaUCaGauUUcCUGUGCGAUGGcUCCauACAUa
+//

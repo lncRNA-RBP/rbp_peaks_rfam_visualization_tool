@@ -1,0 +1,35 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ5200_BUD13_5_08_chr10_13217288-13217388_+_promoter-TSS_1-87    DE {NR_004394}.2
+#=GS SEQ5081_BUD13_4_15_chrX_141118007-141118107_-_promoter-TSS_1-78   DE {NR_104080}.11
+#=GS SEQ5230_BUD13_7_31_chr19_893521-893621_+_promoter-TSS_1-69        DE {NM_005481}
+#=GS SEQ5116_BUD13_4_32_chr3_181231777-181231876_+_promoter-TSS_1-66   DE {NR_004394}.9
+
+SEQ5200_BUD13_5_08_chr10_13217288-13217388_+_promoter-TSS_1-87            ~~~~~~~~~~~~~~~~~UAUACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5200_BUD13_5_08_chr10_13217288-13217388_+_promoter-TSS_1-87    PP .................***************************************************************************************
+SEQ5081_BUD13_4_15_chrX_141118007-141118107_-_promoter-TSS_1-78           ~~~~~~~~~~~~~~~~~~~~~~~~~~AUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5081_BUD13_4_15_chrX_141118007-141118107_-_promoter-TSS_1-78   PP ..........................******************************************************************************
+SEQ5230_BUD13_7_31_chr19_893521-893621_+_promoter-TSS_1-69                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5230_BUD13_7_31_chr19_893521-893621_+_promoter-TSS_1-69        PP ...................................*********************************************************************
+SEQ5116_BUD13_4_32_chr3_181231777-181231876_+_promoter-TSS_1-66           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5116_BUD13_4_32_chr3_181231777-181231876_+_promoter-TSS_1-66   PP ......................................******************************************************************
+SEQ5069_BUD13_4_09_chr4_88684828-88684927_-_U6_snRNA_snRNA_1-80           ~~~~~~~~~~~~~~~~~~~~~~~~AAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5069_BUD13_4_09_chr4_88684828-88684927_-_U6_snRNA_snRNA_1-80   PP ........................********************************************************************************
+SEQ5162_BUD13_4_6_chr12_97721745-97721844_+_U6_snRNA_snRNA_1-77           ~~~~~~~~~~~~~~~~~~~~~~~~~~~UUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5162_BUD13_4_6_chr12_97721745-97721844_+_U6_snRNA_snRNA_1-77   PP ...........................*****************************************************************************
+SEQ4921_BUD13_3_7_chr3_196784965-196785064_-_U6_snRNA_snRNA_1-85          ~~~~~~~~~~~~~~~~~~~UACUAAAAUACGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ4921_BUD13_3_7_chr3_196784965-196785064_-_U6_snRNA_snRNA_1-85  PP ...................*************************************************************************************
+SEQ5164_BUD13_4_61_chr8_56917118-56917218_+_U6_snRNA_snRNA_1-72           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACGAUACAGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5164_BUD13_4_61_chr8_56917118-56917218_+_U6_snRNA_snRNA_1-72   PP ................................************************************************************************
+SEQ5097_BUD13_4_24_chr18_68858973-68859072_+_U6_snRNA_snRNA_1-67          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAGAAGAUUAGCAUGGCCCUUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5097_BUD13_4_24_chr18_68858973-68859072_+_U6_snRNA_snRNA_1-67  PP .....................................*******************************************************************
+SEQ5216_BUD13_5_4_chr11_63970509-63970608_+_U6_snRNA_snRNA_1-67           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5216_BUD13_5_4_chr11_63970509-63970608_+_U6_snRNA_snRNA_1-67   PP .....................................*******************************************************************
+SEQ5221_BUD13_5_77_chr2_200830048-200830148_+_U6_snRNA_snRNA_1-68         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UACAGAGAAGAUUAUCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5221_BUD13_5_77_chr2_200830048-200830148_+_U6_snRNA_snRNA_1-68 PP ....................................********************************************************************
+SEQ5229_BUD13_7_15_chr4_39297569-39297668_-_U6_snRNA_snRNA_1-64           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR SEQ5229_BUD13_7_15_chr4_39297569-39297668_-_U6_snRNA_snRNA_1-64   PP ........................................****************************************************************
+#=GC SS_cons                                                              <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                   guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

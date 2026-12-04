@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ9840_DDX3X_5_19_chr14_61695530-61695630_+_promoter-TSS_1-100 DE {NM_001530}
+
+SEQ9840_DDX3X_5_19_chr14_61695530-61695630_+_promoter-TSS_1-100         ~~~GUCUGAGGGGACAGGAGGAUCACCCUCUUCGUCGCUUCGGCCAGUGUGUCGGGCUGGGCCCUGACAAGCCACCUGAGGAGAGGCUCGGAGCCGGGCCCGG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ9840_DDX3X_5_19_chr14_61695530-61695630_+_promoter-TSS_1-100 PP ...****************************************************************************************************.................................................................................................
+#=GC SS_cons                                                            <<<_______>>>,,<<<<<<_____>>>>>>,<<<__________________.____>>>,,,,,,,,,,,,,,,,,,,,<<<-<---------------------------------------<<<<<____________>>>>>>>>>,,,,,,,,,,,,,,,,,,,,,,,,,<<<-<<<<----<<<________
+#=GC RF                                                                 CucguCuGAGggGACgcGAGgAucgucCUCgccGcCGcuucGGcCAGUGugUcG.GccgGgCCuUGACAAGCuaCCuGAGGAggguCUcGGAgcCgGacCuGGAgCcCaGCGAuuGCcGCCuGcuucuCccGccUCuggUCucggGagGccucCCGCCUCgCAcCCCcCCUCUGGACcuGCCUcccUUCuCcucccGCGU
+
+SEQ9840_DDX3X_5_19_chr14_61695530-61695630_+_promoter-TSS_1-100         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ9840_DDX3X_5_19_chr14_61695530-61695630_+_promoter-TSS_1-100 PP ................................................................................
+#=GC SS_cons                                                            __>>>->>>>->>>,,,,,,,,,<<<-<<<___________>>>>>>:::::::::::::::::::::::::::::::::
+#=GC RF                                                                 GcgGagggAGCCagCGcUUAGGCCcGAGCGAGCCUGGGGGCCGCCgGCCGuGAAGgCauCGCGGGgACCgAUUCgCCAUG
+//

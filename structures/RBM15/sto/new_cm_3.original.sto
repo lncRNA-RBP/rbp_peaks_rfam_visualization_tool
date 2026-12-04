@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq34826_RBM15_3_99_chr6_169664364-169664464_-_intron_31-8 DE {NR_146875| intron 4 of 20}
+
+seq34826_RBM15_3_99_chr6_169664364-169664464_-_intron_31-8         GCCUUCAACAUCCCC------------------------UC--------------------UGGAGGC
+#=GR seq34826_RBM15_3_99_chr6_169664364-169664464_-_intron_31-8 PP *************98........................**....................*******
+#=GC SS_cons                                                       <<<<<<<--------<<<<<<<<<<<<<<<<<<______~~>>>>>>>>>>>-->>>>>>>>>>>>>>
+#=GC RF                                                            GgcUuCAACAUCCCCGuuccuuggGcgcggccugaaaag~~aggccgcgCaguGaaggaaCUGaAgcC
+//

@@ -23,8 +23,6 @@ export default function RbpPage() {
     );
   if (!data) return null;
 
-  const totalHits = data.families.reduce((s, f) => s + f.hit_count, 0);
-
   return (
     <div className="rbp-page">
       <div className="page-pad">
@@ -32,11 +30,7 @@ export default function RbpPage() {
       </div>
 
       <section className="rbp-top">
-        <RbpCard
-          rbp={data.rbp}
-          hitCount={totalHits}
-          familyCount={data.families.length}
-        />
+        <RbpCard rbp={data.rbp} familyCount={data.families.length} />
         <div className="rbp-top__pie">
           <h2 className="section-label">Peaks by Rfam family</h2>
           <FamilyPie families={data.families} rbpName={rbpName} />

@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ1220_AKAP1_3_22_chr12_120698774-120698874_+_3end_100-42 DE UTR {NM_001303627| exon 5 of 5}
+
+SEQ1220_AKAP1_3_22_chr12_120698774-120698874_+_3end_100-42         AGAGGAAAGCGCCCAUCCCUAACCCUGA------------GC-------UCAGGGGAAAAGGGUGGGCUUGGAAACAG
+#=GR SEQ1220_AKAP1_3_22_chr12_120698774-120698874_+_3end_100-42 PP ***************************8............78.......8**********9999**************
+#=GC SS_cons                                                       ::::::::::<<<<-<<<-<<-<<<<<<--<<<<<_____~~>>>>>-->>>>>>-->>->>>.>>>>::::::::::
+#=GC RF                                                            UGCAGAAGAUGCCCAuaCCGaGCCCuGgUGgaGgCAGCuG~~GuCuuGCuCaGGGGGuCAGug.GGGCUUAGAAACAG
+//

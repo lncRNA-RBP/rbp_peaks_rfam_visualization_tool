@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_6-94 DE {NM_001178014| intron 9 of 15}
+
+seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_6-94         AUGUAUAG--GUAUGCAUGUGUAUGUAUGUAUAUGCAUGUGUAUG--U--AUAUGCAUGCAUAUGUAUGUAUAUGCAUGCAUGUGUAUGUACGUA
+#=GR seq40500_TARDBP_4_8_chr3_136299796-136299896_+_intron_6-94 PP ******66..899**************************977663..3..66679****************************************
+#=GC SS_cons                                                       <<<<<<--<<<<<<<<<<<<<<<<<<<<<<<<<-<<<<<<--<<______>>-->>>>>>->>>>>>>>>>>>>>>>>>>>>>>>>-->>>>>>:
+#=GC RF                                                            GcGuucuacaauauGacGGaGuGuaaauGccuaaGuaucaaacuaaggaaaguuugauaCauaggCauuuaCaCuCCguCauauuguagaaCgCA
+//

@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ15726_GTF2F1_3_17_chr11_65423222-65423322_+_non-coding_51-100 DE {NR_028272| exon 1 of 1}
+
+SEQ15726_GTF2F1_3_17_chr11_65423222-65423322_+_non-coding_51-100         CCAGCAGCCCC-UUUUUUUCCAGACCAAGGGCUGUGAACCCGCCUGGGGAU-----------------------------------------------------------------------
+#=GR SEQ15726_GTF2F1_3_17_chr11_65423222-65423322_+_non-coding_51-100 PP 68999998875.99999*******************************985.......................................................................
+#=GC SS_cons                                                             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                  CCAGCAGcCCcCUUUUUUUcCAGACaaaGGGuUGUGAaCccgCCUGGGGAUGAGGCCUGGUCUUGUGGAAaCUGaaCUUAGCUuCGCgGGGCuGACaGCUCUGGCCCaGGGUGGUAUGUAau
+//

@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_1-96  DE {NR_029708}
+#=GS SEQ10666_DGCR8_4_85_chrX_50013236-50013336_+_promoter-TSS_1-100 DE {NR_030397}
+#=GS SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_85-3  DE {NR_029708}
+#=GS SEQ10672_DGCR8_4_91_chrX_50009721-50009820_+_promoter-TSS_1-95  DE {NR_036257}
+
+SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_1-96          ~~~~~~~~~~UUGCUUUCUCUCCUCCAUGCCUUGAGUGUAGGACCGUUGGCAUCUUAAUUAC-CC---UCCCACACCCAAGGCUUGCAGAAGAGCGAGCCUUCUCUUCCC
+#=GR SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_1-96  PP ..........****************************************************.**...******************************************
+SEQ10666_DGCR8_4_85_chrX_50013236-50013336_+_promoter-TSS_1-100         ~~~~~~UGAACUGCUCCUUCUCCCAUACCCAUUGCAUAUCGGAGU-UGUGAAUUCUCAAAACACC---UCCUGUGUGCAUGGAUUACAGGAGGGUGAGCCUUGUCAUCGU
+#=GR SEQ10666_DGCR8_4_85_chrX_50013236-50013336_+_promoter-TSS_1-100 PP ......***************************************.*******************...******************************************
+SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_85-3          ------------GCUCGCUCUUCUGCAAGCCUUGGGUGUGGGAGGGUAAUUAAGAUGCCAA----CGGUCCUACACUCAAGGCAUGGAGGAGAGAAAGC-----------
+#=GR SEQ10749_DGCR8_5_74_chrX_50003151-50003250_+_promoter-TSS_85-3  PP ............**********************************988777666655555....555*******************************...........
+SEQ10672_DGCR8_4_91_chrX_50009721-50009820_+_promoter-TSS_1-95          ~~~~~~~~~~~~GCUCUUCCUCUCUAAUCCUUUGUCCCUGGGUGAGAGUGCUUUCUGAAUGCAAU---GCACCCGGGCAAGGAUUCUGAGAGGGUGAGCCCCCUCUGCGU
+#=GR SEQ10672_DGCR8_4_91_chrX_50009721-50009820_+_promoter-TSS_1-95  PP ............*************************9**********************99865...555556679******9977778********************
+#=GC SS_cons                                                            ::::::::::::<<<<<<--<<---<<--<<<<<-<<<--<<<______________________~~~>>>-->>>->>>>>-->>-->>-->>->>>>:::::::::::
+#=GC RF                                                                 gaauccUgaccUGCUcccUCuCucaCAUcCCuUGcguGuuGGAgcGUgaGcaUuuUaAaaACaCC~~~UCCCACacgCAaGGuUUGCAGgAgggcgAGCCUcauCuUucc
+//

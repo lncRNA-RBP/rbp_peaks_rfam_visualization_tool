@@ -38,7 +38,20 @@ export function fetchFamily(
   );
 }
 
-// Structure files are served as static assets by bare filename.
-export function structureUrl(filename: string): string {
-  return `/static/structures/${filename}`;
+// Structure files are served from the repo-root `structures/` tree, laid out by
+// RBP. The DB stores bare file names; these helpers map them to their routed URL.
+//
+//   structures/families/<accession>.svg      -> familyStructureUrl
+//   structures/<RBP>/peak_structures/<file>   -> peakStructureUrl
+
+// The Rfam family diagram is shared across RBPs and keyed by accession.
+export function familyStructureUrl(svgFile: string): string {
+  return `/static/structures/families/${svgFile}`;
+}
+
+// The peak structure is per-RBP and lives under that RBP's folder.
+export function peakStructureUrl(rbpName: string, svgFile: string): string {
+  return `/static/structures/${encodeURIComponent(
+    rbpName,
+  )}/peak_structures/${svgFile}`;
 }

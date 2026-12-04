@@ -7,11 +7,8 @@ __pycache__/
 # Env / secrets
 .env
 
-# collectstatic output (source lives in backend/static/)
+# collectstatic output (source lives in backend/static/ and structures/)
 backend/staticfiles/
-
-# Original flat structures dir — served copies now live in backend/static/structures/
-/structures/
 
 # Node / frontend
 frontend/node_modules/

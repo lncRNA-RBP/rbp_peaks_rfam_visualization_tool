@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_2-80  DE {NR_029665}
+#=GS SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_6-83  DE {NR_029501}
+#=GS SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_80-2  DE {NR_029665}
+#=GS SEQ10944_DGCR8_8_62_chr9_95085396-95085495_+_promoter-TSS_58-99 DE {NR_029665}
+#=GS SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_83-6  DE {NR_029501}
+
+SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_2-80          ACAAGGUGCAGAGCUUAGCUGAUUGGUGAACAGUGAUUGGUUUCCGC-UUUGUUCAC-AGU-GGCUAAGUUCUGCACCUGAA
+#=GR SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_2-80  PP ********************************************976.*********.***.********************
+SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_6-83          CUGAGGAGCAGGGCUUAGCUG-CUUGUGAGCAGGGUCCACACCAAG-UCGUGUUCAC-AGU-GGCUAAGUUCCGCCCCCCAG
+#=GR SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_6-83  PP *********************.*******************99996.6*********.***.********************
+SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_80-2          UUCAGGUGCAGAACUUAGCC--ACUGUGAACAAAGCGGAAACCAAUC-ACUGUUCACCAAUCAGCUAAGCUCUGCACCUUGU
+#=GR SEQ10951_DGCR8_8_77_chr9_95085452-95085551_+_promoter-TSS_80-2  PP *******************6..578**********999999999965.99******8766668*******************
+SEQ10944_DGCR8_8_62_chr9_95085396-95085495_+_promoter-TSS_58-99         ACAAGGUGCAGAGCUUAGCUGAUUGGUGAACAGUGAUUGGUU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10944_DGCR8_8_62_chr9_95085396-95085495_+_promoter-TSS_58-99 PP *****************************************9........................................
+SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_83-6          CUGGGGGGCGGAACUUAGCCA--CUGUGAACACGACUUGGUGUGG-ACCCUGCUCACAAGC-AGCUAAGCCCUGCUCCUCAG
+#=GR SEQ10947_DGCR8_8_7_chr19_13836422-13836522_-_promoter-TSS_83-6  PP *******************96..78*******8777777777776.5699*******6699.********************
+#=GC SS_cons                                                            ::::::::::<<<<<<<<<<-----<<<<<<<__________________>>>>>>>.---.>>>>>>>>>>::::::::::
+#=GC RF                                                                 uugaGGuGCAGggCUUAGCugAuUuGUGAaCAguGauugauuuaauuuuuUGuUCAC.AGU.gGCUAAGuuCuGCaCCucaa
+//

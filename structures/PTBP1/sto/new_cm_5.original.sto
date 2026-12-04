@@ -1,0 +1,20 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq29914_PTBP1_3_36_chr5_139278820-139278920_+_promoter-TSS_1-100 DE {NR_002915}
+#=GS seq30462_PTBP1_3_86_chr5_173020743-173020842_+_promoter-TSS_1-99  DE {NR_002988}
+
+seq29914_PTBP1_3_36_chr5_139278820-139278920_+_promoter-TSS_1-100         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAUGGUGUUACACUGUUGGAAGAGCAA-ACACUGUCUUUAUUGAGGUUUGGCUCCAAGCACUGUUUUGGUGUUGUAGCUGAGUACCUUUGGGCAGUGUUUU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq29914_PTBP1_3_36_chr5_139278820-139278920_+_promoter-TSS_1-100 PP ........................................***************************.*************************************************************************...........................................................
+seq30462_PTBP1_3_86_chr5_173020743-173020842_+_promoter-TSS_1-99          ~~~~~~~~~~~~~~~~CAUCC-GGACAGAACCGUUCCUGUGAUGGUGUUACACUGCUGGGAGAGGAAUGUCUUGUCUUCAUC-CGGUUGCCUG-CGC-CACUGUUCUGGUGGCGUCUGG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq30462_PTBP1_3_86_chr5_173020743-173020842_+_promoter-TSS_1-99  PP ................*****.*********************************************888888988888876.8888888888.***.****************99999.................................................................................
+#=GC SS_cons                                                              <<<<<<<<<-<<--<<<<<<<<<<<_________>>>>>->>>>>>--->>>>>>>>>>>,,,,,,,.<<<<<<<<<-----<<<<<<<<<<<-<<<-<<<<_____>>>>>>>->>>>>>-->>>>>->>>>>>>>>,<<<<<<<<--------<<<-<<<<<<<______>>>>>>>->>>------>>>>>>>>:::
+#=GC RF                                                                   cCCAgcgGuUGuCAgCcguCcaGGcuagugugaUgCCuguGacgGuGUUaCaCcgcUGGgAGAGcAA.gcgcuGcCcUuauugggguucggccccgggCaCcGUUUUgGuGccguggccgagUaccccugGgCagcgcUuugCacccCUGAGAGUGgaaugacuccUccUGUggagucaGucCUAGUCUggguGcaaACA
+
+seq29914_PTBP1_3_36_chr5_139278820-139278920_+_promoter-TSS_1-100         ~~
+#=GR seq29914_PTBP1_3_36_chr5_139278820-139278920_+_promoter-TSS_1-100 PP ..
+seq30462_PTBP1_3_86_chr5_173020743-173020842_+_promoter-TSS_1-99          ~~
+#=GR seq30462_PTBP1_3_86_chr5_173020743-173020842_+_promoter-TSS_1-99  PP ..
+#=GC SS_cons                                                              ::
+#=GC RF                                                                   au
+//

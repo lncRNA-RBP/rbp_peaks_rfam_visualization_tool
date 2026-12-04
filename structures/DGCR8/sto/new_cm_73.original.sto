@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10656_DGCR8_4_73_chrX_74218349-74218448_-_promoter-TSS_1-65 DE {NR_030398}
+
+SEQ10656_DGCR8_4_73_chrX_74218349-74218448_-_promoter-TSS_1-65         ~~~~~CUCAUUAAAUGUUUGUUGAAUGAAAAAAUGAA-UCAUCAACAGACAUUAAUUGGGCGCCUGCUCUG
+#=GR SEQ10656_DGCR8_4_73_chrX_74218349-74218448_-_promoter-TSS_1-65 PP .....*****************************997.5555*****************************
+#=GC SS_cons                                                           <<<<-<<<<<<<<<-<<<<<<<<_______________~~~~>>>>>>>>>>>>->>>>>->>>>::::::
+#=GC RF                                                                aGGUCCUCAAUAAGUAuUUGUUGAAAGAAUAAAUaAAc~~~~CAACAAgUCUUAUUUGAGCACCuGUUAUG
+//

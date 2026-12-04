@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq39346_SRSF1_3_06_chr5_134225804-134225962_-_promoter-TSS_158-117 DE {NM_001355019}
+
+seq39346_SRSF1_3_06_chr5_134225804-134225962_-_promoter-TSS_158-117         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CUCGUUCAGCUGCUCGAUCCACUGGUCCAGCUCCUUGGUGAA
+#=GR seq39346_SRSF1_3_06_chr5_134225804-134225962_-_promoter-TSS_158-117 PP ..........................................******************************************
+#=GC SS_cons                                                                :<<<<-<<<<--<<<<<<<-<<<<-<<<<-<<<<<<---<<____>>->>>>>>->>>>>>>->->>>>>>>-->>>>->>>>:
+#=GC RF                                                                     CuCgCAgaGGCUCuuGaCCUGGGaCuCGgAcaGCuGCUUgCACUCGcUCaGCugCcCGauCCACUGGuCaaGCUCCucGGcGaA
+//

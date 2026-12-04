@@ -25,12 +25,12 @@ def rbp_index(request):
     rows = fetch_all(
         """
         SELECT r.rbp_id, r.rbp_name, m.rbp_full_name,
-               COUNT(p.peak_id)          AS hit_count,
+               m.peak_count, m.hit_count,
                COUNT(DISTINCT p.rfam_id) AS family_count
         FROM encore_rbps r
         JOIN rbp_peak p          ON p.rbp_id = r.rbp_id
         LEFT JOIN rbp_metadata m ON m.rbp_id = r.rbp_id
-        GROUP BY r.rbp_id, r.rbp_name, m.rbp_full_name
+        GROUP BY r.rbp_id, r.rbp_name, m.rbp_full_name, m.peak_count, m.hit_count
         ORDER BY r.rbp_name
         """
     )
@@ -62,7 +62,8 @@ def rbp_detail(request, rbp_name):
     card = fetch_one(
         """
         SELECT r.rbp_id, r.rbp_name, m.rbp_full_name, m.rbp_description,
-               m.species, m.cell_list
+               m.species, m.cell_list, m.rbp_domain,
+               m.peak_count, m.hit_count
         FROM encore_rbps r
         LEFT JOIN rbp_metadata m ON m.rbp_id = r.rbp_id
         WHERE r.rbp_name = %s

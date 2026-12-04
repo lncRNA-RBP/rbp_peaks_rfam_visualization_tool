@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import type { FamilySummary } from "../types";
 import StructureImage from "./StructureImage";
+import { familyStructureUrl, peakStructureUrl } from "../api/client";
 import { evalue, num } from "../format";
 
 interface Props {
@@ -42,7 +43,12 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
             </figcaption>
             <div className="structure-cell__canvas">
               <StructureImage
-                filename={family.rfam_svg_file}
+                src={
+                  family.rfam_svg_file
+                    ? familyStructureUrl(family.rfam_svg_file)
+                    : null
+                }
+                label={family.rfam_svg_file}
                 alt={`${family.family_id} Rfam structure`}
                 scale={PREVIEW_SCALE}
               />
@@ -58,7 +64,12 @@ export default function FamilyRow({ family, rbpName, color }: Props) {
             </figcaption>
             <div className="structure-cell__canvas">
               <StructureImage
-                filename={family.svg_file}
+                src={
+                  family.svg_file
+                    ? peakStructureUrl(rbpName, family.svg_file)
+                    : null
+                }
+                label={family.svg_file}
                 alt={`${rbpName} × ${family.family_id} peak structure`}
                 scale={PREVIEW_SCALE}
               />

@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ16012_GTF2F1_3_84_chr15_61865547-61865646_-_3end_79-13 DE UTR {NM_018080| exon 80 of 80}
+
+SEQ16012_GTF2F1_3_84_chr15_61865547-61865646_-_3end_79-13         GCGUAUAUAUGUGUGUAUAUGUGUGUGUAUAUAUG----UAUGUGUAUAUAUGUAUGUGUACAUAUGGGUA
+#=GR SEQ16012_GTF2F1_3_84_chr15_61865547-61865646_-_3end_79-13 PP ****************9999988888887777765....679999999999999*****************
+#=GC SS_cons                                                      :::::<<<<<<-<<--<<<<<---<<<<<<<<<<<______>>>>>>>>>>>->>>>>>>->>>>>>::::
+#=GC RF                                                           gUgUAUGuAUGUGUGCAugugCAUgUguguaUauguAUAUAcauAuacacAcacacaUACuCAUaCAuacA
+//

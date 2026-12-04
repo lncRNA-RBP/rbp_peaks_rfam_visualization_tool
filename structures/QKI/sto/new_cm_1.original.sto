@@ -1,0 +1,25 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq33140_QKI_5_17_chr10_13217289-13217389_+_promoter-TSS_1-86    DE {NR_004394}.2
+#=GS seq33547_QKI_7_72_chr19_893514-893614_+_promoter-TSS_1-76        DE {NM_005481}
+
+seq33140_QKI_5_17_chr10_13217289-13217389_+_promoter-TSS_1-86            ~~~~~~~~~~~~~~~~~~AUACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33140_QKI_5_17_chr10_13217289-13217389_+_promoter-TSS_1-86    PP ..................**************************************************************************************
+seq33547_QKI_7_72_chr19_893514-893614_+_promoter-TSS_1-76                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33547_QKI_7_72_chr19_893514-893614_+_promoter-TSS_1-76        PP ............................****************************************************************************
+seq32563_QKI_3_55_chr3_196784967-196785066_-_U6_snRNA_snRNA_1-87         ~~~~~~~~~~~~~~~~~UAUACUAAAAUACGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq32563_QKI_3_55_chr3_196784967-196785066_-_U6_snRNA_snRNA_1-87 PP .................***************************************************************************************
+seq33480_QKI_6_56_chr8_56917118-56917218_+_U6_snRNA_snRNA_1-72           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACGAUACAGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33480_QKI_6_56_chr8_56917118-56917218_+_U6_snRNA_snRNA_1-72   PP ................................************************************************************************
+seq32876_QKI_4_51_chr11_63970508-63970607_+_U6_snRNA_snRNA_1-68          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UACAGAGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq32876_QKI_4_51_chr11_63970508-63970607_+_U6_snRNA_snRNA_1-68  PP ....................................********************************************************************
+seq33244_QKI_5_45_chr8_118976554-118976653_+_U6_snRNA_snRNA_1-65         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33244_QKI_5_45_chr8_118976554-118976653_+_U6_snRNA_snRNA_1-65 PP .......................................*****************************************************************
+seq33046_QKI_4_94_chr2_200830048-200830147_+_U6_snRNA_snRNA_1-68         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UACAGAGAAGAUUAUCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33046_QKI_4_94_chr2_200830048-200830147_+_U6_snRNA_snRNA_1-68 PP ....................................********************************************************************
+seq33525_QKI_7_26_chr11_67895675-67895775_+_U6_snRNA_snRNA_1-62          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAAGAUUAGCAUGGCCCCUGCACAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq33525_QKI_7_26_chr11_67895675-67895775_+_U6_snRNA_snRNA_1-62  PP ..........................................**************************************************************
+#=GC SS_cons                                                             <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                  guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

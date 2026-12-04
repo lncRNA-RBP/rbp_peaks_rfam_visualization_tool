@@ -1,0 +1,16 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq37978_SMNDC1_4_02_chr18_49814352-49814451_+_promoter-TSS_9-91   DE {NM_006111}
+#=GS seq37989_SMNDC1_4_24_chr18_49814377-49814476_+_promoter-TSS_1-66   DE {NM_006111}
+#=GS seq37998_SMNDC1_4_31_chr18_49814296-49814396_+_promoter-TSS_65-100 DE {NM_006111}
+
+seq37978_SMNDC1_4_02_chr18_49814352-49814451_+_promoter-TSS_9-91           UGGCCGAUGAUGACGAGACCACUGCGCAAUCUGAGUUCUGGGAACCAGGUGAUGGAGUAUGUUCUGAGAACAGACUGAGGCCG
+#=GR seq37978_SMNDC1_4_02_chr18_49814352-49814451_+_promoter-TSS_9-91   PP ***********************************************************************************
+seq37989_SMNDC1_4_24_chr18_49814377-49814476_+_promoter-TSS_1-66           ~~~~~~~~~~~~~~~~~ACCACUGCGCAAUCUGAGUUCUGGGAACCAGGUGAUGGAGUAUGUUCUGAGAACAGACUGAGGCCG
+#=GR seq37989_SMNDC1_4_24_chr18_49814377-49814476_+_promoter-TSS_1-66   PP .................******************************************************************
+seq37998_SMNDC1_4_31_chr18_49814296-49814396_+_promoter-TSS_65-100         UGGCCGAUGAUGACGAGACCACUGCGCAAUCUGAGU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq37998_SMNDC1_4_31_chr18_49814296-49814396_+_promoter-TSS_65-100 PP ************************************...............................................
+#=GC SS_cons                                                               :<<<<--------------------------------<<<<___>>>>------------------------------>>>>:
+#=GC RF                                                                    UggcCgAUGAUGACguGACCACUGCGCAAUCUGAGUUCUgGGAACcAGGUGAUGGAGUGUGuuCUgAGAACgGACUGAGgccg
+//

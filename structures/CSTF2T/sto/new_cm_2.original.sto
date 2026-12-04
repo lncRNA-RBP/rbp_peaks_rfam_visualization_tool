@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ5637_CSTF2T_3_28_chr11_65424010-65424110_+_non-coding_1-100 DE {NR_028272| exon 1 of 1}
+#=GS SEQ5680_CSTF2T_3_31_chr11_65423984-65424084_+_non-coding_2-100 DE {NR_028272| exon 1 of 1}
+
+SEQ5637_CSTF2T_3_28_chr11_65424010-65424110_+_non-coding_1-100         ---------------------------------------------------CAGUGUGAGUCCUAGCAUUGCAGGAGGGGAGACCCUGGAGGAGAGAGCCCGCCUCAAUUGAUGCCUGCAGAUUGAAUUUCCAGAGGCUUAGGAGGAGGAA--------
+#=GR SEQ5637_CSTF2T_3_28_chr11_65424010-65424110_+_non-coding_1-100 PP ...................................................689*********************************************************************************************9985........
+SEQ5680_CSTF2T_3_31_chr11_65423984-65424084_+_non-coding_2-100         --------------------------AACCGGGAGACAUGGAGUCCCUGGCCAGUGUGAGUCCUAGCAUUGCAGGAGGGGAGACCCUGGAGGAGAGAGCCCGCCUCAAUUGAUGCCUGCAGAUUG----------------------------------
+#=GR SEQ5680_CSTF2T_3_31_chr11_65423984-65424084_+_non-coding_2-100 PP ..........................58999******************************************************************************************9985..................................
+#=GC SS_cons                                                           :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                UAGugUUCaUCaUGGCGAuCaGAUGGcACCAGGAGaaaUGGAGCCCCuGGCCAGUGUGAGuCgUAGCaGUGCAGGAGGGGAGACCCUGgAGGAGAGAGCCcGCCUaAauuGAuGcCUGCagAuUGAAUUUcCAGAGGCUUAGGAggaGGAAGuUCUcCa
+//

@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq25585_LIN28B_5_0_chr5_97031617-97031716_+_3end_30-1 DE UTR {NM_005575| exon 18 of 18}
+
+seq25585_LIN28B_5_0_chr5_97031617-97031716_+_3end_30-1         AAAUGCUGGGAUUACAGGCAUAAGCCACCG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq25585_LIN28B_5_0_chr5_97031617-97031716_+_3end_30-1 PP ******************************........................................
+#=GC SS_cons                                                   :::<<<<<<<--<<<<<<<<<<--<<<----<<<<______>>>>>>>->>>>>>>>>>>>>>>>>::::
+#=GC RF                                                        AAAUgCuGGGAUuACAggCAUGAGCCACcGcGGUCGACCAUGACCUGGACAUGuuUGUgCCCaGcAcUGU
+//

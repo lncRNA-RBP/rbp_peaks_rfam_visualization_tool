@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq35751_RPS3_4_7_chr6_27824408-27824508_+_TTS_46-92            DE {NM_021968}
+#=GS seq35883_RPS3_6_14_chr6_27808572-27808672_+_promoter-TSS_70-100 DE {NM_003519}
+#=GS seq35711_RPS3_4_6_chr1_149886186-149886285_-_promoter-TSS_78-99 DE {NM_003517}
+#=GS seq35360_RPS3_3_7_chr6_26124598-26124697_+_promoter-TSS_66-99   DE {NM_003526}
+
+seq35751_RPS3_4_7_chr6_27824408-27824508_+_TTS_46-92                    UAAAAGGCCCUUUUCAGGGCCACCCUACUUUCUCAGCUGAAGAGUGG
+#=GR seq35751_RPS3_4_7_chr6_27824408-27824508_+_TTS_46-92            PP ***********************************************
+seq35883_RPS3_6_14_chr6_27808572-27808672_+_promoter-TSS_70-100         CCAAAGGCUCUUUUCAGAGCCACC-UACAAUU~~~~~~~~~~~~~~~
+#=GR seq35883_RPS3_6_14_chr6_27808572-27808672_+_promoter-TSS_70-100 PP ************************.8999988...............
+seq35711_RPS3_4_6_chr1_149886186-149886285_-_promoter-TSS_78-99         CCAAAGGCUCUUUUCAGAGCCA~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq35711_RPS3_4_6_chr1_149886186-149886285_-_promoter-TSS_78-99 PP **********************.........................
+seq35360_RPS3_3_7_chr6_26124598-26124697_+_promoter-TSS_66-99           CCAAAGGCUCUUUUCAGAGCCCCCCUACCGUUUC~~~~~~~~~~~~~
+#=GR seq35360_RPS3_3_7_chr6_26124598-26124697_+_promoter-TSS_66-99   PP **********************************.............
+#=GC SS_cons                                                            :::::<<<<<<____>>>>>>:::.::::::::::::::::::::::
+#=GC RF                                                                 ccAAaGGCUCUUUUaAGAGCCACc.aAcAuuuacaaaaAaauuuUgU
+//

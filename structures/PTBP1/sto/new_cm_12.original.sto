@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq30421_PTBP1_3_82_chr11_93721516-93721615_+_promoter-TSS_26-99 DE {NR_002569}
+#=GS seq30796_PTBP1_4_13_chr11_93721486-93721585_+_promoter-TSS_56-99 DE {NR_002569}
+
+seq30421_PTBP1_3_82_chr11_93721516-93721615_+_promoter-TSS_26-99         GAUCAAUGAUGAAACUAGCCAAAUCUGAGCAUCAGAAGUCUUUCCAGUCUACCUGAUGCAUGAUCUCUACAGUU~~~~~~
+#=GR seq30421_PTBP1_3_82_chr11_93721516-93721615_+_promoter-TSS_26-99 PP **************************************************************************......
+seq30796_PTBP1_4_13_chr11_93721486-93721585_+_promoter-TSS_56-99         GAUCAAUGAUGAAACUAGCCAAAUCUGAGCAUCAGAAGUCUUUC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq30796_PTBP1_4_13_chr11_93721486-93721585_+_promoter-TSS_56-99 PP *******************************************9....................................
+#=GC SS_cons                                                             ::::::::::::::::::::::::::::<<<<<---<<<<______>>>>---->>>>>:::::::::::::::::::::
+#=GC RF                                                                  GAUCAAUGAUGAAAAUAGCCAAAUCUGAgCAuCAGAAGaccuUccaguCUaCcUGaUGcAUGAUCUcUAuAGUUCUGAGA
+//

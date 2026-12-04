@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq37968_SMNDC1_3_87_chr12_120293167-120293267_-_promoter-TSS_31-100 DE {NR_003925}
+#=GS seq38006_SMNDC1_4_41_chr12_120293132-120293231_-_promoter-TSS_1-99   DE {NR_003925}
+
+seq37968_SMNDC1_3_87_chr12_120293167-120293267_-_promoter-TSS_31-100         AGCUUUGCGCAGUGGCAGUAUCGUAGCCAAUGAGGUCUAUCCGAGGCGCGAUUAUUGCUAAUUGAAAACU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq37968_SMNDC1_3_87_chr12_120293167-120293267_-_promoter-TSS_31-100 PP **********************************************************************.........................................................................
+seq38006_SMNDC1_4_41_chr12_120293132-120293231_-_promoter-TSS_1-99           ~~~~~~GCGCAGUGGCAGUAUCGUAGCCAAUGAGGUCUAUCCGAGGCGCGAUUAUUGCUAAUUGAAAACUUUUCCCAAUACCCCGCCGUGACGACUUGCA-AUAUA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq38006_SMNDC1_4_41_chr12_120293132-120293231_-_promoter-TSS_1-99   PP ......**************************************************************************88997777777766654442.22212.....................................
+#=GC SS_cons                                                                 :::::::::::::::::::<<<<<-<<<-----<<<___>>>-->>>>>>>>,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,,<<<<<<<<<<<<<...____.>>>>>>>>>>->>>,,,,,,,,,,,,<<<<____>>>>
+#=GC RF                                                                      AUCuUUGcGCAgGGGcAaUaccgcugccAgUGAgGuuuaaCcGAggcgcgguUAUUGCUAGUUGAAAACUAuucCcaAua.CcCgccaugcggccuc...uuaa.gaggccgcauuggcAAUUUUUGgAaaccccuaaagggg
+//

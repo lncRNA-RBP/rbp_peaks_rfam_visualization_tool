@@ -83,7 +83,7 @@ export default function SearchBar({ items }: Props) {
               <span className="searchbar__name">{r.rbp_name}</span>
               <span className="searchbar__full">{r.rbp_full_name ?? ""}</span>
               <span className="searchbar__counts">
-                {r.hit_count} peaks &middot; {r.family_count} families
+                {r.hit_count} hits &middot; {r.family_count} families
               </span>
             </li>
           ))}

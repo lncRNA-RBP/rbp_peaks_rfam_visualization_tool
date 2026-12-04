@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq24524_LARP7_7_1_chr11_46762370-46762469_-_promoter-TSS_1-81   DE {NR_003056}
+#=GS seq24506_LARP7_6_39_chr11_46762423-46762522_-_promoter-TSS_24-99 DE {NR_003056}
+
+seq24524_LARP7_7_1_chr11_46762370-46762469_-_promoter-TSS_1-81           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GCCAUGGUAUCAGGUGAUACAGGCACCACUCAGUAUCACCCUGGUGACAAAAUCAAGUGCACAGGGGCCAUCUGACUCACA
+#=GR seq24524_LARP7_7_1_chr11_46762370-46762469_-_promoter-TSS_1-81   PP ..............................*********************************************************************************
+seq24506_LARP7_6_39_chr11_46762423-46762522_-_promoter-TSS_24-99         UGUGAGAGUGAUGAGUUGCACACUGGUGGAGCCAUGGUAUCAGGUGAUACAGGCACCACUCAGUAUCACCCUGGUG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq24506_LARP7_6_39_chr11_46762423-46762522_-_promoter-TSS_24-99 PP ****************************************************************************...................................
+#=GC SS_cons                                                             :::<-<<<-------------<<<<<<<<-<<<---<<<<<____>>>>>->>>->>>>->>>>----------------------------------------->>>->:
+#=GC RF                                                                  UGUgAGaGUGAUGAGUUGCACacuGguGGaGccauaGuguCAGuuGacaCaggCaCCacUCaguaccacccUGguGACAaaAucAaGUGCACAGGGGCCAUCUGACuCaca
+//

@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_99-47 DE {NR_120608| exon 4 of 4}
+#=GS seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_48-99 DE {NR_120608| exon 4 of 4}
+
+seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_99-47         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~UUCAACAAACAAGUAUU-----UAUUGAGCGCCUACUAUGUGCCAGGCACUGUUCUAG
+#=GR seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_99-47 PP ............................*****666656667788.....************************************
+seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_48-99         UAGAACAGUGCCUGGCACAUAGUAGGCGCUCAA----UAAAUAC-UUGUUUGUUGAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq42784_TIA1_4_53_chr6_30724479-30724578_+_non-coding_48-99 PP *********************************....***9996.55555*******.............................
+#=GC SS_cons                                                         :<<--<<<-<<<<<<<<<-<<<<<-<<<<<<<<....<<______~~~~~>>>>>>>>>>->>>>>->>>>>>>>>->>>-->>::
+#=GC RF                                                              cAGAuCAguGcuuGGCACcuagcAAGCaCUCAg....uaAAUAcU~~~~~uguUGAGuGCcUgcuaUGUGCCaggCacUGUgCUgA
+//

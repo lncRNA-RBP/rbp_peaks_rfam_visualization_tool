@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_1-73  DE {NR_029894}
+#=GS SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_1-71   DE {NR_029597}
+#=GS SEQ10751_DGCR8_5_74_chr12_54337179-54337278_+_promoter-TSS_53-99 DE {NR_029894}
+#=GS SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_72-2  DE {NR_029894}
+#=GS SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_70-1   DE {NR_029597}
+
+SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_1-73          ~UGAGGUGAAGUUCUGUUAUACACUCAGGCUGUGGCUCUC-UGAA-----------AGUC--AGUGCAUCACAGAACUUUGUCUCGAA
+#=GR SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_1-73  PP .***************************************.****...........****..**************************
+SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_1-71           ~~GAGGCAAAGUUCUGAGA--CACUCCGACUCUGAGUAUGAUAGA-----------AGUC--AGUGCACUACAGAACUUUGUCUCUAG
+#=GR SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_1-71   PP ..*****************..************************...........****..**************************
+SEQ10751_DGCR8_5_74_chr12_54337179-54337278_+_promoter-TSS_53-99         UUGAGGUGAAGUUCUGUUAUACACUCAGGCUGUGGCUCUC-UGAA-----------AGU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10751_DGCR8_5_74_chr12_54337179-54337278_+_promoter-TSS_53-99 PP ****************************************.****...........***.............................
+SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_72-2          UCGAGACAAAGUUCUGUGAUGCACU--GACUUU------------CAGAGAGCCACAGCCUGAGUGUAUAACAGAACUUCACCUC---
+#=GR SEQ10807_DGCR8_6_44_chr12_54337232-54337332_+_promoter-TSS_72-2  PP *************************..555555............55555555555555555**********************9...
+SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_70-1           UAGAGACAAAGUUCUGUAGUGCACU--GACUUCUAUCAUACUCAG-----------AGUCGGAGUG--UCUCAGAACUUUGCCUC---
+#=GR SEQ10897_DGCR8_7_54_chr7_25949887-25949986_-_promoter-TSS_70-1   PP *******************999998..****99999999888899...........****555555..999**************...
+#=GC SS_cons                                                             :::<<<<<<<<<<<<<-----<<<<--<<<<_________.____~~~~~~~~~~~>>>>..>>>>----->>>>>>>>>>>>>::::
+#=GC RF                                                                  ucggGcccAaGUUCUGUGAUACACUCcGACUcuGacUcUg.uaGa~~~~~~~~~~~AGUC..AGUGCAUuACAGAACuUgggCcCGga
+//

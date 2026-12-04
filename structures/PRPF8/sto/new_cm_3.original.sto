@@ -1,0 +1,38 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq29671_PRPF8_7_44_chr19_893506-893605_+_promoter-TSS_1-84        DE {NM_005481}
+#=GS seq28398_PRPF8_4_37_chr14_32202073-32202172_+_promoter-TSS_1-78    DE {NR_004394}.3
+#=GS seq29674_PRPF8_7_54_chr19_893525-893625_+_promoter-TSS_1-65        DE {NM_005481}
+
+seq29671_PRPF8_7_44_chr19_893506-893605_+_promoter-TSS_1-84                ~~~~~~~~~~~~~~~~~~~~ACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29671_PRPF8_7_44_chr19_893506-893605_+_promoter-TSS_1-84        PP ....................************************************************************************************
+seq28398_PRPF8_4_37_chr14_32202073-32202172_+_promoter-TSS_1-78            ~~~~~~~~~~~~~~~~~~~~~~~~~~AUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUG
+#=GR seq28398_PRPF8_4_37_chr14_32202073-32202172_+_promoter-TSS_1-78    PP ..........................******************************************************************************
+seq29674_PRPF8_7_54_chr19_893525-893625_+_promoter-TSS_1-65                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29674_PRPF8_7_54_chr19_893525-893625_+_promoter-TSS_1-65        PP .......................................*****************************************************************
+seq29647_PRPF8_6_74_chr8_56917100-56917200_+_U6_snRNA_snRNA_1-90           ~~~~~~~~~~~~~~ACAUAUACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29647_PRPF8_6_74_chr8_56917100-56917200_+_U6_snRNA_snRNA_1-90   PP ..............******************************************************************************************
+seq29664_PRPF8_7_14_chr8_56917105-56917205_+_U6_snRNA_snRNA_1-85           ~~~~~~~~~~~~~~~~~~~UACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29664_PRPF8_7_14_chr8_56917105-56917205_+_U6_snRNA_snRNA_1-85   PP ...................*************************************************************************************
+seq28075_PRPF8_4_03_chr3_196784960-196785059_-_U6_snRNA_snRNA_1-80         ~~~~~~~~~~~~~~~~~~~~~~~~AAAUACGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq28075_PRPF8_4_03_chr3_196784960-196785059_-_U6_snRNA_snRNA_1-80 PP ........................********************************************************************************
+seq28553_PRPF8_4_54_chr4_88684821-88684920_-_U6_snRNA_snRNA_1-73           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq28553_PRPF8_4_54_chr4_88684821-88684920_-_U6_snRNA_snRNA_1-73   PP ...............................*************************************************************************
+seq28441_PRPF8_4_42_chr8_118976545-118976644_+_U6_snRNA_snRNA_1-74         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAACGAUACAGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq28441_PRPF8_4_42_chr8_118976545-118976644_+_U6_snRNA_snRNA_1-74 PP ..............................**************************************************************************
+seq27679_PRPF8_3_59_chr12_97721755-97721855_+_U6_snRNA_snRNA_1-67          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq27679_PRPF8_3_59_chr12_97721755-97721855_+_U6_snRNA_snRNA_1-67  PP .....................................*******************************************************************
+seq27863_PRPF8_3_8_chr1_109591507-109591607_-_U6_snRNA_snRNA_1-74          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAACAAUACAGAGAAGAUUAGCACAGUCCCCGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq27863_PRPF8_3_8_chr1_109591507-109591607_-_U6_snRNA_snRNA_1-74  PP ..............................**************************************************************************
+seq28562_PRPF8_4_55_chr10_96112776-96112876_+_U6_snRNA_snRNA_1-75          ~~~~~~~~~~~~~~~~~~~~~~~~~~CUUGGAACGAUACAGA---GAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq28562_PRPF8_4_55_chr10_96112776-96112876_+_U6_snRNA_snRNA_1-75  PP ..........................***************7...57*********************************************************
+seq29212_PRPF8_5_27_chr2_200830046-200830146_+_U6_snRNA_snRNA_1-70         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAUACAGAGAAGAUUAUCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29212_PRPF8_5_27_chr2_200830046-200830146_+_U6_snRNA_snRNA_1-70 PP ..................................**********************************************************************
+seq29600_PRPF8_6_28_chr11_63970510-63970609_+_U6_snRNA_snRNA_1-66          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAGAGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29600_PRPF8_6_28_chr11_63970510-63970609_+_U6_snRNA_snRNA_1-66  PP ......................................******************************************************************
+seq29667_PRPF8_7_21_chr8_56917127-56917226_+_U6_snRNA_snRNA_1-63           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq29667_PRPF8_7_21_chr8_56917127-56917226_+_U6_snRNA_snRNA_1-63   PP .........................................***************************************************************
+#=GC SS_cons                                                               <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                    guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//
