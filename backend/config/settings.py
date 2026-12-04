@@ -71,6 +71,17 @@ DATABASES = {
     }
 }
 
+# When running on Upsun, the external apollo2 MySQL is not directly reachable, so
+# a local Chisel client exposes it on CHISEL_UPSUN_HOST:CHISEL_UPSUN_PORT inside
+# the container. Point every DB alias at that tunnel. PLATFORM_APPLICATION is set
+# only in the deployed container, so local runs keep the direct host. The extra
+# CHISEL_UPSUN_HOST guard avoids a KeyError during the build hook (collectstatic),
+# where the runtime-only chisel vars are not yet present.
+if os.getenv("PLATFORM_APPLICATION") and os.getenv("CHISEL_UPSUN_HOST"):
+    for alias in DATABASES:
+        DATABASES[alias]["HOST"] = os.environ["CHISEL_UPSUN_HOST"]
+        DATABASES[alias]["PORT"] = os.environ.get("CHISEL_UPSUN_PORT", "3306")
+
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 USE_TZ = True
 LANGUAGE_CODE = "en-us"
@@ -84,5 +95,18 @@ STATIC_URL = "/static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
 STATIC_ROOT = BASE_DIR / "staticfiles"
 
+# Built Vite SPA. The web server serves its real files from disk; Django only
+# returns index.html for client-side routes (see api.views.spa). Lives at the
+# repo root alongside backend/.
+FRONTEND_DIST = BASE_DIR.parent / "frontend" / "dist"
+
 # Behind a reverse proxy / mod_wsgi terminating TLS, trust the forwarded scheme.
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
+# Send logs to stderr so DB/connection errors show up in `upsun log app`.
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {"stderr": {"class": "logging.StreamHandler"}},
+    "root": {"handlers": ["stderr"], "level": os.getenv("LOG_LEVEL", "ERROR")},
+}

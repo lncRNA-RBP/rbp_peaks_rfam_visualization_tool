@@ -1,0 +1,4 @@
+# No managed services -- the app connects directly to the external apollo2
+# MySQL (130.207.36.76:3306 = apollo2.chemistry.gatech.edu) through the Chisel
+# tunnel, configured via config/settings.py + env vars. See .platform.app.yaml
+# and supervisor.conf.

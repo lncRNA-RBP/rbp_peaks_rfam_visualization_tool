@@ -1,0 +1,66 @@
+name: app
+type: "python:3.12"
+
+# Install supervisor (gives us the `supervisord` binary) as a Python dependency
+# so it is on PATH. gunicorn is pinned in backend/requirements.txt.
+dependencies:
+  python:
+    supervisor: "*"
+
+variables:
+  env:
+    DJANGO_ENV: prod
+    DJANGO_SETTINGS_MODULE: config.settings
+
+hooks:
+  build: |
+    set -eu
+
+    # -- Build the Vite frontend (served statically from frontend/dist) --
+    # --include=dev so vite/typescript (devDependencies) are installed even if
+    # NODE_ENV=production in the build environment.
+    cd frontend
+    npm ci --include=dev
+    npm run build
+    cd ..
+
+    # -- Backend: deps + collect the structure static files --
+    pip install -r backend/requirements.txt
+    python backend/manage.py collectstatic --noinput
+
+    # -- Install Chisel (pinned) into $PLATFORM_APP_DIR/bin --
+    # Single static binary; linux_amd64 matches Upsun's x86 containers.
+    mkdir -p "$PLATFORM_APP_DIR/bin"
+    curl -fsSL \
+      "https://github.com/jpillora/chisel/releases/download/v1.12.0/chisel_1.12.0_linux_amd64.gz" \
+      -o /tmp/chisel.gz
+    gzip -dc /tmp/chisel.gz > "$PLATFORM_APP_DIR/bin/chisel"
+    chmod +x "$PLATFORM_APP_DIR/bin/chisel"
+
+# supervisord fans the single start command into two programs: the chisel
+# client (DB tunnel) and gunicorn. See supervisor.conf.
+web:
+  commands:
+    start: "supervisord -n -c supervisor.conf"
+  upstream:
+    socket_family: unix
+  locations:
+    # Serve the built SPA. Real files (index.html, /assets/*) come straight from
+    # disk; unknown paths (client-side routes like /rbp/FOO) pass through to
+    # Django, which returns index.html so BrowserRouter can take over.
+    "/":
+      root: "frontend/dist"
+      index: ["index.html"]
+      scripts: false
+      allow: true
+      passthru: true
+    # JSON API -> gunicorn (Django).
+    "/api":
+      passthru: true
+    # Structure diagrams/alignments collected by collectstatic.
+    "/static":
+      root: "backend/staticfiles"
+      expires: 1h
+      allow: true
+
+disk: 512

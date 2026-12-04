@@ -4,9 +4,26 @@ SQL is taken from WEB_README.md (queries 1-4), which is index-backed. Rows are
 returned largely as stored; the frontend handles display formatting (rounding,
 scientific notation, NULL rendering) per the README.
 """
-from django.http import JsonResponse
+from django.conf import settings
+from django.http import HttpResponse, HttpResponseNotFound, JsonResponse
 
 from .db import fetch_all, fetch_one
+
+
+def spa(request):
+    """Return the built SPA shell for any non-API route (client-side routing).
+
+    The web server serves real files (index.html, /assets/*) from disk; this is
+    only hit for deep links like /rbp/FOO that have no file on disk.
+    """
+    index = settings.FRONTEND_DIST / "index.html"
+    try:
+        html = index.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return HttpResponseNotFound(
+            "Frontend build not found. Run `npm run build` in frontend/."
+        )
+    return HttpResponse(html)
 
 
 def health(request):
