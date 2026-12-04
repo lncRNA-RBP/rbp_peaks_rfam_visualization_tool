@@ -22,7 +22,9 @@ def env_list(name: str, default: str = "") -> list[str]:
     return [x.strip() for x in os.getenv(name, default).split(",") if x.strip()]
 
 
-SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-me")
+# Accept DJANGO_SECRET_KEY too, so the shared Upsun variable set (which names it
+# that way) works without a rename.
+SECRET_KEY = os.getenv("SECRET_KEY") or os.getenv("DJANGO_SECRET_KEY", "dev-only-change-me")
 DEBUG = env_bool("DEBUG", True)
 ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1")
 
@@ -53,8 +55,10 @@ DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
         "NAME": os.getenv("DB_NAME", "lncRNA_RBP_DB"),
-        "USER": os.getenv("DB_USER", ""),
-        "PASSWORD": os.getenv("DB_PASSWORD", ""),
+        # DB_USER/DB_PASSWORD for local dev; DJANGO_USERNAME/DJANGO_PASSWORD are
+        # the shared Upsun variable names (same as the DESIRE db-tunnel project).
+        "USER": os.getenv("DB_USER") or os.getenv("DJANGO_USERNAME", ""),
+        "PASSWORD": os.getenv("DB_PASSWORD") or os.getenv("DJANGO_PASSWORD", ""),
         "HOST": os.getenv("DB_HOST", "127.0.0.1"),
         "PORT": os.getenv("DB_PORT", "3306"),
         "OPTIONS": {
