@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq31013_PTBP1_4_29_chr10_100237149-100237248_-_TTS_1-93 DE {NR_002954}
+#=GS seq31652_PTBP1_4_82_chr10_100237129-100237229_-_TTS_1-74 DE {NR_002954}
+
+seq31013_PTBP1_4_29_chr10_100237149-100237248_-_TTS_1-93         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UCUGCCACAUAUAUAAUAUCGGAGAUGGCAAAGGCUUG-UGACGGAGAUAUCUCUCUUAAGCCUUUCCUGCAUCAGAGAAUGGCUCCCACAUGU
+#=GR seq31013_PTBP1_4_29_chr10_100237149-100237248_-_TTS_1-93 PP ......................................................**************************************.9******************************************************
+seq31652_PTBP1_4_82_chr10_100237129-100237229_-_TTS_1-74         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CGGAGAUGGCAAAGGCUUG-UGACGGAGAUAUCUCUCUUAAGCCUUUCCUGCAUCAGAGAAUGGCUCCCACAUGU
+#=GR seq31652_PTBP1_4_82_chr10_100237129-100237229_-_TTS_1-74 PP .........................................................................*******************.9******************************************************
+#=GC SS_cons                                                     ::::<<<<<<<----------<<<-<<<<<<_________>>>>>>->>>----->>>>>>>------------((((((<<<____>>>,,,,,,,,,,,,,,,,<<<<<_________________>>>>>,,)))))):::::::
+#=GC RF                                                          agUUGUGGugGUUUUCUUUcUGGcacAUuUGUuAAGUUUUCAaAUgGgCCUGAcUCcaCCACAUAuAUUAuAuAGGAGCcgGcAAAGgCuUGaUGAcAAaGAgaUCucucuuuaGccUUUCcugcaUcagagaUUgGCUCCcACAugu
+//

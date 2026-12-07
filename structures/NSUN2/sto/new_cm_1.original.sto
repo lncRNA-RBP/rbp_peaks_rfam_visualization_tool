@@ -1,0 +1,61 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-79            DE {NM_001126131}
+#=GS seq27058_NSUN2_6_75_chr6_28863657-28863756_-_promoter-TSS_1-72             DE {NR_033379}
+#=GS seq27038_NSUN2_3_11_chr15_89335091-89335190_+_promoter-TSS_1-54            DE {NM_001126131}
+#=GS seq27062_NSUN2_8_22_chr17_8222799-8222899_-_non-coding_1-67                DE {NR_026951| exon 2 of 3}
+#=GS seq27048_NSUN2_4_94_chr7_139340711-139340811_+_promoter-TSS_1-61           DE {NM_001244584}
+#=GS seq27057_NSUN2_6_75_chr6_28863641-28863741_-_promoter-TSS_1-57             DE {NR_033379}
+#=GS seq27039_NSUN2_3_73_chr3_45688957-45689057_-_promoter-TSS_1-59             DE {NM_014016}
+#=GS seq27042_NSUN2_4_03_chr17_75035138-75035237_+_intron_1-47                  DE {NR_110835| intron 2 of 7}
+#=GS seq27043_NSUN2_4_09_chr14_22929725-22929824_+_promoter-TSS_1-48            DE {NM_001282953}
+#=GS seq27067_NSUN2_10_78_chr13_41060688-41060787_-_promoter-TSS_1-50           DE {NM_007187}
+#=GS seq27066_NSUN2_10_78_chr13_41060682-41060782_-_promoter-TSS_1-45           DE {NM_007187}
+#=GS seq27049_NSUN2_5_1_chr16_3192012-3192112_+_intron_1-48                     DE {NM_001370639| intron 3 of 3}
+
+seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-79                    GGCCGCGUGGCCUAAUGGAUAAGGCGUCUGACUUCGGAUCAGAAGAUUGCAGGUUCGAGUCCUGCCGCGGUCG
+#=GR seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-79            PP ****************7777*****************************************************
+seq27058_NSUN2_6_75_chr6_28863657-28863756_-_promoter-TSS_1-72                     GGGGGUGUAGCUCAGUGGU-AGAGCGCGUGCUUAGCAUGCACGAGGCCCCGGGUUCAAUCCCCGGCACCUCCA
+#=GR seq27058_NSUN2_6_75_chr6_28863657-28863756_-_promoter-TSS_1-72             PP *******************.*****************************************************
+seq27038_NSUN2_3_11_chr15_89335091-89335190_+_promoter-TSS_1-54                    ~~~~~~~~~~~~~~~~~~U-AAGGCGUCUGACUUCGGAUCAGAAGAUUGCAGGUUCGAGUCCUGCCGCGGUCG
+#=GR seq27038_NSUN2_3_11_chr15_89335091-89335190_+_promoter-TSS_1-54            PP ..................9.*****************************************************
+seq27062_NSUN2_8_22_chr17_8222799-8222899_-_non-coding_1-67                        ~~~~~GUUGGUCUAGGGGU-AUGAUUCUCGCUUCGGGUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27062_NSUN2_8_22_chr17_8222799-8222899_-_non-coding_1-67                PP .....**********9999.*****************************************************
+seq27048_NSUN2_4_94_chr7_139340711-139340811_+_promoter-TSS_1-61                   ~~~~~~~~~~~~UAAUGGAUAAGGCAUUGGCCUCCUAAGCCAGGGAUUGUGGGUUCGAGUCCCAUCUGGGGUG
+#=GR seq27048_NSUN2_4_94_chr7_139340711-139340811_+_promoter-TSS_1-61           PP ............****7777*****************************************************
+seq27057_NSUN2_6_75_chr6_28863641-28863741_-_promoter-TSS_1-57                     ~~~~~~~~~~~~~~~UGGU-AGAGCGCGUGCUUAGCAUGCACGAGGCCCCGGGUUCAAUCCCCGGCACCUCCA
+#=GR seq27057_NSUN2_6_75_chr6_28863641-28863741_-_promoter-TSS_1-57             PP ...............****.*****************************************************
+seq27039_NSUN2_3_73_chr3_45688957-45689057_-_promoter-TSS_1-59                     ~~~~~~~~~~~~~~AUGGAUAACGCGUCUGACUACGGAUCAGAAGAUUCUAGGUUCGACUCCUGGCUGGCUCG
+#=GR seq27039_NSUN2_3_73_chr3_45688957-45689057_-_promoter-TSS_1-59             PP ..............887777*****************************************************
+seq27042_NSUN2_4_03_chr17_75035138-75035237_+_intron_1-47                          ~~~~~~~~~~~~~~~~~~~~~~~~~~UCUGACUUCGGAUCAGAAGAUUGAGGGUUCGAGUCCCUUCGUGGUCG
+#=GR seq27042_NSUN2_4_03_chr17_75035138-75035237_+_intron_1-47                  PP ..........................***********************************************
+seq27043_NSUN2_4_09_chr14_22929725-22929824_+_promoter-TSS_1-48                    ~~~~~~~~~~~~~~~~~~~~~~~~~GUCUGACUACGGAUCAGAAGAUUCCAGGUUCGACUCCUGGCUGGCUCG
+#=GR seq27043_NSUN2_4_09_chr14_22929725-22929824_+_promoter-TSS_1-48            PP .........................************************************************
+seq27067_NSUN2_10_78_chr13_41060688-41060787_-_promoter-TSS_1-50                   ~~~~~~~~~~~~~~~~~~~~~~GAUUCCUGGUUUUCACCCAGGUGG-CCCGGGUUCGACUCCCGGUAUGGGAA
+#=GR seq27067_NSUN2_10_78_chr13_41060688-41060787_-_promoter-TSS_1-50           PP ......................************************.**************************
+seq27066_NSUN2_10_78_chr13_41060682-41060782_-_promoter-TSS_1-45                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~CUGGUUUUCACCCAGGUGG-CCCGGGUUCGACUCCCGGUAUGGGAA
+#=GR seq27066_NSUN2_10_78_chr13_41060682-41060782_-_promoter-TSS_1-45           PP ...........................*******************.**************************
+seq27049_NSUN2_5_1_chr16_3192012-3192112_+_intron_1-48                             ~~~~~~~~~~~~~~~~~~~~~~~~~UCUCGCUUAGGAUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27049_NSUN2_5_1_chr16_3192012-3192112_+_intron_1-48                     PP .........................9***********************************************
+seq27040_NSUN2_3_91_chr17_75035107-75035207_+_tRNA-Arg-CGG_tRNA_tRNA_6-78          GACCGCGUGGCCUAAUGGAUAAGGCGUCUGACUUCGGAUCAGAAGAUUGAGGGUUCGAGUCCCUUCGUGGUCG
+#=GR seq27040_NSUN2_3_91_chr17_75035107-75035207_+_tRNA-Arg-CGG_tRNA_tRNA_6-78  PP ****************7777*****************************************************
+seq27051_NSUN2_6_0_chr1_161531110-161531210_+_tRNA-Gly-GGA_tRNA_tRNA_3-74          GCGUUGGUGGUAUAGUGGUGAGCAUAGCUGCCUUCCAAGCAGUUGA-CCCGGGUUCGAUUCCCGGCCAACGCA
+#=GR seq27051_NSUN2_6_0_chr1_161531110-161531210_+_tRNA-Gly-GGA_tRNA_tRNA_3-74  PP **********************************************.**************************
+seq27059_NSUN2_6_78_chr1_161531126-161531226_+_tRNA-Gly-GGA_tRNA_tRNA_1-58         ~~~~~~~~~~~~~~GUGGUGAGCAUAGCUGCCUUCCAAGCAGUUGA-CCCGGGUUCGAUUCCCGGCCAACGCA
+#=GR seq27059_NSUN2_6_78_chr1_161531126-161531226_+_tRNA-Gly-GGA_tRNA_tRNA_1-58 PP ..............********************************.**************************
+seq27047_NSUN2_4_22_chr16_3189641-3189740_+_tRNA-Pro-CCY_tRNA_tRNA_1-64            ~~~~~~~~GGUCUAGGGGU-AUGAUUCUCGCUUAGGGUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27047_NSUN2_4_22_chr16_3189641-3189740_+_tRNA-Pro-CCY_tRNA_tRNA_1-64    PP ........*******9999.*****************************************************
+seq27054_NSUN2_6_24_chr16_3182598-3182698_-_tRNA-Pro-CCY_tRNA_tRNA_1-64            ~~~~~~~~GGUCUAGGGGU-AUGAUUCUCGCUUAGGGUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27054_NSUN2_6_24_chr16_3182598-3182698_-_tRNA-Pro-CCY_tRNA_tRNA_1-64    PP ........*******9999.*****************************************************
+seq27041_NSUN2_3_98_chr16_3191519-3191619_+_tRNA-Lys-AAG_tRNA_tRNA_1-54            ~~~~~~~~~~~~~~~~~~U-AGAGCAUGGGACUCUUAAUCUCAGGGUCGUGGGUUCGAGCCCCACGUUGGGCG
+#=GR seq27041_NSUN2_3_98_chr16_3191519-3191619_+_tRNA-Lys-AAG_tRNA_tRNA_1-54    PP ..................9.*****************************************************
+seq27055_NSUN2_6_43_chr14_58239843-58239942_-_Intergenic_1-48                      ~~~~~~~~~~~~~~~~~~~~~~~~~AUGGGACUCUUAAUCCCAGGGUCGUGGGUUCGAGCCCCACGUUGGGCG
+#=GR seq27055_NSUN2_6_43_chr14_58239843-58239942_-_Intergenic_1-48              PP .........................************************************************
+seq27053_NSUN2_6_24_chr16_3182593-3182693_-_tRNA-Pro-CCY_tRNA_tRNA_1-59            ~~~~~~~~~~~~~AGGGGU-AUGAUUCUCGCUUAGGGUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27053_NSUN2_6_24_chr16_3182593-3182693_-_tRNA-Pro-CCY_tRNA_tRNA_1-59    PP .............777999.*9***************************************************
+seq27045_NSUN2_4_13_chr16_3189650-3189749_+_tRNA-Pro-CCY_tRNA_tRNA_1-55            ~~~~~~~~~~~~~~~~~GU-AUGAUUCUCGCUUAGGGUGCGAGAGGUCCCGGGUUCAAAUCCCGGACGAGCCC
+#=GR seq27045_NSUN2_4_13_chr16_3189650-3189749_+_tRNA-Pro-CCY_tRNA_tRNA_1-55    PP .................99.*****************************************************
+#=GC SS_cons                                                                       (((((((,,<<<<______._>>>>,<<<<<_______>>>>>,,,.,<<<<<_______>>>>>))))))):
+#=GC RF                                                                            GgagauaUAGCucAgUGGU.AgaGCgucgGaCUuaaAAuCcgaagg.cgcgGGUUCgAaUCCcgcuaucucCa
+//

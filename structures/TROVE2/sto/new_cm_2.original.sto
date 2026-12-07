@@ -1,0 +1,91 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq43295_TROVE2_3_82_chr7_148983764-148983863_+_promoter-TSS_1-92       DE {NR_004392}
+#=GS seq43337_TROVE2_5_77_chr7_148963337-148963437_+_promoter-TSS_1-73       DE {NR_004393}
+
+seq43295_TROVE2_3_82_chr7_148983764-148983863_+_promoter-TSS_1-92               ~~~~~~~~~~AGUGCAGUGGUG-UUUA--------CAACUAAUUGAUC--ACAACCAGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUUU
+#=GR seq43295_TROVE2_3_82_chr7_148983764-148983863_+_promoter-TSS_1-92       PP ..........**********88.7778........8888888888888..88***********************************.**************************
+seq43337_TROVE2_5_77_chr7_148963337-148963437_+_promoter-TSS_1-73               ~~~~~~~~~~~~~~~~~~~~~~~~~~AUCAG-AACUUAUUAACAUU----------AGUGUCACUAAAGUUGGUAUACAACCC---C-CCACUGCUAAAUUUGACUGGCUUUUU
+#=GR seq43337_TROVE2_5_77_chr7_148963337-148963437_+_promoter-TSS_1-73       PP ..........................77799.99999999999999..........***********************9999...9.**************************
+seq43292_TROVE2_3_36_chr14_99583042-99583142_+_HY3_scRNA_scRNA_1-76             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAACUAAUUGAUC--ACAAUCAGUUAUAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUUU
+#=GR seq43292_TROVE2_3_36_chr14_99583042-99583142_+_HY3_scRNA_scRNA_1-76     PP ...................................5666666555555..55***********************************.**************************
+seq43318_TROVE2_5_12_chr12_42454738-42454837_+_HY3_scRNA_scRNA_1-83             ~~~~~~~~~~~~~~~~~~~GUG-UUUA--------CAACUAAUUGAUC--ACAACCAGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUCU
+#=GR seq43318_TROVE2_5_12_chr12_42454738-42454837_+_HY3_scRNA_scRNA_1-83     PP ...................446.6777........8888888888888..88***********************************.77************************
+seq43332_TROVE2_5_56_chr20_16670616-16670716_-_HY3_scRNA_scRNA_1-76             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAACUAAUUGAUC--ACAACCAGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGUCUUUA
+#=GR seq43332_TROVE2_5_56_chr20_16670616-16670716_-_HY3_scRNA_scRNA_1-76     PP ...................................5666666555555..55***********************************.**************************
+seq43334_TROVE2_5_64_chr14_50087001-50087101_+_HY3_scRNA_scRNA_1-82             ~~~~~~~~~~~~~~~~~~~~UG-UU----UACAACUAAUUGAUCAU------AAUCAGUUACAGAUUUCUUUAUUCAUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43334_TROVE2_5_64_chr14_50087001-50087101_+_HY3_scRNA_scRNA_1-82     PP ....................23.23....44468888888888888......**********************************5.78************************
+seq43305_TROVE2_4_61_chr14_49592207-49592307_-_HY3_scRNA_scRNA_1-72             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UAAUUAAUUAC------AACCAGUUACAGAUUUAUUUGUUCCUUCUCUACUC-CCACUGCUUCACUUGACUAGCCAAAA
+#=GR seq43305_TROVE2_4_61_chr14_49592207-49592307_-_HY3_scRNA_scRNA_1-72     PP ...................................***********......***********************************.**************************
+seq43301_TROVE2_4_52_chr11_108084939-108085038_+_HY3_scRNA_scRNA_1-75           ~~~~~~~~~~~~~~~~~~~~~~~~~~AAC------UAAUUAAUCAC------AACCAUUUACAGAUGUAGUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUUC
+#=GR seq43301_TROVE2_4_52_chr11_108084939-108085038_+_HY3_scRNA_scRNA_1-75   PP ..........................888......99999999999......***********************************.**************************
+seq43298_TROVE2_4_19_chr12_96979502-96979602_-_HY3_scRNA_scRNA_1-75             ~~~~~~~~~~~~~~~~~~~~~~~~~~AAC------UAAUUAAUCAC------AACCAGUUACAGAUUGCCUUGUUUCUUCUCCUCUC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43298_TROVE2_4_19_chr12_96979502-96979602_-_HY3_scRNA_scRNA_1-75     PP ..........................888......99999999999......***********************************.**************************
+seq43307_TROVE2_4_72_chr11_64296067-64296166_+_HY3_scRNA_scRNA_1-71             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AAUUGAUCAC------AACCAGUUACAGAUUUCUUGGUCCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43307_TROVE2_4_72_chr11_64296067-64296166_+_HY3_scRNA_scRNA_1-71     PP ....................................9999999999......********************99999999999999*.**************************
+seq43321_TROVE2_5_22_chr4_157767981-157768080_-_HY3_scRNA_scRNA_1-68            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGAUCAC------AACCAGUUACAGAUUCCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUUA
+#=GR seq43321_TROVE2_5_22_chr4_157767981-157768080_-_HY3_scRNA_scRNA_1-68    PP .......................................9999999......***********************************.**************************
+seq43351_TROVE2_6_43_chr18_12760742-12760841_+_HY3_scRNA_scRNA_1-76             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAAUUAAUUGAUG--ACAAUCAGUUACAGAUUUUUUUGUUCCUUCUCCAUUC-CCACUGCUUCACUUGACUAGUUAAAA
+#=GR seq43351_TROVE2_6_43_chr18_12760742-12760841_+_HY3_scRNA_scRNA_1-76     PP ...................................6666666666666..66***********************************.**************************
+seq43312_TROVE2_4_8_chr14_20679439-20679538_+_HY3_scRNA_scRNA_1-73              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~C------UAAUUGAUCAC------AAGCAGUUACAGGUCUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43312_TROVE2_4_8_chr14_20679439-20679538_+_HY3_scRNA_scRNA_1-73      PP ............................7......99999999999......*********************9999999999999*.**************************
+seq43322_TROVE2_5_23_chrX_41316513-41316612_+_HY3_scRNA_scRNA_1-76              ~~~~~~~~~~~~~~~~~~~~~~~~~CAAC------UAGCUGAUCAC------AACUACUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGACUUAA
+#=GR seq43322_TROVE2_5_23_chrX_41316513-41316612_+_HY3_scRNA_scRNA_1-76      PP .........................7777......99999999999......***********************************.**************************
+seq43309_TROVE2_4_73_chr1_153785699-153785799_-_HY3_scRNA_scRNA_1-80            ~~~~~~~~~~~~~~~~~~~~~~~UUUA-CA---ACUCAUUGAUCAC------AACCAGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCAUUUGACUAGUCUUAA
+#=GR seq43309_TROVE2_4_73_chr1_153785699-153785799_-_HY3_scRNA_scRNA_1-80    PP .......................2444.35...6666777777777......**********************************9.**************************
+seq43311_TROVE2_4_78_chr13_23152556-23152656_-_HY3_scRNA_scRNA_1-71             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AAUUGAUCAC------AGCCGGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUUACUUGACUAACCUUAA
+#=GR seq43311_TROVE2_4_78_chr13_23152556-23152656_-_HY3_scRNA_scRNA_1-71     PP ....................................**********......***********************************.**************************
+seq43360_TROVE2_7_05_chr1_180518993-180519092_-_HY3_scRNA_scRNA_1-77            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AACUAAUGGAUCGCACAAUCAGUUACAGAUUUCUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGGCUUAA
+#=GR seq43360_TROVE2_7_05_chr1_180518993-180519092_-_HY3_scRNA_scRNA_1-77    PP ....................................88888888888888*************************************.**************************
+seq43308_TROVE2_4_72_chr2_206025626-206025725_+_HY3_scRNA_scRNA_1-71            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UAUCACAACCAGUUAGUUACAGAUUUCUUUGCUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43308_TROVE2_4_72_chr2_206025626-206025725_+_HY3_scRNA_scRNA_1-71    PP ..........................................3333556777888999999999999**55577777777777777*.**************************
+seq43331_TROVE2_5_47_chr17_50386120-50386220_-_HY3_scRNA_scRNA_1-76             ~~~~~~~~~~~~~~~~~~~~~~~~~CAAC------UAAUUCAUCAC------AACCAGUUAGAGAUUUCUUUCUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43331_TROVE2_5_47_chr17_50386120-50386220_-_HY3_scRNA_scRNA_1-76     PP .........................4444......55555555555......***********************************.**************************
+seq43336_TROVE2_5_7_chr17_40243237-40243336_+_HY4_scRNA_scRNA_1-82              ~~~~~~~~~~~~~~~AGUGG-G--UUAUCAG-AGCUUAUUAACAUU----------AGUGUCACUGCAGUUGGUAUACAAACCC--C-CCACUGCUAAAUUUGACUGGCUUUAA
+#=GR seq43336_TROVE2_5_7_chr17_40243237-40243336_+_HY4_scRNA_scRNA_1-82      PP ...............*****.*..*******.************99..........99*************************9..*.**************************
+seq43335_TROVE2_5_64_chr14_50087020-50087120_+_HY3_scRNA_scRNA_1-63             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AU------AAUCAGUUACAGAUUUCUUUAUUCAUUCUCCACUC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43335_TROVE2_5_64_chr14_50087020-50087120_+_HY3_scRNA_scRNA_1-63     PP ............................................77......888899999999999**89999999999999999*.**************************
+seq43346_TROVE2_6_11_chr7_6175188-6175287_-_HY3_scRNA_scRNA_1-77                ~~~~~~~~~~~~~~~~~~~G-G--UGUUC-----AUAGCUAAUCAU---------CAGUUACAGAUUCCUUGGUUCCUUCCCCACUC-CCACUGCUUCACUUGACUAGCCUGAA
+#=GR seq43346_TROVE2_6_11_chr7_6175188-6175287_-_HY3_scRNA_scRNA_1-77        PP ...................6.6..44444.....5********999.........8999999999999*******************.97************************
+seq43327_TROVE2_5_34_chr20_23457544-23457643_-_HY3_scRNA_scRNA_1-60             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AACAGUUACAGAUUCCUUUGUUCUUUCUCCACCC-CCACUGCUUCACUUGACUAGCCUUUA
+#=GR seq43327_TROVE2_5_34_chr20_23457544-23457643_-_HY3_scRNA_scRNA_1-60     PP .....................................................888999**********9*****************.**************************
+seq43315_TROVE2_4_85_chr18_56753193-56753292_-_HY3_scRNA_scRNA_1-67             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UG--GU--CCAACCAGUUACAGAUUUCUUUGUUCCCUCUCCACUC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43315_TROVE2_4_85_chr18_56753193-56753292_-_HY3_scRNA_scRNA_1-67     PP ..........................................22..24..677777777788999999967777777777777777*.**************************
+seq43357_TROVE2_6_71_chr7_100330749-100330848_-_HY3_scRNA_scRNA_1-73            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~C------UAAUUGAUCAC------AACCAGUUACAGAUUUUUUUGUUCCUUCUCCACUC-CAACUGCUUCACUUGACUAGCAUAAG
+#=GR seq43357_TROVE2_6_71_chr7_100330749-100330848_-_HY3_scRNA_scRNA_1-73    PP ............................7......99999999999......*********************9999999999999*.**************************
+seq43319_TROVE2_5_12_chr4_41303197-41303297_-_HY3_scRNA_scRNA_1-61              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AACCAGUUACAGACUUCUUUGUUUCUUCUCCACUC-CCACUGCUUCACUUGACUAGCCCUAA
+#=GR seq43319_TROVE2_5_12_chr4_41303197-41303297_-_HY3_scRNA_scRNA_1-61      PP ....................................................88999999999999***99999999999999999*.**************************
+seq43294_TROVE2_3_79_chr15_51884591-51884691_+_HY3_scRNA_scRNA_1-62             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUCAC----------AGUUACAGAUUUCUUUGUUCCAUCUCUACUC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43294_TROVE2_3_79_chr15_51884591-51884691_+_HY3_scRNA_scRNA_1-62     PP .........................................66666..........999999*******6*****************.**************************
+seq43342_TROVE2_5_95_chrX_117914273-117914372_-_HY3_scRNA_scRNA_28-99           GGCUGGUCCGAGUGCAGUGG-UGUUUA--------CAACUAAUUGAUC--ACAACCAGUUACAGAUUUCUUUGUUCCUUCUUC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43342_TROVE2_5_95_chrX_117914273-117914372_-_HY3_scRNA_scRNA_28-99   PP ********************.536666........8888888888888..88******************************9...............................
+seq43348_TROVE2_6_27_chr14_89585687-89585786_+_HY3_scRNA_scRNA_1-76             ~~~~~~~~~~~~~~~~~~~~~~~~~CAAC------UAACUGAUCAC------AAAAACUAAUAGAUUUAUUUGUUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGAAAAAA
+#=GR seq43348_TROVE2_6_27_chr14_89585687-89585786_+_HY3_scRNA_scRNA_1-76     PP .........................6666......88888888888......***********************************.**************************
+seq43324_TROVE2_5_29_chr4_153266878-153266978_-_HY3_scRNA_scRNA_1-70            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACCGAUC---ACAACCAGUUACAGAUUUUGUUUCUCCUUCUCCACUC-CCACUGCUUCACUUGACUAGUCAAAA
+#=GR seq43324_TROVE2_5_29_chr4_153266878-153266978_-_HY3_scRNA_scRNA_1-70    PP ........................................8888889...99999**************99999999999999999*.**************************
+seq43325_TROVE2_5_31_chr6_34821475-34821574_+_HY3_scRNA_scRNA_1-67              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGAUCAC------AACCCCAGUUACAGUUUUCUGUGUUCCUUCAC-UC-CCACUGCUUCACUUGACUAGCCUUAA
+#=GR seq43325_TROVE2_5_31_chr6_34821475-34821574_+_HY3_scRNA_scRNA_1-67      PP .......................................9999999......99999999999999999999999887777766.8*.**************************
+seq43355_TROVE2_6_59_chr11_118835989-118836089_+_HY3_scRNA_scRNA_21-100         AGAUGGUCCAAGUGCAGUGGUG--UUA--------CAACUAAUUUAUC--ACAACCAGUCACAGAUUUAUUUAUUCCUUCUCCACUCCCUAC~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43355_TROVE2_6_59_chr11_118835989-118836089_+_HY3_scRNA_scRNA_21-100 PP ********************99..***........9999999998889..99*******************************9998788**......................
+seq43338_TROVE2_5_77_chr7_103434956-103435056_-_HY3_scRNA_scRNA_1-63            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUCAC------AACCAGUUACUGAUUUCUUUGUUCCUU---CAUUU-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43338_TROVE2_5_77_chr7_103434956-103435056_-_HY3_scRNA_scRNA_1-63    PP .........................................88888......888899998898888887777665555...55569.**************************
+seq43310_TROVE2_4_77_chr14_34933486-34933585_-_HY3_scRNA_scRNA_43-99            GGCUGGUCCGAGUGCAGUGG-U--UUAUGA----CUAAUUAAUCAC------AACCAGUUCCAGAUUUCU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43310_TROVE2_4_77_chr14_34933486-34933585_-_HY3_scRNA_scRNA_43-99    PP ********************.*..***777....778777788888......******************............................................
+seq43303_TROVE2_4_61_chr1_28241000-28241100_+_Intergenic_1-60                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGCCUUAGUCAAAAUUCUUUUUGUCCUCCGCC-UC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43303_TROVE2_4_61_chr1_28241000-28241100_+_Intergenic_1-60           PP ....................................................44445555555555555555555555555555.7*.**************************
+seq43314_TROVE2_4_83_chr10_126920775-126920875_+_HY3_scRNA_scRNA_32-100         GGCUGGUCCGAGUGCAGUGG-UGUUUA--------CAACUAGCUGAUC--ACAACCAGUUACUGAUGUCAUUGUUCCUUC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43314_TROVE2_4_83_chr10_126920775-126920875_+_HY3_scRNA_scRNA_32-100 PP ********************.546666........7777777777777..77****************************..................................
+seq43304_TROVE2_4_61_chr1_28240982-28241082_+_Intergenic_1-78                   ~~~~~~~~~~~~~~~~~~~~~~~CU----U---GUAUAAUAUAUUUA----UUGCCUUAGUCAAAAUUCUUUUUGUCCUCCGCC-UC-CCACUGCUUCACUUGACUAGCCUAAA
+#=GR seq43304_TROVE2_4_61_chr1_28240982-28241082_+_Intergenic_1-78           PP .......................22....2...33334444333335....555566666666666666666655555555555.69.**************************
+seq43329_TROVE2_5_39_chr12_44880904-44881003_-_HY3_scRNA_scRNA_35-99            GGCUGGUCUGAGUGCAGUGG-UGCUUA--------CAACUAAUUGGUC--ACAACCAAUUACAGAUUUAUUUGUUC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43329_TROVE2_5_39_chr12_44880904-44881003_-_HY3_scRNA_scRNA_35-99    PP ********************.559999........*********9999..99************************......................................
+seq43350_TROVE2_6_33_chr5_150098381-150098481_+_HY3_scRNA_scRNA_25-100          GGCUG-UCUGAGUGCAGUGGUG-UUUA--------CAACAAAUUGAUC--ACAACCAGUUACAGGUUUCUUUGUUCCUUCUCCACUC-C~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43350_TROVE2_6_33_chr5_150098381-150098481_+_HY3_scRNA_scRNA_25-100  PP ***96.************9*88.7777........8888888888888..88********************************999.9.........................
+seq43313_TROVE2_4_81_chrX_16912248-16912347_-_HY3_scRNA_scRNA_31-99             GGCUGGUCCGAGUGCAGUGG-UGUUUA--------CAACGACGUGAUC--ACAAUCAGUUAUGGAUGUCUUUGUUCUUUC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43313_TROVE2_4_81_chrX_16912248-16912347_-_HY3_scRNA_scRNA_31-99     PP ********************.646777........8999888888888..889999****************99999999..................................
+seq43344_TROVE2_5_99_chr15_74983313-74983412_-_HY3_scRNA_scRNA_37-99            GGCUGGUCCGAGUGCAGUGGUG-UUUA-CA---AGUAUUUGAUUAU------AACUAGUUACAGAUUUCUUUGU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq43344_TROVE2_5_99_chr15_74983313-74983412_-_HY3_scRNA_scRNA_37-99    PP ********************54.4555.34...6665666666666......9999999999999999999999........................................
+#=GC SS_cons                                                                    <<<<<<<<-<<--<<<<<<<.<..-----......-<<<-<<____......_________________>>->>>----------->.>>>>>--->>-->>>>>>>>>>::::
+#=GC RF                                                                         GGCuGGUCCGAagguaGUGG.G..UUAuc......uuguuAguuau......AGauaguuauacuuuuucUuacauuuuCcCCcuUC.CCACugCUacACUUGACUaGCCUUUu
+//

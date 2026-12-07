@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_7-78    DE {NR_031706}
+#=GS SEQ10768_DGCR8_5_96_chr22_20086023-20086122_+_promoter-TSS_42-99  DE {NR_031706}
+#=GS SEQ10855_DGCR8_6_93_chr22_20085996-20086096_+_promoter-TSS_69-100 DE {NR_031706}
+#=GS SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_79-8    DE {NR_031706}
+
+SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_7-78            GUCUCCACCACCUCCCCUGCAAACGUCCAGUGGUGCAGAG-------------GUAAUGGACGUUGGCUCUGGUGGUGAUGGACA
+#=GR SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_7-78    PP ****************************************.............********************************
+SEQ10768_DGCR8_5_96_chr22_20086023-20086122_+_promoter-TSS_42-99          GUCUCCACCACCUCCCCUGCAAACGUCCAGUGGUGCAGAG-------------GUAAUGGACGUUGGCUCU~~~~~~~~~~~~~~
+#=GR SEQ10768_DGCR8_5_96_chr22_20086023-20086122_+_promoter-TSS_42-99  PP ****************************************.............******************..............
+SEQ10855_DGCR8_6_93_chr22_20085996-20086096_+_promoter-TSS_69-100         GUCUCCACCACCUCCCCUGCAAACGUCCAGUG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10855_DGCR8_6_93_chr22_20085996-20086096_+_promoter-TSS_69-100 PP ********************************.....................................................
+SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_79-8            CUGUCCAUCACCACCAGAGCCAACGUCCAUU---------ACCUCUGCACCAC----UGGACGUUUGCAGGGGAGGUGGUGGAGA
+#=GR SEQ10839_DGCR8_6_7_chr22_20086058-20086157_+_promoter-TSS_79-8    PP *****************************76.........6888899998877....****************************
+#=GC SS_cons                                                              ::::::::<<<<-<<---<<-<<<<<<<<---<<______~~~~~~~~~~~~~>>-->>>>>>>>->>--->>->>>>:::::::
+#=GC RF                                                                   GuCUCCACCACCUCCCCUGCAAACGUCCAGUGacGCAGAG~~~~~~~~~~~~~guAAUGGACGUUGGCUCUGGUGGUGAUGGACA
+//

@@ -1,0 +1,24 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ17045_HNRNPC_3_3_chr12_132772473-132772573_-_3end_1-63            DE UTR {NM_005895| exon 24 of 24}
+
+SEQ17045_HNRNPC_3_3_chr12_132772473-132772573_-_3end_1-63                    ~~~~~~~~~~~~~~~~~~~~~AAUCUUUGUUU--UUUU-UUU-UUUUUUUUUUUUGAGACAGAGUCUCGCUUUGUUGCC--CA-GGCUGGA
+#=GR SEQ17045_HNRNPC_3_3_chr12_132772473-132772573_-_3end_1-63            PP .....................**********9..8877.666.500556677889************************..**.*******
+SEQ17079_HNRNPC_3_98_chr3_152310998-152311098_+_AluSg_SINE_Alu_1-61          ~~~~~~~~~~~~~~~~~~~~~~GACUUUUUUU--UUUU-UUUUU--UUUUUUUUUGAGACAGAGUCCCACUCUGUCGCU--CA-GGCUGGA
+#=GR SEQ17079_HNRNPC_3_98_chr3_152310998-152311098_+_AluSg_SINE_Alu_1-61  PP ......................*****99998..8776.65505..666778899************************..**.*******
+SEQ17021_HNRNPC_3_02_chr2_135062028-135062127_+_AluSz6_SINE_Alu_1-49         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UUU-UUC-U--UUUUUUUUUGAGACAGAGUCUCACUCUGUCACC--CA-GGCUGGA
+#=GR SEQ17021_HNRNPC_3_02_chr2_135062028-135062127_+_AluSz6_SINE_Alu_1-49 PP ...................................788.888.8..888899999**9*********************..**.*******
+SEQ17095_HNRNPC_4_44_chr15_80099614-80099714_+_AluSz_SINE_Alu_1-54           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUCC--UUUU-UUU-U--UUUUUUUUCGAGACGGAGUCUCACUCUGUCGCC--CA-GGCUGGA
+#=GR SEQ17095_HNRNPC_4_44_chr15_80099614-80099714_+_AluSz_SINE_Alu_1-54   PP ............................****..****.***.*..*********************************..**.*******
+SEQ17072_HNRNPC_3_88_chr2_61516041-61516141_-_AluY_SINE_Alu_1-49             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GUU-UUU-U--UUUAAUUUUGCGACGGAGUUUCGCUCUGUCGCC--CA-GGCUGGA
+#=GR SEQ17072_HNRNPC_3_88_chr2_61516041-61516141_-_AluY_SINE_Alu_1-49     PP ...................................888.888.8..999999999**999*******************..**.*******
+SEQ17065_HNRNPC_3_68_chr14_21267016-21267116_-_AluSx_SINE_Alu_1-55           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UUU--UUUUUUUU-U--UUUUUUUUUGAGACGGAGUCUCGCUCUGUCGCC--CUAGGCUGGA
+#=GR SEQ17065_HNRNPC_3_68_chr14_21267016-21267116_-_AluSx_SINE_Alu_1-55   PP .............................776..65550555.6..677788899***97*****************99..87589*****
+SEQ17043_HNRNPC_3_29_chr3_179370396-179370496_+_AluSc_SINE_Alu_1-54          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UU--UUUU-UUU-U--UUUUUUUUUGAGACAGAGUCUCGCUCUGUCGCCGCCA-GGCUGGA
+#=GR SEQ17043_HNRNPC_3_29_chr3_179370396-179370496_+_AluSc_SINE_Alu_1-54  PP ..............................88..8888.888.8..99999999****8******************98779*.*******
+SEQ17030_HNRNPC_3_11_chr7_26195015-26195115_-_AluSg_SINE_Alu_1-56            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~GUUUCUUUUU-UUU-U--UUUUUUUUUGAGACGGAGCCUUGCUCUGUCACC--CA-GGCUGGA
+#=GR SEQ17030_HNRNPC_3_11_chr7_26195015-26195115_-_AluSg_SINE_Alu_1-56    PP ............................*997224455.566.6..777788899************************..**.*******
+#=GC SS_cons                                                                 :::<<<<<<--<<<<<<<<-<<<<<<<<<<<_..____.___._..___________>>>>>>>>>>>->>>>>>>>--..>>.>>>>:::
+#=GC RF                                                                      aUuaGCCaGAacuaCacaGUGaaaCCCcGuuu..UuUu.UUu.u..UUUGUUUUUGAgaCgGGGuuuCUCuguGuagCC..Cu.GGCuaUC
+//

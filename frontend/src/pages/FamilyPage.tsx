@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { fetchFamily } from "../api/client";
+import {
+  fetchFamily,
+  familyStructureUrl,
+  peakStructureUrl,
+} from "../api/client";
 import { useFetch } from "../useFetch";
 import StructureImage from "../components/StructureImage";
 import PeaksTable from "../components/PeaksTable";
@@ -89,7 +93,12 @@ export default function FamilyPage() {
           </figcaption>
           <div className="structure-cell__canvas structure-cell__canvas--large">
             <StructureImage
-              filename={family.rfam_svg_file}
+              src={
+                family.rfam_svg_file
+                  ? familyStructureUrl(family.rfam_svg_file)
+                  : null
+              }
+              label={family.rfam_svg_file}
               alt={`${family.family_id} Rfam structure`}
               scale={EXPANDED_SCALE}
               onNatural={(w, h) =>
@@ -107,7 +116,12 @@ export default function FamilyPage() {
           </figcaption>
           <div className="structure-cell__canvas structure-cell__canvas--large">
             <StructureImage
-              filename={family.svg_file}
+              src={
+                family.svg_file
+                  ? peakStructureUrl(rbpName, family.svg_file)
+                  : null
+              }
+              label={family.svg_file}
               alt={`${rbpName} × ${family.family_id} peak structure`}
               scale={EXPANDED_SCALE}
               onNatural={(w, h) =>

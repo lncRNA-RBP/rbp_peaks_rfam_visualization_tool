@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_84-9   DE (NM_032664| intron 3 of 4)
+#=GS SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_80-5 DE (NM_198390| intron 1 of 20)
+
+SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_84-9           GUAU-GUAUAUACAUGUGUACAUGUAUACAUGUGUGUAUAUACGUGUGUAUAUAUGUGCAUGUGUAUAUGU-GUAUGU
+#=GR SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_84-9   PP ****.678888******************************************************888876.******
+SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_80-5         AUGUCUGCA-UACAUGUGUAUGUGUACAUAUGCAUGUACAAAUGUAUGUGCAUGUACAUGUAUGU-GUGUAUGCAUUU
+#=GR SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_80-5 PP *****8665.5***********************************9999887776666677777.456689******
+#=GC SS_cons                                                    <<<<-<<<<<-<<<<<<<<<<<<-<<<<<<<<<<<______>>>>>>>>>>>->>>>>>>>>>>>->>>>>->>>>::
+#=GC RF                                                         aCCuCCCaaaUauauauauauauGuaCGuauguguAUAUaAauguauaCGuaGauauauauguauUuuuGGUgGGuUU
+//

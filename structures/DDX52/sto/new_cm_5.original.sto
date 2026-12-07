@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10252_DDX52_3_29_chr3_186786672-186786772_+_promoter-TSS_3-100 DE {NR_031650}
+#=GS SEQ10250_DDX52_3_26_chr3_186786677-186786777_+_promoter-TSS_1-100 DE {NR_031650}
+#=GS SEQ10261_DDX52_3_8_chr3_186786691-186786790_+_promoter-TSS_1-99   DE {NR_031650}
+#=GS SEQ10260_DDX52_3_78_chr3_186786715-186786814_+_promoter-TSS_1-99  DE {NR_031650}
+#=GS SEQ10258_DDX52_3_76_chr3_186786701-186786800_+_promoter-TSS_1-99  DE {NR_031650}
+
+SEQ10252_DDX52_3_29_chr3_186786672-186786772_+_promoter-TSS_3-100         ACCUUCUUGUAUAAGCACUGUGCUAAAAUUGCAGACACUAGGACCAUGUCUUGGUUUUUGCAAUAAUGCUAGCAGAGUACACACAAGAAGAAAAGUAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10252_DDX52_3_29_chr3_186786672-186786772_+_promoter-TSS_3-100 PP **************************************************************************************************.................................................................................
+SEQ10250_DDX52_3_26_chr3_186786677-186786777_+_promoter-TSS_1-100         ~~~UUCUUGUAUAAGCACUGUGCUAAAAUUGCAGACACUAGGACCAUGUCUUGGUUUUUGCAAUAAUGCUAGCAGAGUACACACAAGAAGAAAAGUAACAGCA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10250_DDX52_3_26_chr3_186786677-186786777_+_promoter-TSS_1-100 PP ...****************************************************************************************************............................................................................
+SEQ10261_DDX52_3_8_chr3_186786691-186786790_+_promoter-TSS_1-99           ~~~~~~~~~~~~~~~~~CUGUGCUAAAAUUGCAGACACUAGGACCAUGUCUUGGUUUUUGCAAUAAUGCUAGCAGAGUACACACAAGAAGAAAAGUAACAGCACUAGAUUGUAAAG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10261_DDX52_3_8_chr3_186786691-186786790_+_promoter-TSS_1-99   PP .................***********************************************************************************************6666...............................................................
+SEQ10260_DDX52_3_78_chr3_186786715-186786814_+_promoter-TSS_1-99          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GACCAUGUCUUGGUUUUUGCAAUAAUGCUAGCAGAGUACACACAAGAAGAAAAGUAACAGCACUAGAUUGU-AAAGACUGGGGUGGACCUCUUUCUUAAU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10260_DDX52_3_78_chr3_186786715-186786814_+_promoter-TSS_1-99  PP .........................................*********************************************************************99.8889************************......................................
+SEQ10258_DDX52_3_76_chr3_186786701-186786800_+_promoter-TSS_1-99          ~~~~~~~~~~~~~~~~~~~~~~~~~~~AUUGCAGACACUAGGACCAUGUCUUGGUUUUUGCAAUAAUGCUAGCAGAGUACACACAAGAAGAAAAGUAACAGCACUAGAUUGU-AAAGACUGGGGUGG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10258_DDX52_3_76_chr3_186786701-186786800_+_promoter-TSS_1-99  PP ...........................***********************************************************************************99.8889**********....................................................
+#=GC SS_cons                                                              :::::::::::::::::<<-<<<<<--<<<<--<<-<<<<<<<<___>>>>>>>>->>----->>>>-->>>>>->>----------------------<<<<<<<<<------------<-<-<<<<______________>>>>->->-------------->>>>>>>>>::::::
+#=GC RF                                                                   ACCUUCUUgUaUAAGCACuGuGCuaAAauugCAgAAaccagGgcuaUgcCcugguUUcUGUAAcaauGCuaGCaGaGUAcACACAAGAAGAAAAGuAAcuGCaCuggaUuguaaAAGACUgGgGuGgaCCUCUUUCUUAAUGucCaGuGuCCUUUGUCUUAAGAuccgGuGCaAUAuaU
+//

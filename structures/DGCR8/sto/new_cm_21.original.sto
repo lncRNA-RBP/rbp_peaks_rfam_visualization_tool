@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10924_DGCR8_8_0_chr13_50049096-50049196_-_promoter-TSS_1-79    DE {NR_029486}
+#=GS SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_1-71  DE {NR_029525}
+#=GS SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_71-1  DE {NR_029525}
+#=GS SEQ10678_DGCR8_4_99_chr3_160404528-160404627_+_promoter-TSS_65-99 DE {NR_029525}
+#=GS SEQ10943_DGCR8_8_53_chr3_160404754-160404853_+_promoter-TSS_1-76  DE {NR_029525}
+
+SEQ10924_DGCR8_8_0_chr13_50049096-50049196_-_promoter-TSS_1-79            ~~~~~~GAGUAAAGUAGCAGCACAUAAUGGUUUGUGGA-UUUUGAAAAGG---------UGCAGGCCAUAUUGUGCUGCCUCAAAAAUACAAGGA
+#=GR SEQ10924_DGCR8_8_0_chr13_50049096-50049196_-_promoter-TSS_1-79    PP ......******************************98.77888888***.........************************************
+SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_1-71          ~~~~~~~~~~~~~~~AGCAGCACAUCAUGGUUUACAUGCUACAGUCAAGA---------UGCGAAUCAUUAUUUGCUGCUCUAGAAAUUUAAGGA
+#=GR SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_1-71  PP ...............***********************************.........************************************
+SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_71-1          UCCUUAAAUUUCUAGAGCAGCAAAUAAUGAUUCGCAUCUUGACUGUAGCA---------UGUAAACCAUGAUGUGCUGCU~~~~~~~~~~~~~~~
+#=GR SEQ10954_DGCR8_8_95_chr3_160404607-160404707_+_promoter-TSS_71-1  PP ******************************************99999***.........*********************...............
+SEQ10678_DGCR8_4_99_chr3_160404528-160404627_+_promoter-TSS_65-99         GCCUUAAAGUACUGUAGCAGCACAUCAUGGUUUAC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10678_DGCR8_4_99_chr3_160404528-160404627_+_promoter-TSS_65-99 PP ***********************************............................................................
+SEQ10943_DGCR8_8_53_chr3_160404754-160404853_+_promoter-TSS_1-76          ~~~~~~~~~~~~~~~AGCAGCACGUAAAUAUUGGCGUAGUGAAAUA----UAUAUUAAACACCAAUAUUACUGUGCUGCUUUAGUGUGACAGGGA
+#=GR SEQ10943_DGCR8_8_53_chr3_160404754-160404853_+_promoter-TSS_1-76  PP ...............*********************7766655544....345666666************************************
+#=GC SS_cons                                                              :<<<<<----------<<<<<<-<--<<<<<<<<<<______________~~~~~~~~~>>>>>>>>>>-->->>>>>>---------->>>>>:
+#=GC RF                                                                   aCCUugaAgUAcUgUAGCAGCaCAUcAUGGuuuGcauauUauagaaAAga~~~~~~~~~ugCaaaCCAUaaUuuGCUGCuuUAgAAaUucaAGGA
+//

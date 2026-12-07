@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10280_DDX52_7_16_chr17_19062068-19062167_+_TTS_1-60 DE {NR_003271}
+
+SEQ10280_DDX52_7_16_chr17_19062068-19062167_+_TTS_1-60         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGAUGAUCGUUCUUCUCUCCGUAU---UGGGGAGUGAGAGGG
+#=GR SEQ10280_DDX52_7_16_chr17_19062068-19062167_+_TTS_1-60 PP ..............................................................................................................................................................**********75555555552555...444455554445***
+#=GC SS_cons                                                   <<<<<<<<<<<---<<<<<____>>>>>->>>>>>->>>>>,,,,,,,<<<<<______>>>>>----------(((((--------------((((((((((((,,<<<-------<<<<--<<<<-<<<<<______>>>>>-->>>>-->>>>--------->>>.<<<<<<<<<.______>>>>>>>->>,.)))
+#=GC RF                                                        aaGaccauACUUuAcAGGaUCAUuUCUgUAGUaugUguCuugAgaAaUuucccaaaagUgggaaggcacccaaAaCCaCGAUGAuGAGauguagcGuucucucCuGAgCGUGAAGcuggccaucggcaguugcUUuuuugcaacuugccguuggccaUUGAUGAUCGc.uccucuccc.UuuuuagggagagugaG.gGg
+
+SEQ10280_DDX52_7_16_chr17_19062068-19062167_+_TTS_1-60         AGAGAACGCGGUCUGAGUGGU
+#=GR SEQ10280_DDX52_7_16_chr17_19062068-19062167_+_TTS_1-60 PP *********************
+#=GC SS_cons                                                   )))))))))-------)))))
+#=GC RF                                                        agagaaCgcauUCUGAGuGGu
+//

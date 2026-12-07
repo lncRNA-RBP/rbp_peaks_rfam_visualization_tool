@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq46971_UPF1_4_81_chr16_22285844-22285943_+_3end_97-37 DE UTR {NM_013302| exon 18 of 18}.2
+
+seq46971_UPF1_4_81_chr16_22285844-22285943_+_3end_97-37         CGGGAGGCUCACUU-AA-GUCCAGGAGU---UCGAG--ACCAGCCUGGGCAACACAGUGAGACCCCAU
+#=GR seq46971_UPF1_4_81_chr16_22285844-22285943_+_3end_97-37 PP *************7.88.**********...*****..******************************
+#=GC SS_cons                                                    ::::::<<<<<<<<----<<<<<<<------<<<______>>>>>>>>>>---->>>>>>>>::::::
+#=GC RF                                                         aUaGggucUCACUUUGuUGCCcAGgcugGUCucgAaCUcCcgauCUgGGCAACAAAGUGAgaCCUuau
+//

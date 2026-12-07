@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_38-100 DE {NR_030285}
+#=GS seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_100-38 DE {NR_030285}
+
+seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_38-100         UGUGGUUAUUUUGGUAUAGUAGCUCUAGACUCUAUUAUAGUUUCCUGAGCUGCUGUACCAAAA~~~~~~~~
+#=GR seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_38-100 PP ***************************************************************........
+seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_100-38         ~~~~~~~~UUUUGGUACAGCAGCUCAGGAAACUAUAAUAGAGUCUAGAGCUACUAUACCAAAAUAACCACA
+#=GR seq42065_TARDBP_7_01_chr2_32532130-32532230_+_promoter-TSS_100-38 PP ........*******************************************************97799***
+#=GC SS_cons                                                              <<<<<<-<<<<<<<<<<<<<<<<<<--<<--<<<___>>>-->>-->>>>>>>>>>>>>>>>>>.>>>>>>
+#=GC RF                                                                   uGuGguUauuuuGGuauaGuaGCuCUAGaCUCuaUUAuaGUUuCCUGaGCugCuguaCCaaaau.acCaCa
+//

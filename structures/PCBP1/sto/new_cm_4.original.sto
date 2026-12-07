@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27095_PCBP1_3_46_chr7_139340698-139340798_+_promoter-TSS_2-73 DE {NM_001244584}
+
+seq27095_PCBP1_3_46_chr7_139340698-139340798_+_promoter-TSS_2-73         GCCCCAGU--GGCCUAAUGGAUAAGGCAUUGGCCUCCUAAGCCAGGGA----------------UUGUGGGUUCGAGUCCCA-UCUGGGGU
+#=GR seq27095_PCBP1_3_46_chr7_139340698-139340798_+_promoter-TSS_2-73 PP ******98..7************************************5................589***************.79******
+#=GC SS_cons                                                             (((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>>,<<<<<________>>>>>,,<<<<_______>>>>)))))))))
+#=GC RF                                                                  GggggggcgaucggcccUGGUgggccguccGGgCUUCAAAcCCggaGggggcuagcaacggccccgGggGGUUCGAUUCCcccgccccccC
+//

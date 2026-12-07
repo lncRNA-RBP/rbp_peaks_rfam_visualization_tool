@@ -5,7 +5,10 @@ export interface RbpIndexItem {
   rbp_id: number;
   rbp_name: string;
   rbp_full_name: string | null;
-  hit_count: number;
+  // Total eCLIP peaks for this RBP (hit or not); NULL if the card lacks it.
+  peak_count: number | null;
+  // Rfam hits = rbp_peak rows (a peak hitting several families counts once each).
+  hit_count: number | null;
   family_count: number;
 }
 
@@ -16,6 +19,9 @@ export interface RbpCard {
   rbp_description: string | null;
   species: string | null;
   cell_lines: string[];
+  rbp_domain: string | null;
+  peak_count: number | null;
+  hit_count: number | null;
 }
 
 export interface FamilySummary {

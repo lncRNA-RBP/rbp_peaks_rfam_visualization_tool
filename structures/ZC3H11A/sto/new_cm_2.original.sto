@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq49084_ZC3H11A_3_03_chr2_85545013-85545113_+_3end_1-38 DE UTR {NM_001142269| exon 14 of 14}
+
+seq49084_ZC3H11A_3_03_chr2_85545013-85545113_+_3end_1-38         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UACAGAAAAACCUUGGGUUAGACCUACAGGGGGUCUGG
+#=GR seq49084_ZC3H11A_3_03_chr2_85545013-85545113_+_3end_1-38 PP .............................**************************************
+#=GC SS_cons                                                     <<<<-<<<<<<--<<<<<<<<<<<<<<___>>------>>>>>>>------>>>>>->>>>>>>>>>
+#=GC RF                                                          CCAGCauuCcCaGguAGgcCAAGGuGUCCUACAGAAAAaCCUUGgGUuagAcCUacAGgGgguCUGG
+//

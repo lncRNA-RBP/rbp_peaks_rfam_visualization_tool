@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27837_PRPF8_3_77_chr8_144394101-144394200_-_promoter-TSS_1-52 DE {NR_030635}
+
+seq27837_PRPF8_3_77_chr8_144394101-144394200_-_promoter-TSS_1-52         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UGGGGGUGGCCGGGGCUGACCCUGGGCCUCUGCUCCCCAGUGUCUGACCGCG
+#=GR seq27837_PRPF8_3_77_chr8_144394101-144394200_-_promoter-TSS_1-52 PP ..............................****************************************************
+#=GC SS_cons                                                             :<<<<---<<<<-<<<<<<<<<-<<<<<<<--<<<<<<<<____>>>->>>>>>>>>>>>->>>>>>>>>->>>>-->>>>:
+#=GC RF                                                                  UgcGGGCAgGgcCcuGGGGaGCUGaGGCcCUGgGgGugGCCGGgGCcGaCcCcGgGCCuCUGCuCCCCagUgcCcGACCgcG
+//

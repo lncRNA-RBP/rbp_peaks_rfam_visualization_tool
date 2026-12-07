@@ -1,0 +1,144 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_84-14                                 DE {NM_001190440| intron 13 of 44}
+#=GS seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_79-9                                   DE {NM_032664| intron 3 of 4}
+#=GS seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-28                                DE {NM_198291| intron 2 of 13}
+#=GS seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_89-20                                 DE {NM_198291| intron 2 of 13}
+#=GS seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_113-43                                  DE {NR_024582| intron 2 of 4}
+#=GS seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_82-11                                 DE {NM_198390| intron 1 of 20}
+#=GS seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_78-6                                  DE {NM_198390| intron 1 of 20}
+#=GS seq18724_HNRNPL_4_29_chr13_52465984-52466084_+_TTS_60-1                                     DE {NM_001286687}
+#=GS seq18618_HNRNPL_4_11_chr3_127574774-127574874_-_TTS_94-21                                   DE {NR_106883}
+#=GS seq18349_HNRNPL_3_67_chr8_33452011-33452110_-_intron_64-1                                   DE {NM_032664| intron 3 of 4}
+#=GS seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_90-17                                 DE {NM_198390| intron 1 of 20}
+#=GS seq18175_HNRNPL_3_35_chr15_30722776-30722875_+_intron_95-29                                 DE {NR_038255| intron 2 of 3}
+#=GS seq18933_HNRNPL_4_71_chr16_81470978-81471077_+_intron_67-5                                  DE {NM_198390| intron 1 of 20}
+#=GS seq18272_HNRNPL_3_51_chr2_239972086-239972185_-_TTS_49-1                                    DE {NM_001322019}
+#=GS seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_25-95                                 DE {NM_198390| intron 1 of 20}
+#=GS seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_2-72                                  DE {NM_198390| intron 1 of 20}
+#=GS seq18495_HNRNPL_3_91_chrX_64189429-64189528_-_3end_49-1                                     DE UTR {NM_152424| exon 2 of 2}
+#=GS seq19051_HNRNPL_5_01_chr12_124357898-124357998_-_intron_94-26                               DE {NM_001077261| intron 23 of 47}
+#=GS seq19269_HNRNPL_5_83_chr15_61865492-61865591_-_3end_62-1                                    DE UTR {NM_018080| exon 80 of 80}
+#=GS seq18772_HNRNPL_4_38_chr1_51432244-51432344_-_intron_45-1                                   DE {NM_001981| intron 12 of 24}
+#=GS seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-24                                       DE {NR_075098| intron 4 of 12}
+
+seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_84-14                                         AUAUAUACAU-GUAU-GCA-UA--UAUGUAUGUAUAUAUGUG---UGUGUAUAUA--UGUAUG------U-A-UA---U---AUA-C-GUGUAUAUA
+#=GR seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_84-14                                 PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_79-9                                           GUGUAUAUAC-GUGU-GUA-UA--UAUGUGCAUGUGUAUAUG---UGUAUGUAUA--UGUGUG------U-G-UA---U---AUG-C-AUAUAUGCA
+#=GR seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_79-9                                   PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-28                                        GUACAUAUAU-GUGU-GUA-UG--UGUGUAUAUGUACAUAUGU-GUAUAUAUGUA--CAUAUG------U-G-UG---U---GUA-C-AUAUAUGUG
+#=GR seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-28                                PP **********.****.***.**..*************998761.15677899999..******......*.*.**...*...***.*.*********
+seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_89-20                                         AUAUAUGUAC-AUAU-GUG-UG--UGUACAUGUGUGUAUGUG---UGUACAUAUG--UA-AUG------U-G-UG---C---AUG-U-GUACAUAUG
+#=GR seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_89-20                                 PP **********.****.***.**..******************...**********..**.***......*.*.**...*...***.*.*********
+seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_113-43                                          AUAUAUGUAU-AUAU-GUG-CG--UAUAUGUAUACAUGUAUG---UAUAUGUGUG--UAUAUG------U-G-UG---U---GUG-U-AUGUAUACA
+#=GR seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_113-43                                  PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_82-11                                         AUGCAUGUAUUGUGC-CUA-UG--UGUAUACGUGUAUAUGUA---CAUAUGUAUG--CAUGUA------U-A-UG---U---GUA-U-AUGCACAAG
+#=GR seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_82-11                                 PP *********6489**.9**.**..******************...**********..******......*.*.**...*...***.9.*********
+seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_78-6                                          AUGUACAUAU-GUAU-GCA-UG--UAUAUGUGUAUAUGCACA---AGUAUGUCUACAUGCAUU------U-A-UG---U---GUA-C-GUGUGUGUG
+#=GR seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_78-6                                  PP **********.****.***.**..***************999...999999988888******......*.*.**...*...***.*.*********
+seq18724_HNRNPL_4_29_chr13_52465984-52466084_+_TTS_60-1                                             GUGUAUAUAU-GUGU-AUA-UG--UGUAUAUAUGUGUAUGUG---UGUAUAUAUA--UGUGUG------C-A-UA---U---AU~~~~~~~~~~~~~
+#=GR seq18724_HNRNPL_4_29_chr13_52465984-52466084_+_TTS_60-1                                     PP **********.****.***.**..******************...**********..******......*.*.**...*...**.............
+seq18618_HNRNPL_4_11_chr3_127574774-127574874_-_TTS_94-21                                           AUAUAUGUAU-GUAU---A-UG--UGGAUAUGUGCAUAUAUC---UACAUGUAUG--UAUAUGUU-GAGC-A-CG---U---GUU-C-AUGUGUGUA
+#=GR seq18618_HNRNPL_4_11_chr3_127574774-127574874_-_TTS_94-21                                   PP **********.****...*.**..******************...**********..*****899.999*.*.**...*...***.*.*********
+seq18349_HNRNPL_3_67_chr8_33452011-33452110_-_intron_64-1                                           CAGUAUAUAC-GUGU-GUA-UA--UAUGCAUGUAUAUAUGU-----GUAUGUAUA--UGUAUA------U-A-UA---U---AUG-U-GUGU~~~~~
+#=GR seq18349_HNRNPL_3_67_chr8_33452011-33452110_-_intron_64-1                                   PP ******77**.****.***.**..**************775.....556777777..777777......7.7.77...7...777.7.7777.....
+seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_90-17                                         GUGCAUGUAU-GUGU-ACA-UGUAUGUGUGUGCGCAUGUGAG---UAUAUUUAUA--UGCAUG------U-AUUG---U---GCC-U-AUGUGUAUA
+#=GR seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_90-17                                 PP **********.****.***.*855778888999999999999...99**99****..******......*.967*...*...***.*.*********
+seq18175_HNRNPL_3_35_chr15_30722776-30722875_+_intron_95-29                                         AUAUGUGCAU-GUUU-GCA-UG--CACAUGUGUGUG--UGAA---UGUAUG--UG--CACAUU------C-G-CA---U---AAC-U-GUGUGUGAC
+#=GR seq18175_HNRNPL_3_35_chr15_30722776-30722875_+_intron_95-29                                 PP **********.****.***.**..*****9999987..789*...*99987..78..99999*......*.*.**...*...***.*.*********
+seq18933_HNRNPL_4_71_chr16_81470978-81471077_+_intron_67-5                                          GUGCAUGUGU-GUAU-GCA-CA--UGUUUGUGCGCACAUGUG---U--GCCUGUG--UGCAUG------U-G-UG---U---AUG-C-ACG------
+#=GR seq18933_HNRNPL_4_71_chr16_81470978-81471077_+_intron_67-5                                  PP **********.****.***.**..**************6655...5..599****..******......*.*.**...*...***.*.***......
+seq18272_HNRNPL_3_51_chr2_239972086-239972185_-_TTS_49-1                                            AUGUGUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUACA---UGUAUACAUA--UA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18272_HNRNPL_3_51_chr2_239972086-239972185_-_TTS_49-1                                    PP **********.****.***.**..******************...**********..**......................................
+seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_25-95                                         AUGCAUGUAG-ACAU-ACU-UG--UGCAUAUACACAUAUACA---UGCAUACAUA--UGUACA------U-A-UA---C---ACG-U-AUACACAUA
+#=GR seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_25-95                                 PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_2-72                                          GUAGACAUAC-UUGU-GCA-UA--UACACAUAUACAUGCAUA---CAUAUGUACA--UAUACA------C-G-UA---U---ACA-C-AUAGGCACA
+#=GR seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_2-72                                  PP **********.****.***.**..*********999999999...9999999999..999999......*.*.**...*...***.*.*********
+seq18495_HNRNPL_3_91_chrX_64189429-64189528_-_3end_49-1                                             AUGUAUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUGUA---UAUAUAUAUA--UA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18495_HNRNPL_3_91_chrX_64189429-64189528_-_3end_49-1                                     PP **********.****.***.**..******99******9999...9999999999..99......................................
+seq19051_HNRNPL_5_01_chr12_124357898-124357998_-_intron_94-26                                       GUGUGUGUGC-GUGC-GCA-CG--UGCGUGCAU--GUGUGUG---UGAGUGCAUG--GAUGUG------U-G-UG---U---GCA-C-CUGUACACA
+#=GR seq19051_HNRNPL_5_01_chr12_124357898-124357998_-_intron_94-26                               PP **********.****.***.**..*********..6666666...7777******..******......*.*.**...*...***.*.*********
+seq19269_HNRNPL_5_83_chr15_61865492-61865591_-_3end_62-1                                            AUGUAUGUAU-AUAU-GUA-UG--UGUAAAUAUGUGUAUGUU---UGCGUAUAUA--UGUGUG------U-A-UA---U---GUG-U~~~~~~~~~~
+#=GR seq19269_HNRNPL_5_83_chr15_61865492-61865591_-_3end_62-1                                    PP ********66.****.***.**..****************99...9866666666..666666......6.6.66...6...666.6..........
+seq18772_HNRNPL_4_38_chr1_51432244-51432344_-_intron_45-1                                           AUGUAUGUAU-GUAU-GUA-UG--UAUGUAUGUAUGUAUGUA---UGUAUGUA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18772_HNRNPL_4_38_chr1_51432244-51432344_-_intron_45-1                                   PP **********.****.***.**..**********99******...*9999999............................................
+seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-24                                               ACGUGUGCAU-AUGU-GCA-CG--UGU--GUGCG-AUAUGCA---UGUACAUGUG--UGCACAGGUGUGU-G-UG---U---ACA-U-GUGCAUGCA
+#=GR seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-24                                       PP **********.****.***.**..985..55555.5666666...6666666665..6666655555559.9.**...*...***.*.*********
+seq18510_HNRNPL_3_94_chr4_128167006-128167143_+_{AC}n_Simple_repeat_Simple_repeat_73-5              AUGUGUGUGU-GUGU-GUA-UA--UGUGUGUGUGUGUG--UA---UAUAUACGUA--CACACG------U-G-UG---U---AUG-U-AUAUAUGUA
+#=GR seq18510_HNRNPL_3_94_chr4_128167006-128167143_+_{AC}n_Simple_repeat_Simple_repeat_73-5      PP **********.****.***.*9..99877777777666..99...9*********..******......*.*.**...*...***.*.*********
+seq18506_HNRNPL_3_93_chr6_129629236-129629335_-_{TATATG}n_Simple_repeat_Simple_repeat_79-9          AUAUAUGUGU-GUGU-GCG-UG--UGUGUGUAUGUAUAUGUG---UGUGUGUAUA--UAUAUG------U-A-UA---U---GUA-C-AUAUAUGUA
+#=GR seq18506_HNRNPL_3_93_chr6_129629236-129629335_-_{TATATG}n_Simple_repeat_Simple_repeat_79-9  PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq19083_HNRNPL_5_11_chr1_174933080-174933206_+_{TACA}n_Simple_repeat_Simple_repeat_77-5            AUGUAUGUAU-GUUU-GUA-UG--UAUGUAUGUAUGUAUGUA---UAAAUGUAUGUAUGUAUG------U-A-UG---U---AUG-C-AUGUAUGUA
+#=GR seq19083_HNRNPL_5_11_chr1_174933080-174933206_+_{TACA}n_Simple_repeat_Simple_repeat_77-5    PP **********.****.***.**..******************...**999999887799****......*.*.**...*...***.*.*********
+seq18835_HNRNPL_4_5_chr3_17455384-17455483_-_{TA}n_Simple_repeat_Simple_repeat_92-22                AUAUACACAC-ACGU-GUG-UG--UAUAUAUGUAUAUAUGUG---UGUAUGUGUG--UGUAUA------U-A-UA---U---AUG-U-GUGUGUAUA
+#=GR seq18835_HNRNPL_4_5_chr3_17455384-17455483_-_{TA}n_Simple_repeat_Simple_repeat_92-22        PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18749_HNRNPL_4_33_chr16_69816736-69816835_+_{CA}n_Simple_repeat_Simple_repeat_64-1               AUAUAUGUGU-GUGU-GUA-UA--UGUGUAUGUGUGUAUGUG---UAUAUGUAUA--CGUGUG------U-A-UA---U---GUA-U-AC~~~~~~~
+#=GR seq18749_HNRNPL_4_33_chr16_69816736-69816835_+_{CA}n_Simple_repeat_Simple_repeat_64-1       PP **********.****.***.**..******************...**********..***999......9.9.99...9...999.9.99.......
+seq18215_HNRNPL_3_4_chr2_106178417-106178516_-_{TA}n_Simple_repeat_Simple_repeat_69-1               AUGUAUGUGU---GU-GUA-UA--UACAUACAAGUGUGUGUA---UAUAUAUAUAAGUAUGUG------U-A-UG---U---AUA----CAUAUACA
+#=GR seq18215_HNRNPL_3_4_chr2_106178417-106178516_-_{TA}n_Simple_repeat_Simple_repeat_69-1       PP *****99766...66.778.88..888888888889999999...999999999977888777......7.7.77...7...765....57899999
+seq18356_HNRNPL_3_67_chr8_33451041-33451141_-_{GT}n_Simple_repeat_Simple_repeat_80-28               GUGUAUGUGU-GUGU-GUG-UG--UGUGUGUGUG-----------------------UACACA------U-A-CA---U---GUA-C-AUACAUACA
+#=GR seq18356_HNRNPL_3_67_chr8_33451041-33451141_-_{GT}n_Simple_repeat_Simple_repeat_80-28       PP ******9999.9999.888.88..8887777775.......................567777......7.7.77...7...888.8.888888888
+seq18163_HNRNPL_3_32_chr7_112896161-112896261_-_{TA}n_Simple_repeat_Simple_repeat_75-5              GUGCGUGCAC-GCGC-GCA-CG--CGCGUGUGUGUGUUUGUA---UGUAUGUGUA--UAUAUA------U-G-UG---U---AUA-U-AUGUAUAUA
+#=GR seq18163_HNRNPL_3_32_chr7_112896161-112896261_-_{TA}n_Simple_repeat_Simple_repeat_75-5      PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18790_HNRNPL_4_43_chr1_160236366-160236466_-_{TA}n_Simple_repeat_Simple_repeat_51-1              AUAUAUGUGU-GUGU-GUA-UG--UGUGUGUGUGUGUAUAUA---UAUAUAUAUC--CUCA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18790_HNRNPL_4_43_chr1_160236366-160236466_-_{TA}n_Simple_repeat_Simple_repeat_51-1      PP **********.****.***.**..999999********9999...9999999999..9999....................................
+seq18398_HNRNPL_3_75_chr21_46192508-46192607_-_MER4-int_LTR_ERV1_94-28                              CUGUAUGUAU-GUGU-GCA-CA--GGUGCCUGUGCAUG--UG---UACAUGUGUG--CAUAGA------C-C-UG---U---AUG----UACAUCUG
+#=GR seq18398_HNRNPL_3_75_chr21_46192508-46192607_-_MER4-int_LTR_ERV1_94-28                      PP **********.****.***.**..*********66555..77...999*******..******......*.*.**...*...976....9*******
+seq18282_HNRNPL_3_53_chr6_161000759-161000858_+_{AT}n_Simple_repeat_Simple_repeat_99-29             GUGUAUAUGU-GCGU-ACA-CA--UGUGUAUGUGUGCAUACA---CAUGUGUGUA--UAUAUG------G-G-UG---U---ACA-C-AUGUGUGUA
+#=GR seq18282_HNRNPL_3_53_chr6_161000759-161000858_+_{AT}n_Simple_repeat_Simple_repeat_99-29     PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18664_HNRNPL_4_2_chr7_43709425-43709525_-_L1ME3A_LINE_L1_90-26                                   GUGUGUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUG---------UGUAUA--CGCAUG------A-A-CA---U---GCA-U-AUAUAUAAA
+#=GR seq18664_HNRNPL_4_2_chr7_43709425-43709525_-_L1ME3A_LINE_L1_90-26                           PP **********.****.*99.99..9999999999999998.........555566..666666......6.6.66...6...666.6.666666666
+seq18164_HNRNPL_3_32_chr12_93721391-93721516_+_L1MC1_LINE_L1_81-11                                  GUAUAUAUAU-AUGU-GU---G--UGUGUUUGUGUAUGUGCA---UACACAUAUAGUUAUAUA------C-A-CU---A---ACG-U-AUAAGUGAA
+#=GR seq18164_HNRNPL_3_32_chr12_93721391-93721516_+_L1MC1_LINE_L1_81-11                          PP **********.****.*9...9..99999999999*******...**********99999999......9.9.99...9...***.*.*********
+seq18594_HNRNPL_4_08_chr6_110756609-110756718_-_{TG}n_Simple_repeat_Simple_repeat_86-16             GUAUGCAUAU-GUGU-GCA-CA--UGUUUGUGUAUAUAUGUA---UGUGUAUAUU--UACGUG------U-G-UG---U---GUG-U-GUAUGUGUA
+#=GR seq18594_HNRNPL_4_08_chr6_110756609-110756718_-_{TG}n_Simple_repeat_Simple_repeat_86-16     PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18062_HNRNPL_3_08_chr5_10752603-10752702_-_{TG}n_Simple_repeat_Simple_repeat_61-1                GUGUGUGUGU-GUGU-GCA-UG--UGCCUGUGCAUAAGUGUG---UGCACAUGUG--UGCAUA------C-G-UA---U---GUG~~~~~~~~~~~~
+#=GR seq18062_HNRNPL_3_08_chr5_10752603-10752702_-_{TG}n_Simple_repeat_Simple_repeat_61-1        PP **********.****.***.**..******************...**********..******......*.*.**...*...**9............
+seq18393_HNRNPL_3_74_chr2_236079531-236079631_+_{ATATAC}n_Simple_repeat_Simple_repeat_84-14         AUAUAUAUAU-GUAU-GUA-UG--UAUAUGUAUAUGUGUGUG---UGUAUGUAUG--UGUGUG------U-G-UG---U---GUG-U-AUAUAUAUA
+#=GR seq18393_HNRNPL_3_74_chr2_236079531-236079631_+_{ATATAC}n_Simple_repeat_Simple_repeat_84-14 PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq19296_HNRNPL_6_0_chr16_12481472-12481571_+_{AC}n_Simple_repeat_Simple_repeat_77-11               GUGUGUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUGUC---UAUAUGUAUA--UGUACA------U-A-UG---U---GUA-U-AUAUA----
+#=GR seq19296_HNRNPL_6_0_chr16_12481472-12481571_+_{AC}n_Simple_repeat_Simple_repeat_77-11       PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.***99....
+seq18471_HNRNPL_3_86_chr4_18010388-18010488_-_{TGTA}n_Simple_repeat_Simple_repeat_95-25             GUGUCUGUGU-GUGU-GUG-UG--UAUAUAUAUAUGUAUGUA---UGUAUAUAUG--UAUGUA------U-G-UG---U---GUA-U-AUAUAUAUA
+#=GR seq18471_HNRNPL_3_86_chr4_18010388-18010488_-_{TGTA}n_Simple_repeat_Simple_repeat_95-25     PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq19092_HNRNPL_5_14_chr4_39765868-39765967_+_{ATAC}n_Simple_repeat_Simple_repeat_98-31             GUAUGUGUAU-GUGU---A-UG--UGUGUGUGUGUAUGUAUG---UAUGUAUGUA--UGUAUG------U-A-UG---U---AUA-U-AUAUAUCC-
+#=GR seq19092_HNRNPL_5_14_chr4_39765868-39765967_+_{ATAC}n_Simple_repeat_Simple_repeat_98-31     PP *987777777.6666...8.88..887777777777777777...7777888889..99999*......*.*.**...*...***.*.********.
+seq18493_HNRNPL_3_91_chr19_52620197-52620296_-_{GT}n_Simple_repeat_Simple_repeat_89-19              AUAUACGUAU-GUGU-GUA-UG--UGUAUAUGUAUAUAUGUG---UGUGUAUAUC--UGUGUG------U-G-UA---U---AUC-U-CUGUGUGUG
+#=GR seq18493_HNRNPL_3_91_chr19_52620197-52620296_-_{GT}n_Simple_repeat_Simple_repeat_89-19      PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.9*******9
+seq18481_HNRNPL_3_88_chr8_99883369-99883468_-_{TG}n_Simple_repeat_Simple_repeat_44-1                AUAUAUGUAU-GUGU-GUG-UG--UGUGUGUGUGUAUAUAUA---UAUAUAU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18481_HNRNPL_3_88_chr8_99883369-99883468_-_{TG}n_Simple_repeat_Simple_repeat_44-1        PP **********.****.*99.99..999999999886697666...6666666.............................................
+seq19040_HNRNPL_4_98_chr1_86985491-86985591_+_{AC}n_Simple_repeat_Simple_repeat_64-1                GUAUAUAUAU-GUGU-GUA-UA--UAUAUGUAUAUAUAUGUG---UAUAUAUAUG--UGUAUA------U-A-UG---U---GUA-U-AU~~~~~~~
+#=GR seq19040_HNRNPL_4_98_chr1_86985491-86985591_+_{AC}n_Simple_repeat_Simple_repeat_64-1        PP ******99**.****.***.**..******************...**********..******......*.*.**...*...999.9.99.......
+seq18865_HNRNPL_4_56_chr1_224449974-224450074_+_{AC}n_Simple_repeat_Simple_repeat_71-2              AUACAUAUAU-GUAU-GUG-UG--UGCGUGUGUGUGUGUGUG---UGUGCGUGUA--UA-AUG------U-G-UG---U---AUG-U-GUAUAUAUA
+#=GR seq18865_HNRNPL_4_56_chr1_224449974-224450074_+_{AC}n_Simple_repeat_Simple_repeat_71-2      PP **********.****.***.**..****************99...9999999999..98.99*......*.*.**...*...***.*.*********
+seq18134_HNRNPL_3_26_chr3_25733465-25733565_-_{GT}n_Simple_repeat_Simple_repeat_99-28               GUGUGUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUGUG---UGUGUGUGUG--UGUAUG------U-A-CA---U---ACA-UAAUACAUAAA
+#=GR seq18134_HNRNPL_3_26_chr3_25733465-25733565_-_{GT}n_Simple_repeat_Simple_repeat_99-28       PP **********.****.***.**..******************...**********..******......*.*.**...*...**9.736********
+seq19170_HNRNPL_5_41_chr7_112463816-112463915_+_{AC}n_Simple_repeat_Simple_repeat_59-1              GUGUGUGUGU-GUGU-GUG-UG--UGUAUAUAAAUGUGUAUA---UAUAUGUAUA--UGUAUA------U-A-CA---U---G~~~~~~~~~~~~~~
+#=GR seq19170_HNRNPL_5_41_chr7_112463816-112463915_+_{AC}n_Simple_repeat_Simple_repeat_59-1      PP **********.****.***.**..******************...**********..******......*.*.**...*...*..............
+seq19107_HNRNPL_5_18_chr18_70176141-70176240_-_{ATGTAT}n_Simple_repeat_Simple_repeat_80-10          AUACAUGUAU-AUGU-AUA-UG--UAUACGUAGAUGUAGAUG---UAGAUGUAUA--UGUAUA------U-G-UA---U---AUG-U-AUAUGUAUA
+#=GR seq19107_HNRNPL_5_18_chr18_70176141-70176240_-_{ATGTAT}n_Simple_repeat_Simple_repeat_80-10  PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18795_HNRNPL_4_43_chrX_2639439-2639539_+_{ATACAC}n_Simple_repeat_Simple_repeat_85-15             GUGCAUGUAU-GU---GUU-UA--UCUGUGUAUACAUGUGCA---UGUAUGUAUC--UGUACG------G-A-UG---U--AACUGU-GUAUAUGCA
+#=GR seq18795_HNRNPL_4_43_chrX_2639439-2639539_+_{ATACAC}n_Simple_repeat_Simple_repeat_85-15     PP *********8.77...668.9*..******************...**********..******......*.*.**...7..456448.9********
+seq18052_HNRNPL_3_04_chr3_38227489-38227589_+_L1MEd_LINE_L1_99-30                                   UUGUGUGUGU-GUGU-GUG-UG--UGUGUGUGUGUGUGUGUG---UGUGUGGAUG--UGCAUA------C-A-CA---C---AAA-C-AUACU-GAA
+#=GR seq18052_HNRNPL_3_04_chr3_38227489-38227589_+_L1MEd_LINE_L1_99-30                           PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.****5.556
+seq18962_HNRNPL_4_78_chr17_80742832-80742932_+_{ACACAC}n_Simple_repeat_Simple_repeat_73-3           CUGUGUGUAU-GUGU-GCA-UG--UGUGUAUAUGUCCAUGUU---UCUGUGUGCA--CAUGUA------U-A-UG---U---GUA-U-GUUUAUGUA
+#=GR seq18962_HNRNPL_4_78_chr17_80742832-80742932_+_{ACACAC}n_Simple_repeat_Simple_repeat_73-3   PP **********.****.***.**..******************...*999******..******......*.*.**...*...***.*.*********
+seq19008_HNRNPL_4_9_chr1_92309527-92309627_+_{ACACAT}n_Simple_repeat_Simple_repeat_73-4             GUGUAUGUGU-AUGU-GUA-UG--UAUAUGUAUAUGUGUAUG---UGUAUGUGUA--UGUGUA------U-G-UG---U---AUG-U-GUGUAGCC-
+#=GR seq19008_HNRNPL_4_9_chr1_92309527-92309627_+_{ACACAT}n_Simple_repeat_Simple_repeat_73-4     PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.********.
+seq19212_HNRNPL_5_54_chr21_45495925-45496025_+_{CA}n_Simple_repeat_Simple_repeat_84-18              GUGCA--CAU-GUGU-GCA-UA--UAUGUGUAUUGGUGUGUA---UGCAUGUGU----AUAUG------U-A-UG---U---GUG-C-AUGAGUAUA
+#=GR seq19212_HNRNPL_5_54_chr21_45495925-45496025_+_{CA}n_Simple_repeat_Simple_repeat_84-18      PP ***99..8**.****.***.**..*********99*999999...998888887....*****......*.*.**...*...***.*.*********
+seq18576_HNRNPL_4_05_chr22_44732768-44732868_+_{CA}n_Simple_repeat_Simple_repeat_83-6               GUGUGUGCAC-GUGU-GUAGUA--UGUGCGUGCACACGUGUAGUGUGUAUGCGUG--UGCACA------U-G-UAGUAU---GUG-C-GUGCACACA
+#=GR seq18576_HNRNPL_4_05_chr22_44732768-44732868_+_{CA}n_Simple_repeat_Simple_repeat_83-6       PP **********.****.******..****************755448999******..******......*.*.*99777...889.*.*********
+seq18715_HNRNPL_4_28_chr1_230275272-230275372_+_{TA}n_Simple_repeat_Simple_repeat_100-27            AUAGAUGUAU-AUGUGGCA-UG--UAUAUAUAUGUAUACAUA---UGU-GGUGUG--UAUAUA------U-A-UG---UGGCGUU-U-AUAUAUGUA
+#=GR seq18715_HNRNPL_4_28_chr1_230275272-230275372_+_{TA}n_Simple_repeat_Simple_repeat_100-27    PP **********.********.**..**************9999...998.488888..888888......9.9.99...998999*.*.*********
+seq18990_HNRNPL_4_87_chr2_95840825-95840925_-_Tigger1_DNA_TcMar-Tigger_55-1                         GUGUGUGUAU-ACGU-GUA-UG--UGUGUGUGUGUAUG--UA---UAUAUAUAUG--UGUAUA------U-A-UA~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq18990_HNRNPL_4_87_chr2_95840825-95840925_-_Tigger1_DNA_TcMar-Tigger_55-1                 PP **********.***9.888.66..99766666655555..66...6666666666..666666......6.5.55......................
+seq18132_HNRNPL_3_26_chrX_102850184-102850284_+_{AC}n_Simple_repeat_Simple_repeat_69-2              CUGUGUGUUU-GUGU-GUG-UG--UGUGUACAUAUAUG--UG---UGUGUUUGUG--UGUGUA------U-A-UA---C---AUA-C-AAGCAUAU-
+#=GR seq18132_HNRNPL_3_26_chrX_102850184-102850284_+_{AC}n_Simple_repeat_Simple_repeat_69-2      PP **********.****.**9.99..99999999999988..66...6666777788..999999......*.*.**...*...***.*.********.
+seq18620_HNRNPL_4_12_chr2_97496748-97496848_-_Tigger1_DNA_TcMar-Tigger_72-2                         GUGUGUGUGU-UUGU-GUG-UG--UGUAUACGUGUAUGUGUG---UGUAUGUAUA--UAUGUG------U-G-UG---U---AUA-U-AUAUAUAUA
+#=GR seq18620_HNRNPL_4_12_chr2_97496748-97496848_-_Tigger1_DNA_TcMar-Tigger_72-2                 PP **********.****.***.**..******************...**********..******......*.*.**...*...***.*.*********
+seq18593_HNRNPL_4_08_chr9_69740169-69740269_-_{ATGT}n_Simple_repeat_Simple_repeat_89-18             GUAUACAUAU-AUGU-AUA-UA--GGUGUGUGUGUGUAUGUA---UGUAUGUAGG--UAUAUA------CAC-UA---U---GCU-A-GUGAGAUCA
+#=GR seq18593_HNRNPL_4_08_chr9_69740169-69740269_-_{ATGT}n_Simple_repeat_Simple_repeat_89-18     PP **********.****.***.**..******************...********66..555555......548.9*...*...***.*.*********
+#=GC SS_cons                                                                                        :::::<<<<<.<-<<.--<.<<..<<---<<<<<<<<<<<__...____>>>>>>..>>>>>-......>.>.>>...>...>>-.>.>>>>>::::
+#=GC RF                                                                                             gUgUAUGuAU.GUGU.GCA.ug..ugCAUgUguguaUauguA...UAUAcauAua..cacAca......c.a.ca...U...ACu.C.AUaCAuacA
+//

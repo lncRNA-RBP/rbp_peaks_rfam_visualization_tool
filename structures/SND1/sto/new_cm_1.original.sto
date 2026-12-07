@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq38161_SND1_3_29_chr17_19062064-19062163_+_TTS_1-64 DE {NR_003271}
+
+seq38161_SND1_3_29_chr17_19062064-19062163_+_TTS_1-64         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CCAUUGAUGAUCGUUCUUCUCUCCGUAU-U-GGG-GAGUGAGAGGG
+#=GR seq38161_SND1_3_29_chr17_19062064-19062163_+_TTS_1-64 PP ..........................................................................................................................................................**************75555555552555.3.555.55554445***
+#=GC SS_cons                                                  <<<<<<<<<<<---<<<<<____>>>>>->>>>>>->>>>>,,,,,,,<<<<<______>>>>>----------(((((--------------((((((((((((,,<<<-------<<<<--<<<<-<<<<<______>>>>>-->>>>-->>>>--------->>>.<<<<<<<<<.______>>>>>>>->>,.)))
+#=GC RF                                                       aaGaccauACUUuAcAGGaUCAUuUCUgUAGUaugUguCuugAgaAaUuucccaaaagUgggaaggcacccaaAaCCaCGAUGAuGAGauguagcGuucucucCuGAgCGUGAAGcuggccaucggcaguugcUUuuuugcaacuugccguuggccaUUGAUGAUCGc.uccucuccc.UuuuuagggagagugaG.gGg
+
+seq38161_SND1_3_29_chr17_19062064-19062163_+_TTS_1-64         AGAGAACGCGGUCUGAGUGGU
+#=GR seq38161_SND1_3_29_chr17_19062064-19062163_+_TTS_1-64 PP *********************
+#=GC SS_cons                                                  )))))))))-------)))))
+#=GC RF                                                       agagaaCgcauUCUGAGuGGu
+//

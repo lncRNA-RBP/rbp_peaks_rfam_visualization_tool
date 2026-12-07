@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_15-96  DE {NR_029476}
+#=GS SEQ11451_DROSHA_6_12_chr9_94175916-94176015_+_promoter-TSS_40-99  DE {NR_029476}
+#=GS SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_95-16  DE {NR_029476}
+#=GS SEQ11436_DROSHA_6_02_chr9_94175890-94175990_+_promoter-TSS_66-100 DE {NR_029476}
+
+SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_15-96          GUGGGAUGAGGUAGUAGGUUGUAUAGUUUUAGGGU----CACACCCACCACUGGG------------------AGAUAACUAUACAAUCUACUGUCUUUCCUAA
+#=GR SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_15-96  PP ***********************************....8889999655567788..................99*****************************
+SEQ11451_DROSHA_6_12_chr9_94175916-94176015_+_promoter-TSS_40-99          GUGGGAUGAGGUAGUAGGUUGUAUAGUUUUAGGGU----CACACCCACCACUGGG------------------AGAUAACUA~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ11451_DROSHA_6_12_chr9_94175916-94176015_+_promoter-TSS_40-99  PP ***********************************....8889999655567788..................99*******......................
+SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_95-16          UAGGAA--AGACAGUAGAUUGUAUAGUUAUCUCCC--------------------AGUGGUGGGUGUGACCCU--AAAACUAUACAACCUACUACCUCAUCCCA
+#=GR SEQ11479_DROSHA_6_45_chr9_94175941-94176041_+_promoter-TSS_95-16  PP ****96..9*******************8875444....................444444444444555544..568**************************
+SEQ11436_DROSHA_6_02_chr9_94175890-94175990_+_promoter-TSS_66-100         GUGGGAUGAGGUAGUAGGUUGUAUAGUUUUAGGGU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ11436_DROSHA_6_02_chr9_94175890-94175990_+_promoter-TSS_66-100 PP ***********************************.....................................................................
+#=GC SS_cons                                                              ((((((-((((((((((((((((((((,,,,<<<<_______>>>>..,<<____~~~~~~~~~~~~~~~~~~>>,,,))))))))))))))))))))))))))
+#=GC RF                                                                   ccaGGcUGAGguAGuAgguUGuAuaGUUuuagggcugauuuugccc..acuuaGG~~~~~~~~~~~~~~~~~~agaUAACuaUaCAaccUaCUacCUUgCCugg
+//

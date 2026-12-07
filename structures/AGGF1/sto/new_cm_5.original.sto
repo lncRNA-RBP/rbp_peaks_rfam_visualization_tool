@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_90-7    DE (NM_032664| intron 3 of 4)
+#=GS SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_84-7  DE (NM_198390| intron 1 of 20)
+#=GS SEQ967_AGGF1_5_71_chrX_285139-285238_+_intron_92-7       DE (NR_163416| intron 2 of 7)
+#=GS SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_131-64 DE (NM_032664| intron 3 of 4)
+#=GS SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-5        DE (NR_163416| intron 2 of 7)
+
+SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_90-7            GUGUAUGUAUGUAUAUACAUGUGUA--CAUGUAUACAUGUGUGUAUAUACGUGUGUAUAUAUGUGCAUGUGUAUAUGUGUAUGUAU
+#=GR SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_90-7    PP *************************..8899*******************************************************
+SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_84-7          GUGCAUGUCUGCAUACAUGUGUAUG---U---GUACAUAUGCAUGUA--CAAAUGUAUGUGCAUGUACAUGUAUGUGUGUAUGCAU
+#=GR SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_84-7  PP **********************999...4...888999999887766..5555555556679999*********************
+SEQ967_AGGF1_5_71_chrX_285139-285238_+_intron_92-7               AUGUAUACAUGUGCCUGCAUGUGUGUACACCUGUGUGUGUGCAUGUAUAUGCAUCCAUGUGCAUAUGUGUGGGGAUGUGCAUGUGU
+#=GR SEQ967_AGGF1_5_71_chrX_285139-285238_+_intron_92-7       PP *************************6666789******************************************************
+SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_131-64         GUAUAUGUGUGUACAUAUGU------------AUAUGCAUAUGCAUAUGUAUGCAUAAAUG------UGUAUGUAUGUGUAUAUAU
+#=GR SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_131-64 PP ****************9984............67779999999999999999998777776......99*****************
+SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-5                GUGUAUAUAUGUGUGCAUAG------------GUGCAAAUAUAUAUAUACAUGUGUGCAUG--------UGUGUACAUGUGUACAC
+#=GR SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-5        PP ****************9544............44444444456777777777777777777........9999999999*******
+#=GC SS_cons                                                     <<<<<<<<<<<<<<<<<<<<<<<<<...----<<<-<<<<<________>>>>>->>>--->>>>>>>>>>>>>>>>>>>>>>>>>
+#=GC RF                                                          auaCauaCauguaCaCaCaCauguC...AUCCaCaCaCauaCAUAUAUAuauGuUuGuAUGGauauGuGuGuGuauguGuguGuau
+//

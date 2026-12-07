@@ -1,0 +1,19 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_20-100 DE {NR_029690}
+#=GS SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_1-73   DE {NR_029690}
+#=GS SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_100-19 DE {NR_029690}
+#=GS SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_72-1   DE {NR_029690}
+
+SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_20-100         GGCUGGACAGCGGGCAACGGAAUCCCAAAAGCAGCUGUUGUCUCCAGAGCAUUCCAGCUGCGCUUGG-AUUUCGUCCCCUGC~~~~~~~~~~
+#=GR SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_20-100 PP *******************************************************************.**************..........
+SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_1-73           ~~~~~~~~~~~~~~~~~~GGAAUCCCAAAAGCAGCUGUUGUCUCCAGAGCAUUCCAGCUGCGCUUGG-AUUUCGUCCCCUGCUCUCCUGCCU
+#=GR SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_1-73   PP ..................*************************************************.************************
+SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_100-19         ~~~~~~~~~GCAGGGGACGAAAUCC-AAGCGCAGCUGGAAUGCUCUGGAGACAACAGCUGCUUUUGGGAUUCCGUUGCCCGCUGUCCAGCCG
+#=GR SEQ10921_DGCR8_7_96_chr3_49020627-49020727_-_promoter-TSS_100-19 PP .........***************9.***************************************988************************
+SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_72-1           GGCAGGAGAGCAGGGGACGAAAUCC-AAGCGCAGCUGGAAUGCUCUGGAGACAACAGCUGCUUUUGGGAUUCC~~~~~~~~~~~~~~~~~~~
+#=GR SEQ10945_DGCR8_8_63_chr3_49020590-49020690_-_promoter-TSS_72-1   PP ************************9.***************************************988*****...................
+#=GC SS_cons                                                             ::::::::<<<<<---<<<<<<<<<-<<--<<<<<<<_________________>>>>>>>-->>>>.>>>>>>>--->>>>>:::::::::
+#=GC RF                                                                  GGCuGgAcaGCgGGcAACGgaauCCCAAAAGCAGCUGUUgUcucCaGAgcAuUcCAGCUGCacUUGG.auucCGUUcCCcGCucUccuGCCu
+//

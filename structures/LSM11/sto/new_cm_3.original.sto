@@ -1,0 +1,52 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ25990_LSM11_11_73_chr12_6943802-6943901_+_promoter-TSS_14-76              DE (NR_023317)
+#=GS SEQ25982_LSM11_5_72_chr3_196072769-196072868_-_intron_50-1                   DE (NM_001313966| intron 2 of 16)
+#=GS SEQ25980_LSM11_5_63_chr1_112634675-112634775_+_intron_100-44                 DE (NM_006135| intron 1 of 9)
+#=GS SEQ25979_LSM11_5_58_chr17_5443031-5443130_-_3__74-13                         DE UTR (NM_020162| exon 12 of 12)
+#=GS SEQ25978_LSM11_5_55_chr15_30988446-30988546_-_intron_75-46                   DE (NM_017762| intron 2 of 15).2
+
+SEQ25990_LSM11_11_73_chr12_6943802-6943901_+_promoter-TSS_14-76                      CAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGUA---GGCUUUCUGGCUUUUU----------------------ACC-GGAAA---GCCCCU
+#=GR SEQ25990_LSM11_11_73_chr12_6943802-6943901_+_promoter-TSS_14-76              PP *****.*****.***********************...***********99999......................***.*****...******
+SEQ25982_LSM11_5_72_chr3_196072769-196072868_-_intron_50-1                           AAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCA---UGCUUUCUAGU-UUUU----------------------GC~~~~~~~~~~~~~~~~
+#=GR SEQ25982_LSM11_5_72_chr3_196072769-196072868_-_intron_50-1                   PP *****.*****.***********************...********999.9999......................99................
+SEQ25980_LSM11_5_63_chr1_112634675-112634775_+_intron_100-44                         ~~~~~~~~~CA-GCUCUUUUAGAAUUUGUGUAGCA---GGUUUUCUGGU-UUUC----------------------ACC-AGAAACCAACCUAC
+#=GR SEQ25980_LSM11_5_63_chr1_112634675-112634775_+_intron_100-44                 PP .........**.***********************...***********.****......................***.**************
+SEQ25979_LSM11_5_58_chr17_5443031-5443130_-_3__74-13                                 UACAG-CUCUA-GCUCUUUUAGAAUUUGUCCAGCA---GGUCUUCUAGA-CUUC----------------------ACU-G-AAC--UGCCCCC
+#=GR SEQ25979_LSM11_5_58_chr17_5443031-5443130_-_3__74-13                         PP *****.*****.***********************...***99998776.7777......................677.5.555..6******
+SEQ25978_LSM11_5_55_chr15_30988446-30988546_-_intron_75-46                           UAGUG-UUACA-GCUCUUUUAGAAUUUCUCUA--------------------------------------------------------------
+#=GR SEQ25978_LSM11_5_55_chr15_30988446-30988546_-_intron_75-46                   PP *****.*****.******************97..............................................................
+SEQ25884_LSM11_3_55_chr6_149516950-149517050_-_U7_snRNA_snRNA_95-34                  UAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGUA---GGCUUUCCGGU-UUUU----------------------GCA-GGAAA---GCCCCC
+#=GR SEQ25884_LSM11_3_55_chr6_149516950-149517050_-_U7_snRNA_snRNA_95-34          PP *****.*****.***********************...********899.****......................998.*****...******
+SEQ25929_LSM11_4_24_chr7_148821008-148821107_-_U7_snRNA_snRNA_96-35                  GACAG-UUACA-GCUCUUUUAGAAUUUGUCUAGCA---GGCUUUCUGGU-UUUU----------------------AUC-AGAAA---GCCUCC
+#=GR SEQ25929_LSM11_4_24_chr7_148821008-148821107_-_U7_snRNA_snRNA_96-35          PP *****.*****.***********************...***********.****......................***.*****...******
+SEQ25984_LSM11_5_78_chr3_196072803-196072903_-_U7_snRNA_snRNA_85-24                  AAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCA---UGCUUUCUAGU-UUUU----------------------GCC-AGAAA---GCCCAU
+#=GR SEQ25984_LSM11_5_78_chr3_196072803-196072903_-_U7_snRNA_snRNA_85-24          PP *****.*****.***********************...********9*9.****......................9*9.*****...******
+SEQ25948_LSM11_4_57_chr3_170160926-170161025_-_U7_snRNA_snRNA_91-30                  UAGUG-UUACA-GUUCUUUUAGAAUUUAUCUAGCA---GGCUUUCUG-CUUUUU----------------------GC-UGGGAA---GCCCAU
+#=GR SEQ25948_LSM11_4_57_chr3_170160926-170161025_-_U7_snRNA_snRNA_91-30          PP *****.*****.***********************...********5.579998......................66.8*****...******
+SEQ25937_LSM11_4_39_chr17_8511114-8511213_-_U7_snRNA_snRNA_89-26                     AAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCA---GGAUUUCUGGU-UUCU----------------------GGU-GGAAAG-CUCCCAU
+#=GR SEQ25937_LSM11_4_39_chr17_8511114-8511213_-_U7_snRNA_snRNA_89-26             PP *****.*****.***********************...********988.8888......................888.******.*******
+SEQ25972_LSM11_5_08_chr8_106729793-106729893_+_U7_snRNA_snRNA_63-2                   CAGUG-UUACA-GCUCUCUUAGAAUUUAUCUAGCA---GGUUUUCUGGU-CUUC----------------------ACU-GGAAG---ACCACU
+#=GR SEQ25972_LSM11_5_08_chr8_106729793-106729893_+_U7_snRNA_snRNA_63-2           PP *****.*****.***********************...***********.***9......................***.*****...******
+SEQ25936_LSM11_4_38_chr1_21741115-21741215_-_U7_snRNA_snRNA_76-21                    AAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCA---GGUUUUCC----UACU--------------------------AGAAA---ACCAGA
+#=GR SEQ25936_LSM11_4_38_chr1_21741115-21741215_-_U7_snRNA_snRNA_76-21            PP *****.*****.***********************...******98....8888..........................89***...******
+SEQ25910_LSM11_3_99_chr3_17664934-17665034_-_U7_snRNA_snRNA_73-10                    CAAAGGUUACAGGCUCUUUUAGAAUUUGUCUACCA---GGCUUUCUGGU-UUUU----------------------ACC-GGAAA---GCCCCG
+#=GR SEQ25910_LSM11_3_99_chr3_17664934-17665034_-_U7_snRNA_snRNA_73-10            PP ******9999946**********************...***********.****......................***.*****...******
+SEQ25987_LSM11_7_12_chr7_23450648-23450748_-_Charlie1a_DNA_hAT-Charlie_91-27         UGGUG-UUACA-GCUCUUUUAGAAUUUGUCCAGCAGGUGGUUUUCCGGU-CUUU----------------------ACC-AGUAA---GCCCCC
+#=GR SEQ25987_LSM11_7_12_chr7_23450648-23450748_-_Charlie1a_DNA_hAT-Charlie_91-27 PP *****.*****.***********************999***********.****......................***.*****...******
+SEQ25960_LSM11_4_66_chr12_51010964-51011087_-_U7_snRNA_snRNA_89-28                   AAGUG-UUACA-GCUCUUUUAGAAUGUGUCUAGCA---GGCUUUCUGGC-UUUC----------------------ACU-GUGAA---ACCCUU
+#=GR SEQ25960_LSM11_4_66_chr12_51010964-51011087_-_U7_snRNA_snRNA_89-28           PP *****.*****.***********************...**********9.9999......................9**.*****...******
+SEQ25963_LSM11_4_73_chr16_14204353-14204453_+_U7_snRNA_snRNA_70-27                   AAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCG---GG--------------UU------------------UU-------------CCAUA
+#=GR SEQ25963_LSM11_4_73_chr16_14204353-14204453_+_U7_snRNA_snRNA_70-27           PP *****.*****.**********************9...98..............67..................76.............9999*
+SEQ25957_LSM11_4_65_chr3_4564825-4564925_+_U7_snRNA_snRNA_74-29                      GAGUG-UUACA-GCUCUUUUAGAAUUUGUCUAGCGC-UGG--------------AA------------------AA-------------CCCCU
+#=GR SEQ25957_LSM11_4_65_chr3_4564825-4564925_+_U7_snRNA_snRNA_74-29              PP *****.*****.********************9875.465..............99..................99.............56788
+SEQ25989_LSM11_7_88_chr4_183169335-183169434_+_U7_snRNA_snRNA_82-13                  CCGUG-UUACA-GCUCUUUUAGAAUUCAUCUAGCA---GGUUUU----------CCAGUCUUCGAUAAAUGUGUAA------AAA---ACACAU
+#=GR SEQ25989_LSM11_7_88_chr4_183169335-183169434_+_U7_snRNA_snRNA_82-13          PP *****.*****.***********************...*****9..........6778899999999999988776......677...******
+SEQ25940_LSM11_4_42_chr3_94098486-94098586_+_U7_snRNA_snRNA_80-22                    AAGUA-UUGCA-GCUCUUUUAGAAUUCGUCUAGCA---A--AUCCUGGU-UUUC----------------------ACU-GGAA----AAUCCC
+#=GR SEQ25940_LSM11_4_42_chr3_94098486-94098586_+_U7_snRNA_snRNA_80-22            PP ****9.*****.***********************...5..36677888.8888......................888.8886....557***
+SEQ25944_LSM11_4_51_chr3_129568015-129568114_-_U7_snRNA_snRNA_61-25                  UAGUG-UUACA-GCUCUGUUAGAAUUUGUCUAGC--------------------CC-----------------CGU------------------
+#=GR SEQ25944_LSM11_4_51_chr3_129568015-129568114_-_U7_snRNA_snRNA_61-25          PP *****.*****.********************98....................5*.................876..................
+#=GC SS_cons                                                                         :::::.:::::.:::::::::::::::::::::::...<<<<<<<<<<<_____~~~~~~~~~~~~~~~~~~~~~~>>>.>>>>>...>>>:::
+#=GC RF                                                                              aAGUG.UUAcA.GCUCUUUuAGAAUUUGUCUAGcA...GGuuUcccgguuuuuu~~~~~~~~~~~~~~~~~~~~~~acc.gggAa...gCCCaa
+//

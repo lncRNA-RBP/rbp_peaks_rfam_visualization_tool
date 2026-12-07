@@ -3,11 +3,10 @@ import { text } from "../format";
 
 interface Props {
   rbp: RbpCardData;
-  hitCount: number;
   familyCount: number;
 }
 
-export default function RbpCard({ rbp, hitCount, familyCount }: Props) {
+export default function RbpCard({ rbp, familyCount }: Props) {
   return (
     <div className="rbp-card">
       <div className="rbp-card__eyebrow">RNA-binding protein</div>
@@ -34,11 +33,21 @@ export default function RbpCard({ rbp, hitCount, familyCount }: Props) {
             </span>
           </div>
         )}
+        {rbp.rbp_domain && (
+          <div className="rbp-card__meta-row">
+            <span className="rbp-card__meta-label">Domain</span>
+            <span className="rbp-card__species">{rbp.rbp_domain}</span>
+          </div>
+        )}
       </div>
       <dl className="rbp-card__stats">
         <div>
-          <dt>Peaks</dt>
-          <dd>{hitCount}</dd>
+          <dt>eCLIP peaks</dt>
+          <dd>{rbp.peak_count ?? text(null)}</dd>
+        </div>
+        <div>
+          <dt>Rfam hits</dt>
+          <dd>{rbp.hit_count ?? text(null)}</dd>
         </div>
         <div>
           <dt>Rfam families</dt>

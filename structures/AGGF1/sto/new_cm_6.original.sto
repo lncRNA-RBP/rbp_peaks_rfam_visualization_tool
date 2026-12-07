@@ -1,0 +1,72 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ232_AGGF1_3_77_chr16_81471483-81471582_+_intron_91-1                                 DE (NM_198390| intron 1 of 20)
+#=GS SEQ344_AGGF1_4_06_chr12_49582734-49582834_+_TTS_75-7                                    DE (NR_027450)
+#=GS SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_76-8                                 DE (NM_198390| intron 1 of 20)
+#=GS SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_133-65                                DE (NM_032664| intron 3 of 4)
+#=GS SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_89-26                                  DE (NM_032664| intron 3 of 4)
+#=GS SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-6                                       DE (NR_163416| intron 2 of 7)
+#=GS SEQ268_AGGF1_3_86_chr17_76416128-76416227_-_intron_66-2                                 DE (NM_022066| intron 1 of 17)
+#=GS SEQ372_AGGF1_4_13_chr8_33452006-33452105_-_intron_59-1                                  DE (NM_032664| intron 3 of 4)
+#=GS SEQ167_AGGF1_3_59_chrX_285556-285655_+_intron_92-24                                     DE (NR_163416| intron 2 of 7)
+#=GS SEQ419_AGGF1_4_24_chrX_285107-285207_+_intron_98-28                                     DE (NR_163416| intron 2 of 7)
+#=GS SEQ30_AGGF1_3_15_chr15_61865557-61865664_-_3__96-31                                     DE UTR (NM_018080| exon 80 of 80)
+#=GS SEQ759_AGGF1_5_08_chr3_195112364-195112464_-_intron_2-70                                DE (NM_001308069| intron 3 of 3)
+#=GS SEQ170_AGGF1_3_6_chr16_81471174-81471274_+_intron_73-1                                  DE (NM_198390| intron 1 of 20)
+#=GS SEQ364_AGGF1_4_11_chr12_124358276-124358375_-_intron_93-25                              DE (NM_001077261| intron 23 of 47)
+#=GS SEQ705_AGGF1_4_95_chr19_38112074-38112174_+_intron_100-28                               DE (NM_015073| intron 8 of 21)
+#=GS SEQ1027_AGGF1_5_92_chrX_285363-285463_+_intron_98-24                                    DE (NR_163416| intron 2 of 7)
+#=GS SEQ318_AGGF1_4_01_chr19_38112220-38112332_+_intron_109-51                               DE (NM_015073| intron 8 of 21)
+
+SEQ232_AGGF1_3_77_chr16_81471483-81471582_+_intron_91-1                                         GUGUAUGCAUG--UGUGUGUGCACAUG--U--GUGUAUGUGUA----CACUGGUAUGUGUAUUACAUGUCUGCACAUG--UGUAUAUGUAUGCCUAUGUAUCU-
+#=GR SEQ232_AGGF1_3_77_chr16_81471483-81471582_+_intron_91-1                                 PP ***********..**************..*..*********98....568****************************..***********************.
+SEQ344_AGGF1_4_06_chr12_49582734-49582834_+_TTS_75-7                                            AUGUAUGUAUG--UGCACAUGUGUGUA--U--AUGUGUAUGUGUG---------------------------UGUAUA--AAUGUGUAUGUGUGUAUACAUGUA
+#=GR SEQ344_AGGF1_4_06_chr12_49582734-49582834_+_TTS_75-7                                    PP ***********..**************..*..**99999887665...........................899999..999999******************
+SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_76-8                                         CUGCAUACAUG--UGUAUGUGUACAUA--U--GCAUGUACAAAUGUA-------------------------UGUGCA--UGUA--CAUGUAUGUGUGUAUGCA
+#=GR SEQ133_AGGF1_3_48_chr16_81471397-81471497_+_intron_76-8                                 PP ***********..99988888888899..9..999999999998888.........................888888..8888..889999999*********
+SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_133-65                                        AUGUAUAUGUG--UGUACAUAUGUAUA--U--GCAUAUGCAUAUGUA-------------------------UGCAUAAAUGUGUAUGUAUGUGUAUAUA----
+#=GR SEQ109_AGGF1_3_41_chr8_33451498-33451634_-_intron_133-65                                PP ***********..**************..*..***************.........................******6665555555555555555555....
+SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_89-26                                          -----UGUAUG--UAUGUAUAUAC--A--U--GUGUACAUGUAUACA-------------------------UGUGUG--UAUAUACGUGUGUAUAUAUGUGCA
+#=GR SEQ488_AGGF1_4_4_chr8_33451373-33451473_-_intron_89-26                                  PP .....******..*******9997..6..6..666699999******.........................******..************************
+SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-6                                               GUGUAUAUAUG--UGUGCAUA----GG--U--GCAAAUAUAUAUAUA-------------------------CAUGUG--UGCAUG--UGUGUACAUGUGUACA
+#=GR SEQ844_AGGF1_5_3_chrX_285341-285441_+_intron_70-6                                       PP ***********..*9999997....59..*..***************.........................*****9..****98..7888899999999999
+SEQ268_AGGF1_3_86_chr17_76416128-76416227_-_intron_66-2                                         AUACACAUACG--UGUGUGUGUGUAUA--U--GUAUAUGUGUAUAUG-------------------------UGUGUG--UAUAUGUAUGUAUAUGUA------
+#=GR SEQ268_AGGF1_3_86_chr17_76416128-76416227_-_intron_66-2                                 PP ***********..**************..*..**************9.........................******..******************......
+SEQ372_AGGF1_4_13_chr8_33452006-33452105_-_intron_59-1                                          CAGUAUAUACG--UGUGUAUAUAUGCA--U--GUAUAUAUGUGUAUG-------------------------UAUAUG--UAUAUAUAUAUG~~~~~~~~~~~~
+#=GR SEQ372_AGGF1_4_13_chr8_33452006-33452105_-_intron_59-1                                  PP ***********..88************..*..*******99888888.........................888888..888888888888............
+SEQ167_AGGF1_3_59_chrX_285556-285655_+_intron_92-24                                             GUGUACACGCG--UGUGCAUGUGCAU------GUGUGCCUGUGUACA-------------------------CGUGUG--CAUAUGUGCAUUCAUGUAUGUCUA
+#=GR SEQ167_AGGF1_3_59_chrX_285556-285655_+_intron_92-24                                     PP ***********..**********855......5555788888899**.........................******..************************
+SEQ419_AGGF1_4_24_chrX_285107-285207_+_intron_98-28                                             ACACCUGUGUG--UGUGCAUGUAUAUG--C--AUCCAUGUGCAUAUG-------------------------UGUGGG--GAUGUGCAUGUGUGCAUGCAUGUA
+#=GR SEQ419_AGGF1_4_24_chrX_285107-285207_+_intron_98-28                                     PP ***********..**************..*..*************99.........................999999..************************
+SEQ30_AGGF1_3_15_chr15_61865557-61865664_-_3__96-31                                             -----CGUAUA--UAUGUGUGUAUAUG--U--GUGUGUAUAUAUGUA-------------------------UGUGUA--UAUAUGUAUGUGUACAUAUGGGUA
+#=GR SEQ30_AGGF1_3_15_chr15_61865557-61865664_-_3__96-31                                     PP .....******..**************..*..***************.........................******..************************
+SEQ759_AGGF1_5_08_chr3_195112364-195112464_-_intron_2-70                                        GUGCACAUGCG--UGUGGGUGUGCGUG--C--GUGUGUGUGCAUGUG-------------------------UGUGUG--UGCGCGCACGUGCGCACGU--GCA
+#=GR SEQ759_AGGF1_5_08_chr3_195112364-195112464_-_intron_2-70                                PP ***********..**************..*..**********99977.........................777777..7776666666666655555..566
+SEQ170_AGGF1_3_6_chr16_81471174-81471274_+_intron_73-1                                          GUAUUUCUAUG--UGUGCAUGUAUGUG--U--ACAUGUAUGUGUGU-G----------------------CGCAUGUG--AGUAUAUUUAUAUGCAUGUAUUGU
+#=GR SEQ170_AGGF1_3_6_chr16_81471174-81471274_+_intron_73-1                                  PP ***********..**************..*..*********99876.6......................66888888..99**********************
+SEQ364_AGGF1_4_11_chr12_124358276-124358375_-_intron_93-25                                      GUGUAUGUGCA--CGUGCACGUGUAU------GUGCGUGUGUGUGAG-------------------------UGCAUG--GAUGUGUGUGUGCCUGUACACAAU
+#=GR SEQ364_AGGF1_4_11_chr12_124358276-124358375_-_intron_93-25                              PP ***********..*********9766......677899999999999.........................******..999999******************
+SEQ705_AGGF1_4_95_chr19_38112074-38112174_+_intron_100-28                                       AUGUGCAUGUG--UGUGGAUGCAUGUG--CCUGUGUGCAGGUGUGUA-------------------------CCUGUA--UGUGUGUGCAUGUAUGUGUGUGCA
+#=GR SEQ705_AGGF1_4_95_chr19_38112074-38112174_+_intron_100-28                               PP ***********..************99..777***************.........................******..************************
+SEQ1027_AGGF1_5_92_chrX_285363-285463_+_intron_98-24                                            GUGCACGUGUGUCUGUGCAUGUACAUGUCU--ACACCUGUGUAUAUC-------------------------UGCAGG--UGUAUAUAUGUGUGCAUAGGUGCA
+#=GR SEQ1027_AGGF1_5_92_chrX_285363-285463_+_intron_98-24                                    PP ***********777**********998446..***************.........................******..************************
+SEQ318_AGGF1_4_01_chr19_38112220-38112332_+_intron_109-51                                       GUGUGUGCAUG--UGUGUAUGUGUGCG--U--GUGCAUG------UA-------------------------UGUGUG--CAUAUGUGUGUGCAUAUG------
+#=GR SEQ318_AGGF1_4_01_chr19_38112220-38112332_+_intron_109-51                               PP ***********..*****999998887..7..7776665......55.........................888888..888888888888888888......
+SEQ312_AGGF1_3_99_chr4_186202829-186202928_+_(TACACA)n_Simple_repeat_Simple_repeat_76-8         GUGCAUGCAUG--UGU--AUGCAUGCA--U--GUGUGCAUGUGGGUA-------------------------UAUGUG--UGCAUGUGUGUGUAUGUGCAUGAG
+#=GR SEQ312_AGGF1_3_99_chr4_186202829-186202928_+_(TACACA)n_Simple_repeat_Simple_repeat_76-8 PP *********98..877..*********..*..***************.........................******..************************
+SEQ814_AGGF1_5_21_chr4_186203018-186203118_+_(TACACA)n_Simple_repeat_Simple_repeat_69-1         GUGCAUUUAUG--UGUGCAUGUGUGUA--U--AUAUGUG--CAUCUA-------------------------UGUAUG--UGUAUAUGCGCAUGUGUGUAUGUA
+#=GR SEQ814_AGGF1_5_21_chr4_186203018-186203118_+_(TACACA)n_Simple_repeat_Simple_repeat_69-1 PP ***********..**********8777..7..7755555..778899.........................999999..999999999999999999999999
+SEQ128_AGGF1_3_46_chr21_45495907-45496007_+_(CA)n_Simple_repeat_Simple_repeat_72-8              GUGUAUGCAUG--UGUAUAUGUAUGU--------GUGCAUGAGUAUA-------------------------CAUGUG--CAGUG-UGUAUGCCCAU-CAUGGA
+#=GR SEQ128_AGGF1_3_46_chr21_45495907-45496007_+_(CA)n_Simple_repeat_Simple_repeat_72-8      PP ***********..***9999988888........9************.........................******..*9877.***********.******
+SEQ1060_AGGF1_6_06_chr7_1888145-1888245_-_(TGTG)n_Simple_repeat_Simple_repeat_94-30             GUGUGUGCAUG--UGUGCAGCUGCCUG--U--GCGUGUGUG-------------------------------CAUGCA--UGUAUGUGGCUGCCUGUGCAUGUG
+#=GR SEQ1060_AGGF1_6_06_chr7_1888145-1888245_-_(TGTG)n_Simple_repeat_Simple_repeat_94-30     PP ***********..**************..*..***999999...............................999999..************************
+SEQ283_AGGF1_3_89_chrX_2229998-2230097_-_(ATGTGC)n_Simple_repeat_Simple_repeat_93-23            AUAUGUGCACA--CAUGCAUGUGGGCA--C--AGAUGUGUGGAUAUA-------------------------CGCAUG--UCUGUGUGCAUGGGUUUGCACGUG
+#=GR SEQ283_AGGF1_3_89_chrX_2229998-2230097_-_(ATGTGC)n_Simple_repeat_Simple_repeat_93-23    PP ***********..**************..*..***************.........................******..************************
+SEQ114_AGGF1_3_43_chr21_45495942-45496042_+_(CA)n_Simple_repeat_Simple_repeat_67-1              GUGCA--CAUG--UGUGCAUAUAUGUG--U--AUUGGUGUGUAUGCA-------------------------UGUGU----AUAUGUAUGUGUGCAUGAGUAUA
+#=GR SEQ114_AGGF1_3_43_chr21_45495942-45496042_+_(CA)n_Simple_repeat_Simple_repeat_67-1      PP ***99..8***..**************..*..**99*9999999988.........................88887....***********************
+SEQ2_AGGF1_3_02_chr2_106178547-106178647_-_(TA)n_Simple_repeat_Simple_repeat_86-22              GUGUGUGUAUA--UAU--AUAUGUGUA--U--AUGUACAUGUAUGUG-------------------------UGUGUA--UAUAUGUGUGUGUGUAUAUA----
+#=GR SEQ2_AGGF1_3_02_chr2_106178547-106178647_-_(TA)n_Simple_repeat_Simple_repeat_86-22      PP ***********..**9..777777788..8..999999999998888.........................888888..88888888888888888888....
+#=GC SS_cons                                                                                    :::::<<<<<<..-<<--<<<<<---<..<..<<<<<<<<<______~~~~~~~~~~~~~~~~~~~~~~~~~>>>>>>..>>>>>->>>>>>>->>>>>>::::
+#=GC RF                                                                                         gUgUAUGuAUG..UGUGCAugugCAUg..U..guguaUauguAUAUA~~~~~~~~~~~~~~~~~~~~~~~~~cauAua..cacAcacacaUACuCAUaCAuacA
+//

@@ -1,0 +1,32 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+seq38057_SMNDC1_6_77_chr18_68858967-68859066_+_U6_snRNA_snRNA_1-73           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AACGAUACAGAGAAGAUUAGCAUGGCCCUUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38057_SMNDC1_6_77_chr18_68858967-68859066_+_U6_snRNA_snRNA_1-73   PP ...............................*************************************************************************
+seq38054_SMNDC1_6_5_chr11_88612774-88612873_-_U6_snRNA_snRNA_1-69            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUUGUGAAGCGUUCCAUAUUUUU
+#=GR seq38054_SMNDC1_6_5_chr11_88612774-88612873_-_U6_snRNA_snRNA_1-69    PP ...................................*********************************************************************
+seq38065_SMNDC1_8_65_chr3_195214826-195214926_+_U6_snRNA_snRNA_1-67          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACAUGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38065_SMNDC1_8_65_chr3_195214826-195214926_+_U6_snRNA_snRNA_1-67  PP .....................................*******************************************************************
+seq38063_SMNDC1_7_42_chr11_63970508-63970608_+_U6_snRNA_snRNA_1-68           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~UACAGAGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38063_SMNDC1_7_42_chr11_63970508-63970608_+_U6_snRNA_snRNA_1-68   PP ....................................********************************************************************
+seq38044_SMNDC1_5_84_chr5_32309703-32309802_+_U6_snRNA_snRNA_1-65            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACAUGCAAAUUCGUGAAGCGUUUCAUAUUUUU
+#=GR seq38044_SMNDC1_5_84_chr5_32309703-32309802_+_U6_snRNA_snRNA_1-65    PP .......................................*****************************************************************
+seq38017_SMNDC1_4_73_chr12_97721759-97721858_+_U6_snRNA_snRNA_1-63           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38017_SMNDC1_4_73_chr12_97721759-97721858_+_U6_snRNA_snRNA_1-63   PP .........................................***************************************************************
+seq38053_SMNDC1_6_39_chr10_105534701-105534801_+_U6_snRNA_snRNA_1-64         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAGAAGAUUAGCAUGGCCUCUGCACAAGGAUGACACACGAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38053_SMNDC1_6_39_chr10_105534701-105534801_+_U6_snRNA_snRNA_1-64 PP ........................................****************************************************************
+seq38052_SMNDC1_6_18_chr10_96112788-96112887_+_U6_snRNA_snRNA_1-63           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAGA---GAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38052_SMNDC1_6_18_chr10_96112788-96112887_+_U6_snRNA_snRNA_1-63   PP ......................................*996...68*********************************************************
+seq38048_SMNDC1_6_03_chr3_169720145-169720245_-_U6_snRNA_snRNA_1-59          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAUUAGCAUGGCCCCUGUGCAAGGAUGACAUGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38048_SMNDC1_6_03_chr3_169720145-169720245_-_U6_snRNA_snRNA_1-59  PP .............................................***********************************************************
+seq38064_SMNDC1_8_64_chr3_195214839-195214938_+_U6_snRNA_snRNA_1-54          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GCAUGGCCCCUGCGCAAGGAUGACAUGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38064_SMNDC1_8_64_chr3_195214839-195214938_+_U6_snRNA_snRNA_1-54  PP ..................................................******************************************************
+seq38061_SMNDC1_7_29_chr11_88612756-88612856_-_U6_snRNA_snRNA_1-52           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUGGCCCCUGCGCAAGGAUGACACGCAAAUUUGUGAAGCGUUCCAUAUUUUU
+#=GR seq38061_SMNDC1_7_29_chr11_88612756-88612856_-_U6_snRNA_snRNA_1-52   PP ....................................................****************************************************
+seq38062_SMNDC1_7_37_chr16_21642108-21642208_+_U6_snRNA_snRNA_1-52           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AUGGCCCCUGGGCAAGGAUGACACACAAGUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq38062_SMNDC1_7_37_chr16_21642108-21642208_+_U6_snRNA_snRNA_1-52   PP ....................................................****************************************************
+seq38042_SMNDC1_5_69_chr10_21661594-21661694_-_U6_snRNA_snRNA_1-60           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAUUAGUAGGACCCCUGUGCAAGAGUGACAUGCAAAUUCGUGAAGCGUUCCAUAUAAAA
+#=GR seq38042_SMNDC1_5_69_chr10_21661594-21661694_-_U6_snRNA_snRNA_1-60   PP ............................................************************************************************
+#=GC SS_cons                                                                 <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                      guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

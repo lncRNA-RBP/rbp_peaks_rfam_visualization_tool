@@ -1,0 +1,13 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_7-84 DE {NR_030300}
+#=GS SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_82-5 DE {NR_030300}
+
+SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_7-84         UGCGGGCGUGUGAGUGUGUGUGUGUGAGUGUGUGUCGCUCCG------------GGUCCACGCUCAUGCACACAC--CCACACGCCCACACU
+#=GR SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_7-84 PP ******************************************............*********************..***************
+SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_82-5         UGUGGGCGUGUG--GGUGUGUGCAUGAGCGUGGA--------CCCGGAGCGACA----CACACUCACACACACACACUCACACGCCCGCACC
+#=GR SEQ10970_DGCR8_9_64_chr4_38868039-38868139_+_promoter-TSS_82-5 PP ************..69****************65........666777776655....88888888888888777556**************
+#=GC SS_cons                                                           <<<<<<<<<<<<-<-<<<<<<<<<<<<<<<<<--<<____._~~~~~~~~~~~~>>-->>>>>>>>>>>>>>>>>..>>>>>>>>>>>>>::
+#=GC RF                                                                cGcGGGCGuGuGAGUGuGuGuGuguGaGuGuGUGuCGCUC.G~~~~~~~~~~~~GgUCCaCgCuCaugCaCaCaC..CCaCaCGCCCgCgCu
+//

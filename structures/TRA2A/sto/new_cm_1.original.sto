@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq43277_TRA2A_6_0_chr1_235213925-235214026_-_exon_53-101 DE {NM_001206794| exon 17 of 24}
+
+seq43277_TRA2A_6_0_chr1_235213925-235214026_-_exon_53-101         GAGGAGGAGGAAGAAGAAG--AAGAGGAUGAAGAUGAUGAUGA-------CAACA--------AUG
+#=GR seq43277_TRA2A_6_0_chr1_235213925-235214026_-_exon_53-101 PP *******************..*********9865566666666.......99987........89*
+#=GC SS_cons                                                      ::::::::::::::::::::::::::::::::..:::::::::<<<<___~~~~~>>>>:::::::
+#=GC RF                                                           GaaGAGGAUGAAaAAaAAGUUaAAAGGCUGAA..AGaUGAUGAGAGGGGA~~~~~CCUCuCUGAUG
+//

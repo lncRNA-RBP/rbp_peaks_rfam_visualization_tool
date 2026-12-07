@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ5123_BUD13_4_38_chr6_43770988-43771088_+_promoter-TSS_4-100 DE {NM_001287044}
+
+SEQ5123_BUD13_4_38_chr6_43770988-43771088_+_promoter-TSS_4-100         ---------------------------------------GAGGAGGAAGAAGAGAAGGAAGAGGAGAGGGGGCCGCAGUGGCGACUCGGCGCUCGGAAGCCGGGCUCAUGGACGGGUGAGGCGGCGGUGUGCGCAG~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ5123_BUD13_4_38_chr6_43770988-43771088_+_promoter-TSS_4-100 PP .......................................99999999999999****************************99*****************************************************................................................................
+#=GC SS_cons                                                           :<<--<<<-<<<<<<______>>>-->>>->>>->>-----------((-((.((-((--((((----((((((((-((((-(-----((((((----((((((((--(((,,<<<-<<<<<<<<<<<<-<<<<_____>>>>-->>->>>>->>>->>>>>>,<<<---<<<<<<--<<<<<<<<<-<<<<<_______
+#=GC RF                                                                GCuaGCuCGGgCCgGGAGaAGCcGgaGcCgGaGaaGaGaGaGGAGgAaGAgg.gaAGGAAGaGGAGAgGGGGccgcAGcGggcaCUCGGcgcuCgGaAccCGggCuCAcGgACGGGUGgGGCGGCgGuGUGCgCAGACAGcGCUCCaGCcGCGCGCGCcCCCCAGGCCCugGcCCGGGccucgGgcCcgGggGGaAGAGu
+
+SEQ5123_BUD13_4_38_chr6_43770988-43771088_+_promoter-TSS_4-100         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR SEQ5123_BUD13_4_38_chr6_43770988-43771088_+_promoter-TSS_4-100 PP .............................................................................................................
+#=GC SS_cons                                                           __>>>->>-->>>->>>>>>---->>>>>>>>>)))-))))))))---------))))))--)))))))-))))))-------))))-----))------))-))-)):
+#=GC RF                                                                AGCccGCcaAGgcGCcgaggAGAGCGGgCcGCCcCgCaGccCGggCCGGAGAGGGagcgCGAgcCgCgccggCCCCGGaCgGGCCuCcGAAACCAUGAACucUccGCuc
+//

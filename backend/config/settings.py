@@ -91,12 +91,23 @@ USE_TZ = True
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = "UTC"
 
-# Static files. Structure diagrams (.svg) and alignments (.sto) live in
-# static/structures/ and are served at /static/structures/<filename>. In dev,
-# runserver serves them from STATICFILES_DIRS; in production run `collectstatic`
-# and let Apache serve STATIC_ROOT (or Alias the static dir) directly.
+# Static files. Structure diagrams (.svg) and alignments (.sto) live in the
+# repo-root `structures/` tree, laid out by RBP:
+#   structures/families/<accession>.svg        -- one Rfam diagram per family
+#   structures/<RBP>/peak_structures/<file>     -- per-RBP peak R2R diagrams
+#   structures/<RBP>/sto/<file>                 -- per-RBP Stockholm alignments
+# They are served under /static/structures/ (via the prefixed STATICFILES_DIRS
+# entry below), so the on-disk path maps straight to the URL path. In dev,
+# runserver serves them; in production run `collectstatic` and let Apache serve
+# STATIC_ROOT (or Alias the structures dir) directly.
 STATIC_URL = "/static/"
-STATICFILES_DIRS = [BASE_DIR / "static"]
+STRUCTURES_DIR = Path(
+    os.getenv("STRUCTURES_DIR", str(BASE_DIR.parent / "structures"))
+)
+STATICFILES_DIRS = [
+    BASE_DIR / "static",
+    ("structures", STRUCTURES_DIR),
+]
 STATIC_ROOT = BASE_DIR / "staticfiles"
 
 # Built Vite SPA. The web server serves its real files from disk; Django only

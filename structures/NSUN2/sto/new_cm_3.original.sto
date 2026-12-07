@@ -1,0 +1,14 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-78           DE {NM_001126131}
+
+seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-78                   GGCCGCGUG--GCCUAAUGGAUAAGGCGUCUGACUUCGGAUCAGAAGA------------------UUGCAGGUUCGAGUCCUGC-CGCGGUC
+#=GR seq27037_NSUN2_3_08_chr15_89335066-89335165_+_promoter-TSS_7-78           PP ******986..************************************6..................589***************7.9******
+seq27040_NSUN2_3_91_chr17_75035107-75035207_+_tRNA-Arg-CGG_tRNA_tRNA_6-77         GACCGCGU--GGCCUAAUGGAUAAGGCGUCUGACUUCGGAUCAGAAGA------------------UUGAGGGUUCGAGUCCCU-UCGUGGUC
+#=GR seq27040_NSUN2_3_91_chr17_75035107-75035207_+_tRNA-Arg-CGG_tRNA_tRNA_6-77 PP *******8..7************************************6..................589**************9.7*******
+seq27051_NSUN2_6_0_chr1_161531110-161531210_+_tRNA-Gly-GGA_tRNA_tRNA_3-73         GCGUUGGU--GGUAUAGUGGUGAGCAUAGCUGCCUUCCAAGCAGUUG-------------AC-----C-CGGGUUCGAUUCCCG-GCCAACGC
+#=GR seq27051_NSUN2_6_0_chr1_161531110-161531210_+_tRNA-Gly-GGA_tRNA_tRNA_3-73 PP *****998..8999999******************************.............53.....5.***************.899*****
+#=GC SS_cons                                                                      (((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>>,<<<<<________~~>>>>>,,<<<<_______>>>>)))))))))
+#=GC RF                                                                           GggggggcgaucggcccUGGUgggccguccGGgCUUCAAAcCCggaGggggcuagcaacg~~gccccgGggGGUUCGAUUCCcccgccccccC
+//

@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq48424_WDR43_3_28_chr17_28723417-28723516_+_promoter-TSS_12-75 DE {NR_000014}
+
+seq48424_WDR43_3_28_chr17_28723417-28723516_+_promoter-TSS_12-75         GGGCUAAUGAUGGAAAAAUC----AUUAUUGGAAAAGAAUGACAUGAACAAAGGAACCACUGAAGUGC
+#=GR seq48424_WDR43_3_28_chr17_28723417-28723516_+_promoter-TSS_12-75 PP **************888822....3333555*************************************
+#=GC SS_cons                                                             <<<<<__________________________________________________________>>>>>
+#=GC RF                                                                  guGCauAUGAUGGAAAAAAUcUuAAUcUuCUGAaAagugUGAugUcauCAAAGGAACCACUGAuGCac
+//

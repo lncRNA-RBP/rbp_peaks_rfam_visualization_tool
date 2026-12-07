@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS SEQ11512_DROSHA_7_05_chr13_91350866-91350966_+_promoter-TSS_31-100 DE {NR_029492}
+
+SEQ11512_DROSHA_7_05_chr13_91350866-91350966_+_promoter-TSS_31-100         CUCUGUUAGUUUUGCAUAG-----UUGCACUACAAGAA---GAAUGUAGUUGUGCAAAU---CUAUGCAAAACUGAUGGUG
+#=GR SEQ11512_DROSHA_7_05_chr13_91350866-91350966_+_promoter-TSS_31-100 PP ******************9.....9********99999...9999999*********98...9******************
+#=GC SS_cons                                                               ::<<<<<-<<--<<<<<-<<-<--<<<<<<<<<_______________>>>>>>>>>-->->>->>>>>-->>->>>>>::
+#=GC RF                                                                    caucccgagugUUGCguAGGCGUUGUGCACAguGuuuuuuuauAuaauacUGUGCAUcuCaCCUacGCAaaacacgggauu
+//

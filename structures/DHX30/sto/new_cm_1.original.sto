@@ -1,0 +1,22 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+SEQ11022_DHX30_4_68_chrM_12137-12236_+_Intergenic_1-69          GUAAAUAUAGUUUAACC----AAAACAUCAGAUUGUGAAUCUGACAA-CAGA-GGCUUACGA---CCCCUUAUUUACC
+#=GR SEQ11022_DHX30_4_68_chrM_12137-12236_+_Intergenic_1-69  PP ***************88....9*************************.****.**9988777...*************
+SEQ11041_DHX30_6_28_chrM_12238-12337_+_Intergenic_28-98         ACUUUUAAAGGAUAAC-AGC-UAUCCAUUGGUCUUAGGCCCCAAAAA-UUUU-GGUGCAACU---CCAAAUAAAAGUA
+#=GR SEQ11041_DHX30_6_28_chrM_12238-12337_+_Intergenic_28-98 PP ****************.888.9*************************.****.*********...*************
+SEQ11036_DHX30_5_64_chrM_4256-4355_+_Intergenic_7-75            AGAAAUAUGUCUGAUA-----AAAGAGUUACUUUGAUAGAGUAAAUAAUAGG-AGCUUAAAC---CCCCUUAUUUCUA
+#=GR SEQ11036_DHX30_5_64_chrM_4256-4355_+_Intergenic_7-75    PP **************99.....9***********************999****.*********...*************
+SEQ11042_DHX30_6_54_chrM_15885-15984_+_Intergenic_3-68          GUCCUUGUAGUAUAA--ACU-AAUACACCAGUCUUGUAAACCGGAGA-UGAA-AA-------CCUUUUUCCAAGGACA
+#=GR SEQ11042_DHX30_6_54_chrM_15885-15984_+_Intergenic_3-68  PP ***************..777.**************************.****.95.......89959***********
+SEQ11025_DHX30_4_83_chrM_548-648_+_Intergenic_29-99             GUUUAUGUAGCUUACCUCCUCAAAGCAAUACACUGAAAAUGUUUAGA-CGGGC---UCACAU---CACCCCAUAAACA
+#=GR SEQ11025_DHX30_4_83_chrM_548-648_+_Intergenic_29-99     PP **************98766688*************************.***83...777665...579**********
+SEQ11003_DHX30_3_66_chrM_10384-10483_+_Intergenic_21-85         UGGUAUAUAGUUUAAAC----AAAACGAAUGAUUUCGACUCAUUAAA-UUAU-GAU------A-AUCAUAUUUACCAA
+#=GR SEQ11003_DHX30_3_66_chrM_10384-10483_+_Intergenic_21-85 PP ***************77....9*************************.****.*54......4.55************
+SEQ11037_DHX30_5_68_chrM_4373-4472_+_Intergenic_29-96           AGUAAGGUCAGCUAAAU----AAGCUAUCGGGCCCAUACCCCGAAAA-UGUU-GGUUAUAC----CCUUCCCGUACUA
+#=GR SEQ11037_DHX30_5_68_chrM_4373-4472_+_Intergenic_29-96   PP **************965....9*************************.****.****9998....*************
+SEQ11038_DHX30_5_87_chrM_4386-4486_+_Intergenic_16-83           AGUAAGGUCAGCUAAAU----AAGCUAUCGGGCCCAUACCCCGAAAA-UGUU-GGUUAUAC----CCUUCCCGUACUA
+#=GR SEQ11038_DHX30_5_87_chrM_4386-4486_+_Intergenic_16-83   PP **************965....9*************************.****.****9998....*************
+#=GC SS_cons                                                    (((((((,,<<<<___.___._>>>>,<<<<<_______>>>>>,,,.,<<<.<<_______~~~>>>>>))))))):
+#=GC RF                                                         GgagauaUAGCucAgU.GGU.AgaGCgucgGaCUuaaAAuCcgaagg.cgcg.GGUUCgAaU~~~CCcgcuaucucCa
+//

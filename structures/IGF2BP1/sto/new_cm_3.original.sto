@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq22024_IGF2BP1_3_44_chr12_49032794-49032894_-_exon_100-1 DE {NM_003482| exon 40 of 55}
+
+seq22024_IGF2BP1_3_44_chr12_49032794-49032894_-_exon_100-1         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CUGCUGCUGUUGAAACUGCUGCUGUUGUUGUUGCUGUUGCUGUUG---UAGCUGCUGUUGCUGCUGUUGAAGCU
+#=GR seq22024_IGF2BP1_3_44_chr12_49032794-49032894_-_exon_100-1 PP ..............................................................................................................................777777777777777777777776677776667766666666666...67789999999999999999989998
+#=GC SS_cons                                                       :::::{{{{{-{{{--{{{{--{{{{[[[[[[[[--[[[[[[[,,,,,,,,,,,,,,,,<<<<<<<___>>>>>>><<<<<---<<<-<<<<<______>>>>>->>>--->>>>>((-((((((((-((((((-((((-(((((,<<____>>,,,,<<----<<<<<<<___>>>>>>>---->>,)))))-))))-)
+#=GC RF                                                            GUUUugcggCauccUCuGCcCuGGugGCcgcugCUCCgGCaGCAGuaCUGCUUUGCGCcgCCaGuGAUGCgCuGGuauCaGAUGCGGCGGCguGagUGGauGCCUCCGAUGCuGauGaCgaGGcGGCUgccGCgccggcuGCcGcugcAcuugcuGaCGcugcugcgucuGuCUCagacgcUUUugCugCgGCugccgac
+
+seq22024_IGF2BP1_3_44_chr12_49032794-49032894_-_exon_100-1         GUUGCUGCUGCUGUUGUUGAAGCUGCUGC~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq22024_IGF2BP1_3_44_chr12_49032794-49032894_-_exon_100-1 PP 88899996666669999999999999998..................................................
+#=GC SS_cons                                                       )))))-))))))))-)),,,,]]]]]]]--]]]]]]]],,,,<<<__>>>,,}}}}}}}}--}}}-}}}}}::::::::
+#=GC RF                                                            GCggcUGCCgCCucuuCcGAcGCuGCcGccGcagcgGCuGACgcaCCugcAucaCCgGCacuggagGccgccUgugUUU
+//

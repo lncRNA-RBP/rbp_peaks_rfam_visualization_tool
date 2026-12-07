@@ -1,0 +1,29 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq35027_RBM22_3_05_chr10_13217289-13217388_+_promoter-TSS_1-86    DE {NR_004394}.2
+#=GS seq35184_RBM22_6_11_chr19_893506-893606_+_promoter-TSS_1-84        DE {NM_005481}
+#=GS seq35189_RBM22_6_89_chr19_893512-893611_+_promoter-TSS_1-78        DE {NM_005481}
+#=GS seq35190_RBM22_7_02_chr19_893527-893626_+_promoter-TSS_1-63        DE {NM_005481}
+
+seq35027_RBM22_3_05_chr10_13217289-13217388_+_promoter-TSS_1-86            ~~~~~~~~~~~~~~~~~~AUACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35027_RBM22_3_05_chr10_13217289-13217388_+_promoter-TSS_1-86    PP ..................**************************************************************************************
+seq35184_RBM22_6_11_chr19_893506-893606_+_promoter-TSS_1-84                ~~~~~~~~~~~~~~~~~~~~ACUAAAAUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35184_RBM22_6_11_chr19_893506-893606_+_promoter-TSS_1-84        PP ....................************************************************************************************
+seq35189_RBM22_6_89_chr19_893512-893611_+_promoter-TSS_1-78                ~~~~~~~~~~~~~~~~~~~~~~~~~~AUUGGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35189_RBM22_6_89_chr19_893512-893611_+_promoter-TSS_1-78        PP ..........................******************************************************************************
+seq35190_RBM22_7_02_chr19_893527-893626_+_promoter-TSS_1-63                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35190_RBM22_7_02_chr19_893527-893626_+_promoter-TSS_1-63        PP .........................................***************************************************************
+seq35068_RBM22_3_65_chr3_196784962-196785062_-_U6_snRNA_snRNA_1-83         ~~~~~~~~~~~~~~~~~~~~~CUAAAAUACGAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35068_RBM22_3_65_chr3_196784962-196785062_-_U6_snRNA_snRNA_1-83 PP .....................***********************************************************************************
+seq35173_RBM22_5_56_chr11_67895672-67895771_+_U6_snRNA_snRNA_1-65          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAGAAGAUUAGCAUGGCCCCUGCACAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35173_RBM22_5_56_chr11_67895672-67895771_+_U6_snRNA_snRNA_1-65  PP .......................................*****************************************************************
+seq35182_RBM22_6_04_chr4_39297569-39297669_-_U6_snRNA_snRNA_1-65           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAGAAGAUUAGCAUGGCCCCUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35182_RBM22_6_04_chr4_39297569-39297669_-_U6_snRNA_snRNA_1-65   PP .......................................*****************************************************************
+seq35120_RBM22_4_39_chr3_195214831-195214931_+_U6_snRNA_snRNA_1-62         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~GAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACAUGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35120_RBM22_4_39_chr3_195214831-195214931_+_U6_snRNA_snRNA_1-62 PP ..........................................**************************************************************
+seq35117_RBM22_4_37_chr11_63970513-63970612_+_U6_snRNA_snRNA_1-63          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~AGAAGAUUAGCAUGGCCCUUGUGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq35117_RBM22_4_37_chr11_63970513-63970612_+_U6_snRNA_snRNA_1-63  PP .........................................***************************************************************
+#=GC SS_cons                                                               <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                                    guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

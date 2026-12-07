@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq27000_NCBP2_4_34_chr19_893524-893624_+_promoter-TSS_1-66 DE {NM_005481}
+
+seq27000_NCBP2_4_34_chr19_893524-893624_+_promoter-TSS_1-66         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~CAGAGAAGAUUAGCAUGGCCCCUGCGCAAGGAUGACACGCAAAUUCGUGAAGCGUUCCAUAUUUUU
+#=GR seq27000_NCBP2_4_34_chr19_893524-893624_+_promoter-TSS_1-66 PP ......................................******************************************************************
+#=GC SS_cons                                                        <<<<<______>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#=GC RF                                                             guccccUUCGggggacaUaUggUaAAaUUGgAACgAUACAGAGAAGAUUAGCAUGGCCCCUGCaCAAGGAUGACACguauaauagAGAgauguaccauaUUUUU
+//

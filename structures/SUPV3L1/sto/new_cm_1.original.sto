@@ -1,0 +1,18 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+seq39567_SUPV3L1_6_64_chrM_4255-4355_+_Intergenic_8-76           AGAAAUAUGUCUGAUA----AAAGAGUUACUUUGAUAGAGUAAAUAAUAGGAGCUUAAAC---CCCCUUAUUUCUA
+#=GR seq39567_SUPV3L1_6_64_chrM_4255-4355_+_Intergenic_8-76   PP **************99....9***********************999*************...*************
+seq39558_SUPV3L1_4_88_chrM_12138-12238_+_Intergenic_1-68         ~UAAAUAUAGUUUAACC---AAAACAUCAGAUUGUGAAUCUGACAA-CAGAGGCUUACGA---CCCCUUAUUUACC
+#=GR seq39558_SUPV3L1_4_88_chrM_12138-12238_+_Intergenic_1-68 PP .**************88...9*************************.******9988777...*************
+seq39561_SUPV3L1_5_82_chrM_15889-15988_+_Intergenic_1-64         ~~CCUUGUAGUAUAA--ACUAAUACACCAGUCUUGUAAACCGGAGA-UGAAAA-------CCUUUUUCCAAGGACA
+#=GR seq39561_SUPV3L1_5_82_chrM_15889-15988_+_Intergenic_1-64 PP ..*************..777**************************.****95.......89959***********
+seq39563_SUPV3L1_5_91_chrM_4398-4497_+_Intergenic_4-71           AGUAAGGUCAGCUAAAU---AAGCUAUCGGGCCCAUACCCCGAAAA-UGUUGGUUAUAC----CCUUCCCGUACUA
+#=GR seq39563_SUPV3L1_5_91_chrM_4398-4497_+_Intergenic_4-71   PP **************965...9*************************.********9998....*************
+seq39564_SUPV3L1_6_32_chrM_4380-4480_+_Intergenic_22-89          AGUAAGGUCAGCUAAAU---AAGCUAUCGGGCCCAUACCCCGAAAA-UGUUGGUUAUAC----CCUUCCCGUACUA
+#=GR seq39564_SUPV3L1_6_32_chrM_4380-4480_+_Intergenic_22-89  PP **************965...9*************************.********9998....*************
+seq39565_SUPV3L1_6_35_chrM_4389-4489_+_Intergenic_13-80          AGUAAGGUCAGCUAAAU---AAGCUAUCGGGCCCAUACCCCGAAAA-UGUUGGUUAUAC----CCUUCCCGUACUA
+#=GR seq39565_SUPV3L1_6_35_chrM_4389-4489_+_Intergenic_13-80  PP **************965...9*************************.********9998....*************
+#=GC SS_cons                                                     (((((((,,<<<<___.____>>>>,<<<<<_______>>>>>,,,.,<<<<<_______~~~>>>>>))))))):
+#=GC RF                                                          GgagauaUAGCucAgU.GGUAgaGCgucgGaCUuaaAAuCcgaagg.cgcgGGUUCgAaU~~~CCcgcuaucucCa
+//

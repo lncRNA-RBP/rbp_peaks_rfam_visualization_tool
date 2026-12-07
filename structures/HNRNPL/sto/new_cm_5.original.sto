@@ -1,0 +1,40 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_96-17                               DE {NM_001190440| intron 13 of 44}
+#=GS seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-25                              DE {NM_198291| intron 2 of 13}
+#=GS seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_99-22                                DE {NM_032664| intron 3 of 4}
+#=GS seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-5                                      DE {NR_075098| intron 4 of 12}
+#=GS seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_111-40                                DE {NR_024582| intron 2 of 4}
+#=GS seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_95-21                               DE {NM_198291| intron 2 of 13}
+#=GS seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_78-4                                DE {NM_198390| intron 1 of 20}
+#=GS seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_96-14                               DE {NM_198390| intron 1 of 20}
+#=GS seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_88-3                                DE {NM_198390| intron 1 of 20}
+
+seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_96-17                                       AUAUCUGUAUGUAUAUAUACAUGUA-----UGCAUAUAUGUAUGUA--UA-------------UAUGUGUGUGUAUAUAUGUAUGUAUAUAUACGUGUAU
+#=GR seq18879_HNRNPL_4_59_chr17_16127205-16127304_-_intron_96-17                               PP ************************9.....5999999999999999..99.............999999999999*************************
+seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-25                                      GUACAUAUAUGUGUGUAUGUGUG---U--AUAUGUACAUAUGUGUA--UA-------------UAUGUACAUAUG----UGUGUGUACAUAUAUGUGUAU
+#=GR seq19334_HNRNPL_6_58_chr20_37373073-37373173_+_intron_100-25                              PP ***************99999865...6..78***************..**.............********9988....77889999*************
+seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_99-22                                        AUGUGUACAUGUAUACAUGUGUGUAU-----AUACGUGUGUAUAUA--UG-------------UGCAUGUGUA--UAUGUGUAUGUAUAUGUGUGUGUAU
+#=GR seq19363_HNRNPL_7_43_chr8_33451401-33451500_-_intron_99-22                                PP ***********************874.....888899999888888..88.............8888888888..779**********************
+seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-5                                              ACGUGUGCAUAUGUGCACGUGUGUGCG--AUAUGCAUGUACAUGU-----GUGCACAGGUGUGUGUGUACAUGUGCAUGCAUGUGAAUAUGUGUGUGUGU
+#=GR seq18603_HNRNPL_4_1_chr7_745427-745526_+_intron_97-5                                      PP ***************************..************9976.....67************************************************
+seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_111-40                                        AUAUGUAUAUAUGUGCGUAUA---------UGUAUACAUGUAUGUA--UA-------------UGUGUGUAUAUG----UGUGUGUGUAUGUAUACAUAU
+#=GR seq18107_HNRNPL_3_2_chrX_73967371-73967485_+_intron_111-40                                PP *******************99.........5888999999999999..99.............999999999988....99*******************
+seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_95-21                                       AUGUGUAUAUAUGUACAUAUG-----U--GUGUGUACAUGUGUGUA--UG-------------UGUGUACAUAUG--U-AAUGUGUGCAUGUGUACAUAU
+#=GR seq18811_HNRNPL_4_47_chr20_37373270-37373369_+_intron_95-21                               PP *******************95.....6..68999******999999..99.............999999999999..3.39*******************
+seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_78-4                                        GUACAUGUAUGUGUGUGCGCAUGUGAG--U-----AUAUUUAUAUG--CA-------------UGUAUU---GUGCCUAUGUGUAUACGUGUAUAUGUAC
+#=GR seq19035_HNRNPL_4_97_chr16_81471145-81471244_+_intron_78-4                                PP ***********************9975..3.....66666677777..77.............777776...789*************************
+seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_96-14                                       GUGAGUAUAUUUAUAUGCAUGUAUUGUGCCUAUGUGUAUACGUGU----A-------------UAUGUACAUAUGUAUGCAUGUAUAUGUGUAUAUGCAC
+#=GR seq18942_HNRNPL_4_74_chr16_81471105-81471205_+_intron_96-14                               PP *************************87336677788888877655....5.............88888899999**************************
+seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_88-3                                        AUACGUGUAUAUGUACAUAUGUAUGC---AUGUAUAUGUGUAUAU-----GCA------CAAGUAUGUCUACAUGCAUUUAUGUGUACGUGUGUGUGCAU
+#=GR seq18373_HNRNPL_3_71_chr16_81471076-81471175_+_intron_88-3                                PP *************************4...5688888888888876.....567......77779999*********************************
+seq19107_HNRNPL_5_18_chr18_70176141-70176240_-_{ATGTAT}n_Simple_repeat_Simple_repeat_84-1         ACAUAUACAUGUAUAUGUAUAUGUA-U--ACGUAGAUGUAGAUGUAGAUG-------------UAUAUGUAUAUGUAUAUGUAUAUGUAUAUGUAUAUGU
+#=GR seq19107_HNRNPL_5_18_chr18_70176141-70176240_-_{ATGTAT}n_Simple_repeat_Simple_repeat_84-1 PP ************************8.7..89*********9987651155.............899999999****************************
+seq18835_HNRNPL_4_5_chr3_17455384-17455483_-_{TA}n_Simple_repeat_Simple_repeat_90-23              AUACACACACGUGUGUGUAU-----------AUAUGUAUAUAUGUG--UG-------------UAUGUGUGUG------UAUAUAUAUAUGUGUGUGUAU
+#=GR seq18835_HNRNPL_4_5_chr3_17455384-17455483_-_{TA}n_Simple_repeat_Simple_repeat_90-23      PP *************9999886...........555555555555555..55.............5555555554......46889999*************
+seq18594_HNRNPL_4_08_chr6_110756609-110756718_-_{TG}n_Simple_repeat_Simple_repeat_88-11           AUGUAUGCAUAUGUGUGCACAUG---U--UUGUGUAUAUAUGUAUG--UG-------------UAUAUUUACGUG--UGUGUGUGUGUAUGUGUAUAUAU
+#=GR seq18594_HNRNPL_4_08_chr6_110756609-110756718_-_{TG}n_Simple_repeat_Simple_repeat_88-11   PP ***********************...8..99***************..**.............************..***********************
+#=GC SS_cons                                                                                      <<<<<<<<<<<<<<<<<<<<<<<<<--..--<<<-<<<<<______..__~~~~~~~~~~~~~>>>>>->>>--->>>>>>>>>>>>>>>>>>>>>>>>>
+#=GC RF                                                                                           auaCauaCauguaCaCaCaCauguCAU..CCaCaCaCauaCAUAUA..UA~~~~~~~~~~~~~uauGuUuGuAUGGauauGuGuGuGuauguGuguGuau
+//

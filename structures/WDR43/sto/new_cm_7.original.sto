@@ -1,0 +1,15 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS seq48431_WDR43_4_93_chr17_19112538-19112638_-_promoter-TSS_3-100 DE {NR_006882}
+
+seq48431_WDR43_4_93_chr17_19112538-19112638_-_promoter-TSS_3-100         AAGGCUAUACUUUC--AGGGAUCAUUUCUAUAGUGUGUUACUAGAGAAGUUUCUUU--G---AACGUGUAGAGCACCGAAAACCCCGAGGAAGAGAGGUAGCGUU~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq48431_WDR43_4_93_chr17_19112538-19112638_-_promoter-TSS_3-100 PP *************5..4999*******************9***9997655555554..4...33444456677677777*********************66666...............................................................................................
+#=GC SS_cons                                                             <<<-<<-<<<<-----.<<<<____>>>>-->>>>.>-->>>>,....,,<<<<<<<<<_______>>>>>>>>>------(((((--------------.(((((((((((,,<<<<------<<<-<______________________________>--->>>------->>>><<<<-<_________>->>>>,,
+#=GC RF                                                                  ucGAcuGuACUCgaAC.AggAUCAUUucUAUAGUa.aAUcCgau....cuuuuuuuguuAuAaauAaacaaaaaaccuUaAaccguGAUGAUGAauuGua.caccCcgccccAAcggggAauguggcugauUuuuuUauucucUuuuUauagaaaguuuccGagccUuGAUGAcccgcuucUgucaUaaauucagaagau
+
+seq48431_WDR43_4_93_chr17_19112538-19112638_-_promoter-TSS_3-100         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#=GR seq48431_WDR43_4_93_chr17_19112538-19112638_-_promoter-TSS_3-100 PP ...........................
+#=GC SS_cons                                                             ,,))))))-)))))-------))))):
+#=GC RF                                                                  gAggggcgUGggugaUuCUGAacgguc
+//
